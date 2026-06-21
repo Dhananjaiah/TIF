@@ -40,7 +40,7 @@
 									<div style="position: absolute; right: 0; top: 50%; transform: translateY(-50%); display: flex; flex-direction: column; gap: 12px; align-items: flex-end;">
 										<div style="background: rgba(7,7,17,0.92); border: 1px solid rgba(157,207,64,0.35); border-radius: 12px; padding: 9px 14px; display: flex; align-items: center; gap: 9px; box-shadow: 0 4px 24px rgba(157,207,64,0.15);">
 											<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#9dcf40" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"></circle><line x1="2" y1="12" x2="22" y2="12"></line><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"></path></svg>
-											<span style="font-family: Poppins, sans-serif; font-size: 10px; font-weight: 700; color: #9dcf40; text-transform: uppercase; letter-spacing: 1px; white-space: nowrap;">GCP</span>
+											<span style="font-family: Poppins, sans-serif; font-size: 10px; font-weight: 700; color: #9dcf40; text-transform: uppercase; letter-spacing: 1px; white-space: nowrap;">RealTime Projects</span>
 										</div>
 										<div style="background: rgba(7,7,17,0.92); border: 1px solid rgba(232,65,24,0.4); border-radius: 12px; padding: 9px 14px; display: flex; align-items: center; gap: 9px; box-shadow: 0 4px 24px rgba(232,65,24,0.2); margin-right: 22px;">
 											<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#e84118" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2L2 7l10 5 10-5-10-5z"></path><path d="M2 17l10 5 10-5"></path><path d="M2 12l10 5 10-5"></path></svg>
@@ -121,7 +121,7 @@
 						<div style="display: inline-block; background: rgba(157,207,64,0.1); color: #9dcf40; font-size: 11px; font-weight: 700; letter-spacing: 3px; text-transform: uppercase; padding: 7px 18px; border-radius: 50px; border: 1px solid rgba(157,207,64,0.25); margin-bottom: 22px; font-family: Poppins, sans-serif;">Membership Plans</div>
 						<h2 style="font-family: Poppins, sans-serif; font-size: 50px; font-weight: 900; color: #ffffff; margin: 0; line-height: 1.1; letter-spacing: -1px;">One Membership.</h2>
 						<h2 style="font-family: Poppins, sans-serif; font-size: 50px; font-weight: 900; color: #e84118; margin: 0 0 16px 0; line-height: 1.1; letter-spacing: -1px;">Every Course Unlocked.</h2>
-						<p style="font-family: Poppins, sans-serif; font-size: 16px; color: #64748b; margin: 0 auto 16px; max-width: 560px; line-height: 1.75;">Access <strong style="color: #9dcf40;">all courses</strong> — DevOps, AWS, GCP, Terraform, Kubernetes, Ansible &amp; Real Time Projects — under one plan. No extra charges per course.</p>
+						<p style="font-family: Poppins, sans-serif; font-size: 16px; color: #64748b; margin: 0 auto 16px; max-width: 560px; line-height: 1.75;">Access <strong style="color: #9dcf40;">all courses</strong> — DevOps, AWS, Azure, Terraform, Kubernetes, Ansible &amp; Real Time Projects — under one plan. No extra charges per course.</p>
 						<div style="width: 56px; height: 3px; background: linear-gradient(90deg, #e84118, #9dcf40); border-radius: 2px; margin: 0 auto 28px;"></div>
 					</div>
 				</div>
@@ -208,7 +208,7 @@
 										<span style="font-family: Poppins, sans-serif; font-size: 11px; font-weight: 700; color: #fbbf24; letter-spacing: 2px; text-transform: uppercase;">EXCLUSIVE — LIFETIME ACCESS</span>
 									</div>
 									<h3 style="font-family: Poppins, sans-serif; font-size: 26px; font-weight: 900; color: #ffffff; margin: 0 0 8px 0;">DevOps LifeTime Validity</h3>
-									<p style="font-family: Poppins, sans-serif; font-size: 14px; color: #64748b; margin: 0 0 18px 0; line-height: 1.7;">One-time payment. Access every DevOps course — Docker, Kubernetes, AWS, Azure, GCP, Terraform, Ansible, Jenkins, Linux &amp; more. No recurring fees.</p>
+									<p style="font-family: Poppins, sans-serif; font-size: 14px; color: #64748b; margin: 0 0 18px 0; line-height: 1.7;">One-time payment. Access every DevOps course — Docker, Kubernetes, AWS, Azure, GitHub Actions, Terraform, Ansible, GitLabCICD, Linux &amp; more. No recurring fees.</p>
 									<div style="display: flex; gap: 20px; flex-wrap: wrap;">
 										<span style="font-family: Poppins, sans-serif; font-size: 13px; color: #9dcf40; font-weight: 600;">✓ All DevOps Courses</span>
 										<span style="font-family: Poppins, sans-serif; font-size: 13px; color: #9dcf40; font-weight: 600;">✓ Live &amp; Recorded Sessions</span>
@@ -697,7 +697,7 @@
             <span style="font-family:Poppins,sans-serif;font-size:13px;color:#e2e8f0;font-weight:700;">Tejasri Patel</span>
             <span style="font-family:Poppins,sans-serif;font-size:11px;color:#475569;">got hired at</span>
             <span style="background:linear-gradient(135deg,rgba(157,207,64,0.15),rgba(157,207,64,0.05));border:1px solid rgba(157,207,64,0.4);color:#9dcf40;font-family:Poppins,sans-serif;font-size:11px;font-weight:800;padding:3px 12px;border-radius:20px;box-shadow:0 0 10px rgba(157,207,64,0.15);">Wipro</span>
-            <span style="font-family:Poppins,sans-serif;font-size:11px;color:#64748b;">· GCP Engineer</span>
+            <span style="font-family:Poppins,sans-serif;font-size:11px;color:#64748b;">· Cloud Engineer</span>
             <span style="font-size:15px;margin-left:4px;">🚀</span>
           </div>
 
@@ -799,7 +799,7 @@
             <span style="font-family:Poppins,sans-serif;font-size:13px;color:#e2e8f0;font-weight:700;">Tejasri Patel</span>
             <span style="font-family:Poppins,sans-serif;font-size:11px;color:#475569;">got hired at</span>
             <span style="background:linear-gradient(135deg,rgba(157,207,64,0.15),rgba(157,207,64,0.05));border:1px solid rgba(157,207,64,0.4);color:#9dcf40;font-family:Poppins,sans-serif;font-size:11px;font-weight:800;padding:3px 12px;border-radius:20px;box-shadow:0 0 10px rgba(157,207,64,0.15);">Wipro</span>
-            <span style="font-family:Poppins,sans-serif;font-size:11px;color:#64748b;">· GCP Engineer</span>
+            <span style="font-family:Poppins,sans-serif;font-size:11px;color:#64748b;">· Cloud DevOps Engineer</span>
             <span style="font-size:15px;margin-left:4px;">🚀</span>
           </div>
           <div style="display:inline-flex;align-items:center;gap:10px;padding:13px 22px;border-right:1px solid rgba(255,255,255,0.05);white-space:nowrap;">
@@ -914,7 +914,7 @@
             <span style="font-family: Poppins, sans-serif; font-size: 13px; color: #ffffff; font-weight: 600;">Tejasri Patel</span>
             <span style="font-family: Poppins, sans-serif; font-size: 12px; color: #64748b;">joined</span>
             <span style="background: rgba(157,207,64,0.12); border: 1px solid rgba(157,207,64,0.3); color: #9dcf40; font-family: Poppins, sans-serif; font-size: 11px; font-weight: 700; padding: 3px 10px; border-radius: 20px;">Wipro</span>
-            <span style="font-family: Poppins, sans-serif; font-size: 11px; color: #475569;">as GCP Engineer</span>
+            <span style="font-family: Poppins, sans-serif; font-size: 11px; color: #475569;">as DevOps Engineer</span>
           </div>
 
           <div style="display: inline-flex; align-items: center; gap: 10px; padding: 10px 24px; border-right: 1px solid rgba(255,255,255,0.06); white-space: nowrap;">
@@ -1014,7 +1014,7 @@
             <span style="font-family: Poppins, sans-serif; font-size: 13px; color: #ffffff; font-weight: 600;">Tejasri Patel</span>
             <span style="font-family: Poppins, sans-serif; font-size: 12px; color: #64748b;">joined</span>
             <span style="background: rgba(157,207,64,0.12); border: 1px solid rgba(157,207,64,0.3); color: #9dcf40; font-family: Poppins, sans-serif; font-size: 11px; font-weight: 700; padding: 3px 10px; border-radius: 20px;">Wipro</span>
-            <span style="font-family: Poppins, sans-serif; font-size: 11px; color: #475569;">as GCP Engineer</span>
+            <span style="font-family: Poppins, sans-serif; font-size: 11px; color: #475569;">as Cloud Engineer</span>
           </div>
 
           <div style="display: inline-flex; align-items: center; gap: 10px; padding: 10px 24px; border-right: 1px solid rgba(255,255,255,0.06); white-space: nowrap;">
