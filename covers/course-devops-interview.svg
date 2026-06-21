@@ -1,0 +1,47 @@
+<svg width="600" height="400" viewBox="0 0 600 400" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="#070711"/><stop offset="100%" stop-color="#090915"/></linearGradient>
+    <linearGradient id="tl" x1="0%" y1="0%" x2="100%" y2="0%"><stop offset="0%" stop-color="#06b6d4"/><stop offset="100%" stop-color="#22d3ee"/></linearGradient>
+    <linearGradient id="og" x1="0%" y1="0%" x2="100%" y2="0%"><stop offset="0%" stop-color="#e84118"/><stop offset="100%" stop-color="#ff6b35"/></linearGradient>
+    <radialGradient id="gl" cx="65%" cy="40%" r="58%"><stop offset="0%" stop-color="rgba(6,182,212,0.2)"/><stop offset="100%" stop-color="rgba(6,182,212,0)"/></radialGradient>
+  </defs>
+  <rect width="600" height="400" fill="url(#bg)"/>
+  <rect width="600" height="400" fill="url(#gl)"/>
+  <pattern id="dt" width="22" height="22" patternUnits="userSpaceOnUse"><circle cx="11" cy="11" r="0.7" fill="rgba(255,255,255,0.04)"/></pattern>
+  <rect width="600" height="400" fill="url(#dt)"/>
+  <rect x="0" y="0" width="600" height="4" fill="url(#tl)"/>
+  <rect x="16" y="12" width="40" height="18" rx="4" fill="rgba(232,65,24,0.18)" stroke="rgba(232,65,24,0.45)" stroke-width="0.8"/>
+  <text x="36" y="25" font-family="Arial Black,sans-serif" font-size="9" font-weight="900" fill="#e84118" text-anchor="middle">TIF</text>
+  <rect x="390" y="10" width="194" height="22" rx="11" fill="rgba(232,65,24,0.1)" stroke="rgba(232,65,24,0.4)" stroke-width="1"/>
+  <text x="487" y="25" font-family="Arial,sans-serif" font-size="9" font-weight="700" fill="#e84118" text-anchor="middle">IN TELUGU</text>
+  <!-- Main title left -->
+  <text x="28" y="96" font-family="Arial,sans-serif" font-size="13" font-weight="700" fill="#06b6d4" letter-spacing="5">TELUGU DEVOPS</text>
+  <text x="28" y="190" font-family="Arial Black,sans-serif" font-size="100" font-weight="900" fill="#ffffff" letter-spacing="-2">Interview</text>
+  <text x="28" y="256" font-family="Arial Black,sans-serif" font-size="56" font-weight="900" fill="url(#tl)" letter-spacing="2">MASTERY</text>
+  <text x="28" y="298" font-family="Arial Black,sans-serif" font-size="40" font-weight="900" fill="#334155" letter-spacing="4">GUIDE</text>
+  <!-- Feature pills -->
+  <rect x="28" y="318" width="80" height="28" rx="7" fill="rgba(6,182,212,0.1)" stroke="rgba(6,182,212,0.32)" stroke-width="1"/>
+  <text x="68" y="336" font-family="Arial,sans-serif" font-size="10" font-weight="700" fill="#22d3ee" text-anchor="middle">50+ Q&#38;A</text>
+  <rect x="116" y="318" width="90" height="28" rx="7" fill="rgba(6,182,212,0.1)" stroke="rgba(6,182,212,0.32)" stroke-width="1"/>
+  <text x="161" y="336" font-family="Arial,sans-serif" font-size="10" font-weight="700" fill="#22d3ee" text-anchor="middle">Real Scenarios</text>
+  <rect x="214" y="318" width="80" height="28" rx="7" fill="rgba(6,182,212,0.1)" stroke="rgba(6,182,212,0.32)" stroke-width="1"/>
+  <text x="254" y="336" font-family="Arial,sans-serif" font-size="10" font-weight="700" fill="#22d3ee" text-anchor="middle">PDF Notes</text>
+  <!-- Right: large checklist panel -->
+  <line x1="328" y1="10" x2="328" y2="385" stroke="rgba(255,255,255,0.05)" stroke-width="1"/>
+  <rect x="338" y="46" width="246" height="306" rx="12" fill="rgba(6,182,212,0.05)" stroke="rgba(6,182,212,0.16)" stroke-width="1"/>
+  <text x="461" y="72" font-family="Arial,sans-serif" font-size="11" font-weight="700" fill="#06b6d4" text-anchor="middle">TOPICS COVERED</text>
+  <line x1="350" y1="80" x2="572" y2="80" stroke="rgba(6,182,212,0.15)" stroke-width="1"/>
+  <text x="355" y="102" font-family="Arial,sans-serif" font-size="11" fill="#22d3ee">&#10003;  Docker Architecture</text>
+  <text x="355" y="124" font-family="Arial,sans-serif" font-size="11" fill="#22d3ee">&#10003;  Kubernetes Concepts</text>
+  <text x="355" y="146" font-family="Arial,sans-serif" font-size="11" fill="#22d3ee">&#10003;  CI/CD Pipelines</text>
+  <text x="355" y="168" font-family="Arial,sans-serif" font-size="11" fill="#22d3ee">&#10003;  Terraform &#38; IaC</text>
+  <text x="355" y="190" font-family="Arial,sans-serif" font-size="11" fill="#22d3ee">&#10003;  Ansible Playbooks</text>
+  <text x="355" y="212" font-family="Arial,sans-serif" font-size="11" fill="#22d3ee">&#10003;  AWS Services</text>
+  <text x="355" y="234" font-family="Arial,sans-serif" font-size="11" fill="#22d3ee">&#10003;  Linux Commands</text>
+  <text x="355" y="256" font-family="Arial,sans-serif" font-size="11" fill="#22d3ee">&#10003;  GitHub Actions</text>
+  <text x="355" y="278" font-family="Arial,sans-serif" font-size="11" fill="#22d3ee">&#10003;  Jenkins Pipelines</text>
+  <text x="355" y="300" font-family="Arial,sans-serif" font-size="11" fill="#22d3ee">&#10003;  Monitoring &#38; Logs</text>
+  <text x="355" y="322" font-family="Arial,sans-serif" font-size="11" fill="#22d3ee">&#10003;  Helm Charts</text>
+  <text x="355" y="344" font-family="Arial,sans-serif" font-size="11" fill="#22d3ee">&#10003;  Security &#38; RBAC</text>
+  <text x="300" y="392" font-family="Arial,sans-serif" font-size="9" fill="rgba(255,255,255,0.12)" text-anchor="middle">trietreeinfo.graphy.com &#183; Tech IT Factory</text>
+</svg>

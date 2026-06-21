@@ -1,0 +1,52 @@
+<svg width="600" height="400" viewBox="0 0 600 400" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="#020a18"/><stop offset="100%" stop-color="#030c1c"/></linearGradient>
+    <linearGradient id="az" x1="0%" y1="0%" x2="100%" y2="0%"><stop offset="0%" stop-color="#0078D4"/><stop offset="100%" stop-color="#2196f3"/></linearGradient>
+    <linearGradient id="og" x1="0%" y1="0%" x2="100%" y2="0%"><stop offset="0%" stop-color="#e84118"/><stop offset="100%" stop-color="#ff6b35"/></linearGradient>
+    <radialGradient id="gl" cx="28%" cy="50%" r="60%"><stop offset="0%" stop-color="rgba(0,120,212,0.24)"/><stop offset="100%" stop-color="rgba(0,120,212,0)"/></radialGradient>
+    <radialGradient id="gr" cx="78%" cy="35%" r="50%"><stop offset="0%" stop-color="rgba(0,120,212,0.14)"/><stop offset="100%" stop-color="rgba(0,120,212,0)"/></radialGradient>
+  </defs>
+  <rect width="600" height="400" fill="url(#bg)"/>
+  <rect width="600" height="400" fill="url(#gl)"/>
+  <rect width="600" height="400" fill="url(#gr)"/>
+  <pattern id="dt" width="22" height="22" patternUnits="userSpaceOnUse"><circle cx="11" cy="11" r="0.7" fill="rgba(255,255,255,0.04)"/></pattern>
+  <rect width="600" height="400" fill="url(#dt)"/>
+  <rect x="0" y="0" width="600" height="4" fill="url(#az)"/>
+  <!-- Azure logo inspired triangle -->
+  <polygon points="480,40 580,220 380,220" fill="rgba(0,120,212,0.06)" stroke="rgba(0,120,212,0.18)" stroke-width="1.5"/>
+  <polygon points="460,80 540,200 400,200" fill="rgba(0,120,212,0.08)" stroke="rgba(0,120,212,0.12)" stroke-width="1"/>
+  <polygon points="480,110 530,190 440,190" fill="rgba(0,120,212,0.12)" stroke="rgba(0,120,212,0.2)" stroke-width="1"/>
+  <!-- TIF brand -->
+  <rect x="16" y="12" width="40" height="18" rx="4" fill="rgba(232,65,24,0.18)" stroke="rgba(232,65,24,0.45)" stroke-width="0.8"/>
+  <text x="36" y="25" font-family="Arial Black,sans-serif" font-size="9" font-weight="900" fill="#e84118" text-anchor="middle">TIF</text>
+  <rect x="360" y="10" width="224" height="22" rx="11" fill="rgba(0,120,212,0.12)" stroke="rgba(0,120,212,0.4)" stroke-width="1"/>
+  <text x="472" y="25" font-family="Arial,sans-serif" font-size="9" font-weight="700" fill="#0078D4" text-anchor="middle">IN TELUGU</text>
+  <!-- Main title left -->
+  <text x="28" y="94" font-family="Arial,sans-serif" font-size="13" font-weight="700" fill="#0078D4" letter-spacing="4">MICROSOFT</text>
+  <text x="28" y="192" font-family="Arial Black,sans-serif" font-size="98" font-weight="900" fill="#ffffff" letter-spacing="-2">Azure</text>
+  <text x="28" y="258" font-family="Arial Black,sans-serif" font-size="52" font-weight="900" fill="url(#az)" letter-spacing="1">CLOUD ADMIN</text>
+  <text x="28" y="300" font-family="Arial Black,sans-serif" font-size="32" font-weight="900" fill="#334155" letter-spacing="4">MASTER</text>
+  <!-- Right service chips -->
+  <line x1="316" y1="10" x2="316" y2="385" stroke="rgba(255,255,255,0.05)" stroke-width="1"/>
+  <rect x="326" y="48" width="258" height="34" rx="8" fill="rgba(0,120,212,0.12)" stroke="rgba(0,120,212,0.32)" stroke-width="1"/>
+  <text x="366" y="70" font-family="Arial,sans-serif" font-size="12" font-weight="700" fill="#2196f3">Azure VM &#38; VNet</text>
+  <rect x="326" y="88" width="258" height="34" rx="8" fill="rgba(0,120,212,0.12)" stroke="rgba(0,120,212,0.32)" stroke-width="1"/>
+  <text x="366" y="110" font-family="Arial,sans-serif" font-size="12" font-weight="700" fill="#2196f3">Azure AKS</text>
+  <rect x="326" y="128" width="258" height="34" rx="8" fill="rgba(0,120,212,0.12)" stroke="rgba(0,120,212,0.32)" stroke-width="1"/>
+  <text x="366" y="150" font-family="Arial,sans-serif" font-size="12" font-weight="700" fill="#2196f3">Azure DevOps Pipelines</text>
+  <rect x="326" y="168" width="258" height="34" rx="8" fill="rgba(0,120,212,0.12)" stroke="rgba(0,120,212,0.32)" stroke-width="1"/>
+  <text x="366" y="190" font-family="Arial,sans-serif" font-size="12" font-weight="700" fill="#2196f3">Azure Storage</text>
+  <rect x="326" y="208" width="258" height="34" rx="8" fill="rgba(0,120,212,0.12)" stroke="rgba(0,120,212,0.32)" stroke-width="1"/>
+  <text x="366" y="230" font-family="Arial,sans-serif" font-size="12" font-weight="700" fill="#2196f3">Azure Active Directory</text>
+  <rect x="326" y="248" width="258" height="34" rx="8" fill="rgba(0,120,212,0.12)" stroke="rgba(0,120,212,0.32)" stroke-width="1"/>
+  <text x="366" y="270" font-family="Arial,sans-serif" font-size="12" font-weight="700" fill="#2196f3">Azure Functions</text>
+  <rect x="326" y="288" width="258" height="34" rx="8" fill="rgba(0,120,212,0.12)" stroke="rgba(0,120,212,0.32)" stroke-width="1"/>
+  <text x="366" y="310" font-family="Arial,sans-serif" font-size="12" font-weight="700" fill="#2196f3">Monitor &#38; Log Analytics</text>
+  <rect x="326" y="328" width="258" height="34" rx="8" fill="rgba(157,207,64,0.1)" stroke="rgba(157,207,64,0.32)" stroke-width="1"/>
+  <text x="455" y="350" font-family="Arial Black,sans-serif" font-size="12" font-weight="900" fill="#9dcf40" text-anchor="middle">JOB READY</text>
+  <rect x="28" y="322" width="82" height="22" rx="6" fill="rgba(0,120,212,0.1)" stroke="rgba(0,120,212,0.32)" stroke-width="1"/>
+  <text x="69" y="337" font-family="Arial,sans-serif" font-size="9" font-weight="700" fill="#2196f3" text-anchor="middle">Az-104</text>
+  <rect x="118" y="322" width="82" height="22" rx="6" fill="rgba(0,120,212,0.1)" stroke="rgba(0,120,212,0.32)" stroke-width="1"/>
+  <text x="159" y="337" font-family="Arial,sans-serif" font-size="9" font-weight="700" fill="#2196f3" text-anchor="middle">Az-900</text>
+  <text x="300" y="392" font-family="Arial,sans-serif" font-size="9" fill="rgba(255,255,255,0.12)" text-anchor="middle">trietreeinfo.graphy.com &#183; Tech IT Factory</text>
+</svg>

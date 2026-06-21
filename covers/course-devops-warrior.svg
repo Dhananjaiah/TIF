@@ -1,0 +1,43 @@
+<svg width="600" height="400" viewBox="0 0 600 400" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="#080508"/><stop offset="100%" stop-color="#0d0905"/></linearGradient>
+    <linearGradient id="gd" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="#fbbf24"/><stop offset="50%" stop-color="#f59e0b"/><stop offset="100%" stop-color="#d97706"/></linearGradient>
+    <linearGradient id="og" x1="0%" y1="0%" x2="100%" y2="0%"><stop offset="0%" stop-color="#e84118"/><stop offset="100%" stop-color="#ff6b35"/></linearGradient>
+    <radialGradient id="gl" cx="72%" cy="45%" r="55%"><stop offset="0%" stop-color="rgba(251,191,36,0.2)"/><stop offset="100%" stop-color="rgba(251,191,36,0)"/></radialGradient>
+    <radialGradient id="gl2" cx="20%" cy="55%" r="45%"><stop offset="0%" stop-color="rgba(232,65,24,0.18)"/><stop offset="100%" stop-color="rgba(232,65,24,0)"/></radialGradient>
+  </defs>
+  <rect width="600" height="400" fill="url(#bg)"/>
+  <rect width="600" height="400" fill="url(#gl)"/>
+  <rect width="600" height="400" fill="url(#gl2)"/>
+  <pattern id="dt" width="22" height="22" patternUnits="userSpaceOnUse"><circle cx="11" cy="11" r="0.7" fill="rgba(255,255,255,0.04)"/></pattern>
+  <rect width="600" height="400" fill="url(#dt)"/>
+  <rect x="0" y="0" width="600" height="4" fill="url(#gd)"/>
+  <!-- Large shield right side -->
+  <path d="M 480 30 L 580 62 L 580 190 C 580 270 530 320 480 350 C 430 320 380 270 380 190 L 380 62 Z" fill="rgba(251,191,36,0.06)" stroke="rgba(251,191,36,0.18)" stroke-width="1.5"/>
+  <path d="M 480 54 L 558 80 L 558 190 C 558 258 518 302 480 328 C 442 302 402 258 402 190 L 402 80 Z" fill="rgba(251,191,36,0.06)" stroke="rgba(251,191,36,0.1)" stroke-width="1"/>
+  <path d="M 480 78 L 536 98 L 536 190 C 536 246 506 282 480 306 C 454 282 424 246 424 190 L 424 98 Z" fill="rgba(251,191,36,0.08)" stroke="rgba(251,191,36,0.14)" stroke-width="1"/>
+  <text x="480" y="210" font-family="Arial,sans-serif" font-size="60" fill="rgba(251,191,36,0.18)" text-anchor="middle">&#9876;</text>
+  <!-- TIF brand -->
+  <rect x="16" y="12" width="40" height="18" rx="4" fill="rgba(232,65,24,0.18)" stroke="rgba(232,65,24,0.45)" stroke-width="0.8"/>
+  <text x="36" y="25" font-family="Arial Black,sans-serif" font-size="9" font-weight="900" fill="#e84118" text-anchor="middle">TIF</text>
+  <rect x="386" y="10" width="198" height="22" rx="11" fill="rgba(251,191,36,0.1)" stroke="rgba(251,191,36,0.4)" stroke-width="1"/>
+  <text x="485" y="25" font-family="Arial,sans-serif" font-size="10" font-weight="700" fill="#fbbf24" text-anchor="middle">FULL COURSE</text>
+  <!-- Main title -->
+  <text x="28" y="98" font-family="Arial,sans-serif" font-size="13" font-weight="700" fill="#fbbf24" letter-spacing="5">COMPLETE</text>
+  <text x="28" y="210" font-family="Arial Black,sans-serif" font-size="118" font-weight="900" fill="#ffffff" letter-spacing="-3">DevOps</text>
+  <text x="28" y="286" font-family="Arial Black,sans-serif" font-size="76" font-weight="900" fill="url(#gd)" letter-spacing="2">WARRIOR</text>
+  <!-- Tool chips bottom -->
+  <rect x="28" y="308" width="72" height="28" rx="7" fill="rgba(251,191,36,0.1)" stroke="rgba(251,191,36,0.32)" stroke-width="1"/>
+  <text x="64" y="326" font-family="Arial,sans-serif" font-size="10" font-weight="700" fill="#fbbf24" text-anchor="middle">Docker</text>
+  <rect x="108" y="308" width="72" height="28" rx="7" fill="rgba(251,191,36,0.1)" stroke="rgba(251,191,36,0.32)" stroke-width="1"/>
+  <text x="144" y="326" font-family="Arial,sans-serif" font-size="10" font-weight="700" fill="#fbbf24" text-anchor="middle">K8s</text>
+  <rect x="188" y="308" width="72" height="28" rx="7" fill="rgba(251,191,36,0.1)" stroke="rgba(251,191,36,0.32)" stroke-width="1"/>
+  <text x="224" y="326" font-family="Arial,sans-serif" font-size="10" font-weight="700" fill="#fbbf24" text-anchor="middle">AWS</text>
+  <rect x="28" y="344" width="80" height="28" rx="7" fill="rgba(251,191,36,0.1)" stroke="rgba(251,191,36,0.32)" stroke-width="1"/>
+  <text x="68" y="362" font-family="Arial,sans-serif" font-size="10" font-weight="700" fill="#fbbf24" text-anchor="middle">Terraform</text>
+  <rect x="116" y="344" width="72" height="28" rx="7" fill="rgba(251,191,36,0.1)" stroke="rgba(251,191,36,0.32)" stroke-width="1"/>
+  <text x="152" y="362" font-family="Arial,sans-serif" font-size="10" font-weight="700" fill="#fbbf24" text-anchor="middle">Ansible</text>
+  <rect x="196" y="344" width="72" height="28" rx="7" fill="rgba(251,191,36,0.1)" stroke="rgba(251,191,36,0.32)" stroke-width="1"/>
+  <text x="232" y="362" font-family="Arial,sans-serif" font-size="10" font-weight="700" fill="#fbbf24" text-anchor="middle">Jenkins</text>
+  <text x="300" y="392" font-family="Arial,sans-serif" font-size="9" fill="rgba(255,255,255,0.12)" text-anchor="middle">trietreeinfo.graphy.com &#183; Tech IT Factory</text>
+</svg>

@@ -1,0 +1,47 @@
+<svg width="600" height="400" viewBox="0 0 600 400" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="#020a14"/><stop offset="100%" stop-color="#030c18"/></linearGradient>
+    <linearGradient id="dk" x1="0%" y1="0%" x2="100%" y2="0%"><stop offset="0%" stop-color="#2496ED"/><stop offset="100%" stop-color="#41a6f5"/></linearGradient>
+    <linearGradient id="og" x1="0%" y1="0%" x2="100%" y2="0%"><stop offset="0%" stop-color="#e84118"/><stop offset="100%" stop-color="#ff6b35"/></linearGradient>
+    <radialGradient id="gl" cx="30%" cy="50%" r="60%"><stop offset="0%" stop-color="rgba(36,150,237,0.24)"/><stop offset="100%" stop-color="rgba(36,150,237,0)"/></radialGradient>
+  </defs>
+  <rect width="600" height="400" fill="url(#bg)"/><rect width="600" height="400" fill="url(#gl)"/>
+  <pattern id="dt" width="22" height="22" patternUnits="userSpaceOnUse"><circle cx="11" cy="11" r="0.7" fill="rgba(255,255,255,0.04)"/></pattern>
+  <rect width="600" height="400" fill="url(#dt)"/>
+  <rect x="0" y="0" width="600" height="4" fill="url(#dk)"/>
+  <rect x="16" y="12" width="40" height="18" rx="4" fill="rgba(232,65,24,0.18)" stroke="rgba(232,65,24,0.45)" stroke-width="0.8"/>
+  <text x="36" y="25" font-family="Arial Black,sans-serif" font-size="9" font-weight="900" fill="#e84118" text-anchor="middle">TIF</text>
+  <rect x="348" y="10" width="236" height="22" rx="11" fill="rgba(36,150,237,0.12)" stroke="rgba(36,150,237,0.4)" stroke-width="1"/>
+  <text x="466" y="25" font-family="Arial,sans-serif" font-size="9" font-weight="700" fill="#2496ED" text-anchor="middle">BEGINNER FRIENDLY &#183; TELUGU</text>
+  <text x="28" y="92" font-family="Arial,sans-serif" font-size="12" font-weight="700" fill="#2496ED" letter-spacing="5">CONTAINERIZATION</text>
+  <text x="28" y="196" font-family="Arial Black,sans-serif" font-size="106" font-weight="900" fill="#ffffff" letter-spacing="-3">Docker</text>
+  <text x="28" y="260" font-family="Arial Black,sans-serif" font-size="52" font-weight="900" fill="url(#dk)" letter-spacing="1">CONTAINERS</text>
+  <text x="28" y="304" font-family="Arial Black,sans-serif" font-size="40" font-weight="900" fill="#2496ED" letter-spacing="2">FOR DEVOPS</text>
+  <rect x="28" y="324" width="82" height="28" rx="7" fill="rgba(36,150,237,0.1)" stroke="rgba(36,150,237,0.32)" stroke-width="1"/>
+  <text x="69" y="342" font-family="Arial,sans-serif" font-size="10" font-weight="700" fill="#41a6f5" text-anchor="middle">Images</text>
+  <rect x="118" y="324" width="82" height="28" rx="7" fill="rgba(36,150,237,0.1)" stroke="rgba(36,150,237,0.32)" stroke-width="1"/>
+  <text x="159" y="342" font-family="Arial,sans-serif" font-size="10" font-weight="700" fill="#41a6f5" text-anchor="middle">Volumes</text>
+  <rect x="208" y="324" width="82" height="28" rx="7" fill="rgba(36,150,237,0.1)" stroke="rgba(36,150,237,0.32)" stroke-width="1"/>
+  <text x="249" y="342" font-family="Arial,sans-serif" font-size="10" font-weight="700" fill="#41a6f5" text-anchor="middle">Networks</text>
+  <line x1="320" y1="10" x2="320" y2="385" stroke="rgba(255,255,255,0.05)" stroke-width="1"/>
+  <rect x="332" y="50" width="58" height="42" rx="6" fill="rgba(36,150,237,0.15)" stroke="rgba(36,150,237,0.4)" stroke-width="1"/>
+  <text x="361" y="76" font-family="Arial,sans-serif" font-size="9" fill="#2496ED" text-anchor="middle">nginx</text>
+  <rect x="398" y="50" width="58" height="42" rx="6" fill="rgba(36,150,237,0.15)" stroke="rgba(36,150,237,0.4)" stroke-width="1"/>
+  <text x="427" y="76" font-family="Arial,sans-serif" font-size="9" fill="#2496ED" text-anchor="middle">mysql</text>
+  <rect x="464" y="50" width="58" height="42" rx="6" fill="rgba(36,150,237,0.15)" stroke="rgba(36,150,237,0.4)" stroke-width="1"/>
+  <text x="493" y="76" font-family="Arial,sans-serif" font-size="9" fill="#2496ED" text-anchor="middle">redis</text>
+  <rect x="332" y="100" width="190" height="30" rx="0" fill="rgba(36,150,237,0.08)" stroke="rgba(36,150,237,0.2)" stroke-width="1"/>
+  <text x="427" y="119" font-family="Arial,sans-serif" font-size="9" fill="#64748b" text-anchor="middle">Docker Compose</text>
+  <rect x="332" y="140" width="252" height="26" rx="5" fill="rgba(36,150,237,0.06)" stroke="rgba(36,150,237,0.18)" stroke-width="1"/>
+  <text x="458" y="157" font-family="Arial,sans-serif" font-size="9" fill="#475569" text-anchor="middle">Docker Host</text>
+  <text x="334" y="188" font-family="Courier New,monospace" font-size="9" fill="#2496ED">FROM node:18-alpine</text>
+  <text x="334" y="206" font-family="Courier New,monospace" font-size="9" fill="#64748b">WORKDIR /app</text>
+  <text x="334" y="224" font-family="Courier New,monospace" font-size="9" fill="#64748b">COPY . .</text>
+  <text x="334" y="242" font-family="Courier New,monospace" font-size="9" fill="#64748b">RUN npm install</text>
+  <text x="334" y="260" font-family="Courier New,monospace" font-size="9" fill="#2496ED">EXPOSE 3000</text>
+  <text x="334" y="278" font-family="Courier New,monospace" font-size="9" fill="#2496ED">CMD ["node","app.js"]</text>
+  <rect x="334" y="300" width="250" height="52" rx="10" fill="rgba(36,150,237,0.08)" stroke="rgba(36,150,237,0.28)" stroke-width="1"/>
+  <text x="459" y="320" font-family="Arial Black,sans-serif" font-size="12" font-weight="900" fill="#2496ED" text-anchor="middle">SIMPLIFIED</text>
+  <text x="459" y="338" font-family="Arial,sans-serif" font-size="9" fill="#64748b" text-anchor="middle">Beginners &#183; Telugu Medium</text>
+  <text x="300" y="392" font-family="Arial,sans-serif" font-size="9" fill="rgba(255,255,255,0.12)" text-anchor="middle">trietreeinfo.graphy.com &#183; Tech IT Factory</text>
+</svg>

@@ -1,0 +1,36 @@
+<div data-cat="114" class="is-section is-section-100 is-box" id="1699429107404" style="background-color: #070711; min-height: 80vh; display: flex; align-items: center;">
+	<div class="is-boxes" style="width: 100%;">
+		<div class="is-box-centered">
+			<div class="is-container container is-content-1050">
+				<div class="row clearfix">
+					<div class="column full center">
+
+						<!-- Success icon -->
+						<div style="width: 80px; height: 80px; border-radius: 50%; background: rgba(157,207,64,0.12); border: 2px solid rgba(157,207,64,0.4); display: inline-flex; align-items: center; justify-content: center; margin-bottom: 24px;">
+							<i class="icon ion-android-happy" style="color: #9dcf40; font-size: 42px; line-height: 1;"></i>
+						</div>
+
+						<h1 style="font-size: 42px; font-weight: 900; letter-spacing: 2px; color: #e84118; margin-bottom: 8px;">THANK YOU!</h1>
+
+						<p style="font-size: 20px; font-weight: 500; color: #ffffff; margin-bottom: 8px;">Your order was successful.</p>
+
+						<p style="font-size: 16px; color: #64748b; line-height: 1.7; margin-bottom: 6px;">
+							Need help? Write to us at <span style="color: #e84118; font-weight: 600;">{{SUPPORT-EMAIL}}</span>
+						</p>
+
+						<p style="font-size: 14px; color: #475569; margin-bottom: 36px;">
+							Order ID: <span style="color: #94a3b8;">{{ORDER-ID}}</span> &nbsp;|&nbsp; Transaction ID: <span style="color: #94a3b8;">{{TXN-ID}}</span>
+						</p>
+
+						<div>
+							<a href="#" id="continueBtn" style="display: inline-flex; align-items: center; gap: 8px; background: linear-gradient(135deg, #e84118, #ff6b35); color: #ffffff; padding: 13px 32px; border-radius: 8px; font-family: 'Poppins', sans-serif; font-size: 14px; font-weight: 700; letter-spacing: 1px; text-transform: uppercase; text-decoration: none; box-shadow: 0 4px 18px rgba(232,65,24,0.4);">
+								Continue Learning →
+							</a>
+						</div>
+
+					</div>
+				</div>
+			</div>
+		</div>
+	</div>
+</div>

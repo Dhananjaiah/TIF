@@ -1,0 +1,438 @@
+.tif-header {
+	background: rgba(7, 7, 17, 0.97);
+	border-bottom: 1px solid rgba(232, 65, 24, 0.18);
+	backdrop-filter: blur(16px);
+	-webkit-backdrop-filter: blur(16px);
+	width: 100%;
+	font-family: 'Poppins', sans-serif;
+	box-shadow: 0 2px 32px rgba(0,0,0,0.5);
+}
+.tif-header-inner {
+	max-width: 1200px;
+	margin: 0 auto;
+	padding: 0 28px;
+	display: flex;
+	align-items: center;
+	justify-content: space-between;
+	height: 68px;
+}
+.tif-logo {
+	display: flex;
+	align-items: center;
+	gap: 11px;
+	text-decoration: none;
+	flex-shrink: 0;
+}
+.tif-logo img {
+	height: 36px;
+	width: auto;
+	border-radius: 7px;
+	box-shadow: 0 2px 10px rgba(232,65,24,0.3);
+}
+.tif-logo-text {
+	display: flex;
+	flex-direction: column;
+	line-height: 1.15;
+}
+.tif-logo-name {
+	font-size: 15px;
+	font-weight: 800;
+	color: #ffffff;
+	letter-spacing: -0.3px;
+}
+.tif-logo-sub {
+	font-size: 9px;
+	font-weight: 600;
+	color: #e84118;
+	text-transform: uppercase;
+	letter-spacing: 2px;
+}
+.tif-nav {
+	display: flex;
+	align-items: center;
+	gap: 4px;
+	list-style: none;
+	margin: 0 24px;
+	padding: 0;
+}
+.tif-nav li a {
+	font-family: 'Poppins', sans-serif;
+	font-size: 13px;
+	font-weight: 500;
+	color: #94a3b8;
+	text-decoration: none;
+	padding: 7px 16px;
+	border-radius: 7px;
+	display: block;
+	transition: color 0.2s ease, background 0.2s ease;
+	white-space: nowrap;
+}
+.tif-nav li a:hover {
+	color: #ffffff;
+	background: rgba(255,255,255,0.06);
+}
+.tif-nav li a.tif-active {
+	color: #e84118;
+	background: rgba(232,65,24,0.08);
+}
+.tif-nav-dot {
+	width: 4px;
+	height: 4px;
+	border-radius: 50%;
+	background: rgba(255,255,255,0.12);
+	margin: 0 2px;
+	flex-shrink: 0;
+}
+.tif-actions {
+	display: flex;
+	align-items: center;
+	gap: 14px;
+	flex-shrink: 0;
+}
+.tif-cart-btn {
+	position: relative;
+	display: inline-flex;
+	align-items: center;
+	justify-content: center;
+	width: 38px;
+	height: 38px;
+	color: #94a3b8;
+	background: rgba(255,255,255,0.05);
+	border: 1px solid rgba(255,255,255,0.1);
+	border-radius: 8px;
+	text-decoration: none;
+	transition: all 0.2s ease;
+}
+.tif-cart-btn:hover {
+	color: #ffffff;
+	border-color: rgba(255,255,255,0.25);
+	background: rgba(255,255,255,0.08);
+}
+.tif-cart-btn[data-badge]:not([data-badge="0"])::after {
+	content: attr(data-badge);
+	position: absolute;
+	top: -6px;
+	right: -6px;
+	background: #e84118;
+	color: #fff;
+	font-family: 'Poppins', sans-serif;
+	font-size: 9px;
+	font-weight: 700;
+	width: 16px;
+	height: 16px;
+	border-radius: 50%;
+	display: flex;
+	align-items: center;
+	justify-content: center;
+}
+.tif-yt-btn {
+	display: inline-flex;
+	align-items: center;
+	gap: 6px;
+	text-decoration: none;
+	background: rgba(255,255,255,0.05);
+	border: 1px solid rgba(255,255,255,0.1);
+	color: #94a3b8;
+	border-radius: 8px;
+	padding: 8px 14px;
+	font-family: 'Poppins', sans-serif;
+	font-size: 11px;
+	font-weight: 600;
+	letter-spacing: 0.5px;
+	transition: all 0.2s ease;
+}
+.tif-yt-btn:hover {
+	border-color: rgba(255,0,0,0.4);
+	color: #ff4444;
+	background: rgba(255,0,0,0.06);
+}
+.tif-login-btn {
+	display: inline-flex;
+	align-items: center;
+	text-decoration: none;
+	color: #94a3b8;
+	font-family: 'Poppins', sans-serif;
+	font-size: 13px;
+	font-weight: 500;
+	padding: 9px 16px;
+	border-radius: 8px;
+	border: 1px solid rgba(255,255,255,0.1);
+	transition: all 0.2s ease;
+	white-space: nowrap;
+}
+.tif-login-btn:hover {
+	color: #ffffff;
+	border-color: rgba(255,255,255,0.25);
+	background: rgba(255,255,255,0.05);
+}
+.tif-cta-btn {
+	display: inline-flex;
+	align-items: center;
+	gap: 6px;
+	text-decoration: none;
+	background: linear-gradient(135deg, #e84118, #ff6b35);
+	color: #ffffff;
+	border-radius: 8px;
+	padding: 10px 22px;
+	font-family: 'Poppins', sans-serif;
+	font-size: 12px;
+	font-weight: 700;
+	letter-spacing: 1px;
+	text-transform: uppercase;
+	box-shadow: 0 4px 18px rgba(232,65,24,0.4);
+	transition: transform 0.2s ease, box-shadow 0.2s ease;
+	white-space: nowrap;
+}
+.tif-cta-btn:hover {
+	transform: translateY(-2px);
+	box-shadow: 0 8px 28px rgba(232,65,24,0.58);
+}
+.tif-hamburger {
+	display: none;
+	flex-direction: column;
+	gap: 5px;
+	cursor: pointer;
+	padding: 6px;
+	background: none;
+	border: none;
+}
+.tif-hamburger span {
+	display: block;
+	width: 22px;
+	height: 2px;
+	background: #94a3b8;
+	border-radius: 2px;
+	transition: all 0.3s ease;
+}
+.tif-mobile-menu {
+	display: none;
+	flex-direction: column;
+	background: #0a0a0f;
+	border-top: 1px solid rgba(232,65,24,0.15);
+	padding: 16px 24px 20px;
+}
+.tif-mobile-menu a {
+	font-family: 'Poppins', sans-serif;
+	font-size: 14px;
+	font-weight: 500;
+	color: #94a3b8;
+	text-decoration: none;
+	padding: 12px 0;
+	border-bottom: 1px solid rgba(255,255,255,0.05);
+	display: block;
+	transition: color 0.2s ease;
+}
+.tif-mobile-menu a:last-child { border-bottom: none; }
+.tif-mobile-menu a:hover { color: #e84118; }
+.tif-mobile-cta {
+	margin-top: 16px;
+	display: block;
+	text-align: center;
+	text-decoration: none;
+	background: linear-gradient(135deg, #e84118, #ff6b35);
+	color: #ffffff;
+	border-radius: 8px;
+	padding: 13px 20px;
+	font-family: 'Poppins', sans-serif;
+	font-size: 13px;
+	font-weight: 700;
+	letter-spacing: 1px;
+	text-transform: uppercase;
+}
+/* ── WHITE GAP FIX ── */
+body {
+	background: #070711 !important;
+}
+
+/* ── MEMBERSHIP PAGES — restore white background ── */
+body:has(.telegram-community-grid),
+body:has(.plan-card-new),
+body:has(.unified-container) {
+	background: #ffffff !important;
+}
+
+/* Membership listing cards (/memberships) */
+.telegram-community-card {
+	background: #ffffff !important;
+	border: 1px solid #e5e7eb !important;
+	border-radius: 16px !important;
+	overflow: hidden !important;
+	transition: transform 0.2s ease, box-shadow 0.2s ease !important;
+	text-decoration: none !important;
+	color: inherit !important;
+}
+.telegram-community-card:hover {
+	transform: translateY(-4px) !important;
+	box-shadow: 0 12px 40px rgba(232,65,24,0.15) !important;
+	border-color: rgba(232,65,24,0.4) !important;
+}
+.telegram-community-card .title { color: #111827 !important; font-weight: 700 !important; }
+.telegram-community-card .price { color: #e84118 !important; font-weight: 800 !important; }
+.telegram-community-card .recur-period { color: #6b7280 !important; }
+.telegram-community-card .mrp { color: #9ca3af !important; text-decoration: line-through !important; }
+.telegram-community-card .subscription-type { color: #6b7280 !important; }
+.telegram-community-card .subscription-type i { color: #e84118 !important; }
+
+/* Individual membership detail page */
+.unified-container { color: #111827 !important; }
+.unified-title { color: #111827 !important; font-weight: 800 !important; }
+.unified-description { color: #374151 !important; }
+.unified-plans-title { color: #111827 !important; }
+.included-title { color: #111827 !important; }
+.course-title { color: #111827 !important; }
+.course-instructor { color: #6b7280 !important; }
+.faq-question h3 { color: #111827 !important; }
+.faq-answer p { color: #374151 !important; }
+.breadcrumb-link, .breadcrumb-current { color: #6b7280 !important; }
+
+/* Plan cards — orange branding */
+.plan-card-new {
+	background: #ffffff !important;
+	border: 1px solid #e5e7eb !important;
+	border-radius: 16px !important;
+	overflow: hidden !important;
+}
+.plan-card-new.selected {
+	border-color: rgba(232,65,24,0.5) !important;
+	box-shadow: 0 0 0 2px rgba(232,65,24,0.2) !important;
+}
+.plan-card-new .plan-title { color: #111827 !important; }
+.plan-card-new .plan-price-amount { color: #e84118 !important; font-weight: 800 !important; }
+.plan-card-new .plan-price-old { color: #9ca3af !important; text-decoration: line-through !important; }
+.plan-card-new .plan-discount-badge {
+	background: #e84118 !important;
+	color: #ffffff !important;
+	border-radius: 6px !important;
+}
+.plan-card-new .plan-validity { color: #6b7280 !important; }
+.plan-card-new .plan-validity i { color: #e84118 !important; }
+.plan-card-new .plan-subscription-info { color: #6b7280 !important; }
+.plan-card-new .plan-cta-btn {
+	background: linear-gradient(135deg, #e84118, #ff6b35) !important;
+	color: #ffffff !important;
+	border: none !important;
+	border-radius: 8px !important;
+	font-weight: 700 !important;
+}
+
+/* ── STORE / COURSES PAGE DARK THEME ── */
+.spectre .main.container {
+	background: transparent !important;
+}
+.spectre .card {
+	background: #111827 !important;
+	border: 1px solid rgba(255,255,255,0.08) !important;
+	border-radius: 12px !important;
+	transition: transform 0.2s ease, border-color 0.2s ease, box-shadow 0.2s ease !important;
+	text-decoration: none !important;
+}
+.spectre .card:hover {
+	border-color: rgba(232,65,24,0.45) !important;
+	transform: translateY(-3px) !important;
+	box-shadow: 0 8px 28px rgba(0,0,0,0.5) !important;
+}
+.spectre .ctitle {
+	color: #ffffff !important;
+	font-weight: 600 !important;
+}
+.spectre .card-body {
+	background: transparent !important;
+}
+.spectre .card-body .text-gray {
+	color: #64748b !important;
+}
+.spectre .card-footer {
+	color: #e84118 !important;
+	font-weight: 700 !important;
+	background: transparent !important;
+	border-top: 1px solid rgba(255,255,255,0.06) !important;
+}
+.spectre .card-footer strike {
+	color: #475569 !important;
+	font-weight: 400 !important;
+}
+.spectre .text-dark {
+	color: #94a3b8 !important;
+}
+.spectre .text-primary {
+	color: #e84118 !important;
+}
+.spectre .categoriesBtn .btn-primary {
+	background: #e84118 !important;
+	border-color: #e84118 !important;
+	border-radius: 8px !important;
+}
+.spectre .menu {
+	background: #111827 !important;
+	border: 1px solid rgba(255,255,255,0.1) !important;
+	border-radius: 8px !important;
+}
+.spectre .menu .menu-item a {
+	color: #94a3b8 !important;
+}
+.spectre .menu .menu-item a:hover {
+	background: rgba(232,65,24,0.1) !important;
+	color: #e84118 !important;
+}
+
+/* ── SCROLLING TICKER ── */
+.tif-ticker {
+	background: #0a0a0f;
+	border-bottom: 1px solid rgba(232,65,24,0.12);
+	overflow: hidden;
+	padding: 12px 0;
+	width: 100%;
+}
+.tif-ticker-track {
+	display: flex;
+	align-items: center;
+	width: max-content;
+	animation: tif-scroll 40s linear infinite;
+}
+.tif-ticker-track:hover {
+	animation-play-state: paused;
+}
+.tif-ticker-item {
+	display: inline-flex;
+	align-items: center;
+	gap: 10px;
+	padding: 0 32px;
+	white-space: nowrap;
+	font-family: 'Poppins', sans-serif;
+	font-size: 15px;
+	font-weight: 600;
+	color: #94a3b8;
+	letter-spacing: 0.3px;
+}
+.tif-ticker-item:hover {
+	color: #ffffff;
+}
+.tif-dot {
+	width: 8px;
+	height: 8px;
+	border-radius: 50%;
+	background: rgba(255,255,255,0.2);
+	flex-shrink: 0;
+}
+.tif-dot.orange {
+	background: #e84118;
+	box-shadow: 0 0 6px rgba(232,65,24,0.6);
+}
+.tif-dot.green {
+	background: #9dcf40;
+	box-shadow: 0 0 6px rgba(157,207,64,0.5);
+}
+@keyframes tif-scroll {
+	0%   { transform: translateX(0); }
+	100% { transform: translateX(-50%); }
+}
+
+@media (max-width: 900px) {
+	.tif-nav { display: none; }
+	.tif-yt-btn { display: none; }
+	.tif-hamburger { display: flex; }
+}
+@media (max-width: 480px) {
+	.tif-logo-text { display: none; }
+	.tif-header-inner { padding: 0 16px; }
+}

@@ -1,0 +1,51 @@
+<svg width="600" height="400" viewBox="0 0 600 400" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="#020a1c"/><stop offset="100%" stop-color="#030c1e"/></linearGradient>
+    <linearGradient id="kb" x1="0%" y1="0%" x2="100%" y2="0%"><stop offset="0%" stop-color="#326CE5"/><stop offset="100%" stop-color="#4d87f5"/></linearGradient>
+    <linearGradient id="og" x1="0%" y1="0%" x2="100%" y2="0%"><stop offset="0%" stop-color="#e84118"/><stop offset="100%" stop-color="#ff6b35"/></linearGradient>
+    <radialGradient id="gl" cx="72%" cy="46%" r="55%"><stop offset="0%" stop-color="rgba(50,108,229,0.22)"/><stop offset="100%" stop-color="rgba(50,108,229,0)"/></radialGradient>
+  </defs>
+  <rect width="600" height="400" fill="url(#bg)"/>
+  <rect width="600" height="400" fill="url(#gl)"/>
+  <pattern id="dt" width="22" height="22" patternUnits="userSpaceOnUse"><circle cx="11" cy="11" r="0.7" fill="rgba(255,255,255,0.04)"/></pattern>
+  <rect width="600" height="400" fill="url(#dt)"/>
+  <rect x="0" y="0" width="600" height="4" fill="url(#kb)"/>
+  <!-- Large K8s wheel right -->
+  <circle cx="475" cy="196" r="152" fill="none" stroke="rgba(50,108,229,0.08)" stroke-width="1.5"/>
+  <circle cx="475" cy="196" r="112" fill="none" stroke="rgba(50,108,229,0.12)" stroke-width="1.5"/>
+  <circle cx="475" cy="196" r="72" fill="none" stroke="rgba(50,108,229,0.18)" stroke-width="1.5"/>
+  <circle cx="475" cy="196" r="30" fill="rgba(50,108,229,0.22)" stroke="rgba(50,108,229,0.58)" stroke-width="2"/>
+  <text x="475" y="204" font-family="Arial Black,sans-serif" font-size="14" fill="#4d87f5" text-anchor="middle">K8s</text>
+  <line x1="475" y1="44" x2="475" y2="166" stroke="rgba(50,108,229,0.28)" stroke-width="2"/>
+  <line x1="475" y1="226" x2="475" y2="348" stroke="rgba(50,108,229,0.28)" stroke-width="2"/>
+  <line x1="323" y1="196" x2="445" y2="196" stroke="rgba(50,108,229,0.28)" stroke-width="2"/>
+  <line x1="505" y1="196" x2="627" y2="196" stroke="rgba(50,108,229,0.28)" stroke-width="2"/>
+  <line x1="344" y1="65" x2="407" y2="152" stroke="rgba(50,108,229,0.2)" stroke-width="2"/>
+  <line x1="606" y1="65" x2="543" y2="152" stroke="rgba(50,108,229,0.2)" stroke-width="2"/>
+  <line x1="344" y1="327" x2="407" y2="240" stroke="rgba(50,108,229,0.2)" stroke-width="2"/>
+  <line x1="606" y1="327" x2="543" y2="240" stroke="rgba(50,108,229,0.2)" stroke-width="2"/>
+  <!-- TIF brand -->
+  <rect x="16" y="12" width="40" height="18" rx="4" fill="rgba(232,65,24,0.18)" stroke="rgba(232,65,24,0.45)" stroke-width="0.8"/>
+  <text x="36" y="25" font-family="Arial Black,sans-serif" font-size="9" font-weight="900" fill="#e84118" text-anchor="middle">TIF</text>
+  <rect x="330" y="10" width="254" height="22" rx="11" fill="rgba(157,207,64,0.1)" stroke="rgba(157,207,64,0.38)" stroke-width="1"/>
+  <text x="457" y="25" font-family="Arial,sans-serif" font-size="9" font-weight="700" fill="#9dcf40" text-anchor="middle">&#x2713; JOB READY</text>
+  <!-- Main left title -->
+  <text x="28" y="94" font-family="Arial,sans-serif" font-size="12" font-weight="700" fill="#326CE5" letter-spacing="4">KUBERNETES</text>
+  <text x="28" y="196" font-family="Arial Black,sans-serif" font-size="108" font-weight="900" fill="#ffffff" letter-spacing="-3">K8s</text>
+  <text x="28" y="250" font-family="Arial Black,sans-serif" font-size="36" font-weight="900" fill="url(#kb)" letter-spacing="1">BASICS TO ADVANCED</text>
+  <text x="28" y="292" font-family="Arial Black,sans-serif" font-size="40" font-weight="900" fill="#9dcf40" letter-spacing="3">JOB READY</text>
+  <!-- Learning path chips -->
+  <rect x="28" y="314" width="72" height="28" rx="7" fill="rgba(50,108,229,0.12)" stroke="rgba(50,108,229,0.35)" stroke-width="1"/>
+  <text x="64" y="332" font-family="Arial,sans-serif" font-size="10" font-weight="700" fill="#4d87f5" text-anchor="middle">Pods</text>
+  <rect x="108" y="314" width="72" height="28" rx="7" fill="rgba(50,108,229,0.12)" stroke="rgba(50,108,229,0.35)" stroke-width="1"/>
+  <text x="144" y="332" font-family="Arial,sans-serif" font-size="10" font-weight="700" fill="#4d87f5" text-anchor="middle">Services</text>
+  <rect x="188" y="314" width="72" height="28" rx="7" fill="rgba(50,108,229,0.12)" stroke="rgba(50,108,229,0.35)" stroke-width="1"/>
+  <text x="224" y="332" font-family="Arial,sans-serif" font-size="10" font-weight="700" fill="#4d87f5" text-anchor="middle">Helm</text>
+  <rect x="28" y="350" width="72" height="22" rx="6" fill="rgba(50,108,229,0.12)" stroke="rgba(50,108,229,0.35)" stroke-width="1"/>
+  <text x="64" y="365" font-family="Arial,sans-serif" font-size="9" font-weight="700" fill="#4d87f5" text-anchor="middle">RBAC</text>
+  <rect x="108" y="350" width="72" height="22" rx="6" fill="rgba(50,108,229,0.12)" stroke="rgba(50,108,229,0.35)" stroke-width="1"/>
+  <text x="144" y="365" font-family="Arial,sans-serif" font-size="9" font-weight="700" fill="#4d87f5" text-anchor="middle">Storage</text>
+  <rect x="188" y="350" width="72" height="22" rx="6" fill="rgba(50,108,229,0.12)" stroke="rgba(50,108,229,0.35)" stroke-width="1"/>
+  <text x="224" y="365" font-family="Arial,sans-serif" font-size="9" font-weight="700" fill="#4d87f5" text-anchor="middle">Network</text>
+  <text x="300" y="392" font-family="Arial,sans-serif" font-size="9" fill="rgba(255,255,255,0.12)" text-anchor="middle">trietreeinfo.graphy.com &#183; Tech IT Factory</text>
+</svg>

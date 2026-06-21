@@ -1,0 +1,101 @@
+<link href="//fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+<header class="tif-header">
+	<div class="tif-header-inner">
+
+		<!-- Logo -->
+		<a href="/" class="tif-logo">
+			<img src="/s/pages/assets/images/7Syadtiflogoresized01.jpg" onerror="this.src='https://d502jbuhuh9wk.cloudfront.net/logos/63a04c05e4b0a7b1ab4df1b4.png?v=4'" alt="Tech IT Factory">
+			<div class="tif-logo-text">
+				<span class="tif-logo-name">Tech IT Factory</span>
+				<span class="tif-logo-sub">#1 IT Platform in Telugu</span>
+			</div>
+		</a>
+
+		<!-- Desktop Nav -->
+		<nav>
+			<ul class="tif-nav">
+				<li><a href="/" class="tif-active">Home</a></li>
+				<span class="tif-nav-dot"></span>
+				<li><a href="/s/store">Courses</a></li>
+				<span class="tif-nav-dot"></span>
+				<li><a href="/memberships">Membership</a></li>
+				<span class="tif-nav-dot"></span>
+				<li><a href="/sessions#nav_bar">Webinars</a></li>
+				<span class="tif-nav-dot"></span>
+				<li><a href="/s/avatar">AI Avatar</a></li>
+				<span class="tif-nav-dot"></span>
+				<li><a href="https://www.youtube.com/@TechITFactory" target="_blank">YouTube ↗</a></li>
+			</ul>
+		</nav>
+
+		<!-- Right Actions -->
+		<div class="tif-actions">
+			<a href="javascript:void(0);" class="tif-cart-btn cartBtn" data-badge="0">
+				<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="21" r="1"/><circle cx="20" cy="21" r="1"/><path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"/></svg>
+			</a>
+			<a href="https://www.youtube.com/@TechITFactory" target="_blank" class="tif-yt-btn">
+				<svg width="14" height="14" viewBox="0 0 24 24" fill="#ff4444"><path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/></svg>
+				1 Lakh+ Subscribers
+			</a>
+			<button class="tif-hamburger" onclick="document.getElementById('tifMobileMenu').style.display = document.getElementById('tifMobileMenu').style.display === 'flex' ? 'none' : 'flex';" aria-label="Menu">
+				<span></span>
+				<span></span>
+				<span></span>
+			</button>
+			<a href="javascript:void(0);" class="tif-cta-btn loginBtn">Login &rarr;</a>
+		</div>
+
+	</div>
+
+	<!-- Mobile Dropdown -->
+	<div id="tifMobileMenu" class="tif-mobile-menu">
+		<a href="/">Home</a>
+		<a href="/s/store">Courses</a>
+		<a href="/memberships">Membership</a>
+		<a href="/sessions#nav_bar">Webinars</a>
+		<a href="/s/avatar">AI Avatar</a>
+		<a href="https://www.youtube.com/@TechITFactory" target="_blank">YouTube ↗</a>
+		<a href="javascript:void(0);" class="tif-mobile-cta loginBtn">Login &rarr;</a>
+	</div>
+</header>
+
+<!-- Scrolling Course Ticker -->
+<div class="tif-ticker">
+	<div class="tif-ticker-track">
+		<!-- First set -->
+		<span class="tif-ticker-item"><span class="tif-dot"></span> DevOps Bootcamp</span>
+		<span class="tif-ticker-item"><span class="tif-dot orange"></span> AWS Cloud</span>
+		<span class="tif-ticker-item"><span class="tif-dot green"></span> Kubernetes</span>
+		<span class="tif-ticker-item"><span class="tif-dot"></span> Terraform</span>
+		<span class="tif-ticker-item"><span class="tif-dot green"></span> Ansible</span>
+		<span class="tif-ticker-item"><span class="tif-dot orange"></span> GCP</span>
+		<span class="tif-ticker-item"><span class="tif-dot"></span> GitLab CI/CD</span>
+		<span class="tif-ticker-item"><span class="tif-dot green"></span> Linux Admin</span>
+		<span class="tif-ticker-item"><span class="tif-dot orange"></span> Jenkins</span>
+		<span class="tif-ticker-item"><span class="tif-dot"></span> Docker &amp; Containers</span>
+		<span class="tif-ticker-item"><span class="tif-dot green"></span> Azure Cloud</span>
+		<span class="tif-ticker-item"><span class="tif-dot orange"></span> Bash Scripting</span>
+		<span class="tif-ticker-item"><span class="tif-dot"></span> Real Time Projects</span>
+		<span class="tif-ticker-item"><span class="tif-dot green"></span> DevOps Warrior</span>
+		<span class="tif-ticker-item"><span class="tif-dot orange"></span> OpenShift</span>
+		<span class="tif-ticker-item"><span class="tif-dot"></span> Networking Basics</span>
+		<!-- Duplicate for seamless loop -->
+		<span class="tif-ticker-item"><span class="tif-dot"></span> DevOps Bootcamp</span>
+		<span class="tif-ticker-item"><span class="tif-dot orange"></span> AWS Cloud</span>
+		<span class="tif-ticker-item"><span class="tif-dot green"></span> Kubernetes</span>
+		<span class="tif-ticker-item"><span class="tif-dot"></span> Terraform</span>
+		<span class="tif-ticker-item"><span class="tif-dot green"></span> Ansible</span>
+		<span class="tif-ticker-item"><span class="tif-dot orange"></span> GCP</span>
+		<span class="tif-ticker-item"><span class="tif-dot"></span> GitLab CI/CD</span>
+		<span class="tif-ticker-item"><span class="tif-dot green"></span> Linux Admin</span>
+		<span class="tif-ticker-item"><span class="tif-dot orange"></span> Jenkins</span>
+		<span class="tif-ticker-item"><span class="tif-dot"></span> Docker &amp; Containers</span>
+		<span class="tif-ticker-item"><span class="tif-dot green"></span> Azure Cloud</span>
+		<span class="tif-ticker-item"><span class="tif-dot orange"></span> Bash Scripting</span>
+		<span class="tif-ticker-item"><span class="tif-dot"></span> Real Time Projects</span>
+		<span class="tif-ticker-item"><span class="tif-dot green"></span> DevOps Warrior</span>
+		<span class="tif-ticker-item"><span class="tif-dot orange"></span> OpenShift</span>
+		<span class="tif-ticker-item"><span class="tif-dot"></span> Networking Basics</span>
+	</div>
+</div>

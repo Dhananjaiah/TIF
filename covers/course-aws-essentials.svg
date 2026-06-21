@@ -1,0 +1,43 @@
+<svg width="600" height="400" viewBox="0 0 600 400" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="#06080a"/><stop offset="100%" stop-color="#080a0c"/></linearGradient>
+    <linearGradient id="aw" x1="0%" y1="0%" x2="100%" y2="0%"><stop offset="0%" stop-color="#FF9900"/><stop offset="100%" stop-color="#ffb13b"/></linearGradient>
+    <linearGradient id="og" x1="0%" y1="0%" x2="100%" y2="0%"><stop offset="0%" stop-color="#e84118"/><stop offset="100%" stop-color="#ff6b35"/></linearGradient>
+    <radialGradient id="gl" cx="30%" cy="50%" r="60%"><stop offset="0%" stop-color="rgba(255,153,0,0.22)"/><stop offset="100%" stop-color="rgba(255,153,0,0)"/></radialGradient>
+  </defs>
+  <rect width="600" height="400" fill="url(#bg)"/><rect width="600" height="400" fill="url(#gl)"/>
+  <pattern id="dt" width="22" height="22" patternUnits="userSpaceOnUse"><circle cx="11" cy="11" r="0.7" fill="rgba(255,255,255,0.04)"/></pattern>
+  <rect width="600" height="400" fill="url(#dt)"/>
+  <text x="-30" y="360" font-family="Arial Black,sans-serif" font-size="320" font-weight="900" fill="rgba(255,153,0,0.04)">AWS</text>
+  <rect x="0" y="0" width="600" height="4" fill="url(#aw)"/>
+  <rect x="16" y="12" width="40" height="18" rx="4" fill="rgba(232,65,24,0.18)" stroke="rgba(232,65,24,0.45)" stroke-width="0.8"/>
+  <text x="36" y="25" font-family="Arial Black,sans-serif" font-size="9" font-weight="900" fill="#e84118" text-anchor="middle">TIF</text>
+  <rect x="346" y="10" width="238" height="22" rx="11" fill="rgba(157,207,64,0.1)" stroke="rgba(157,207,64,0.38)" stroke-width="1"/>
+  <text x="465" y="25" font-family="Arial,sans-serif" font-size="9" font-weight="700" fill="#9dcf40" text-anchor="middle">&#x2713; MEMBERS ONLY</text>
+  <text x="28" y="94" font-family="Arial,sans-serif" font-size="13" font-weight="700" fill="#FF9900" letter-spacing="5">AMAZON WEB SERVICES</text>
+  <text x="28" y="198" font-family="Arial Black,sans-serif" font-size="122" font-weight="900" fill="#ffffff" letter-spacing="-4">AWS</text>
+  <text x="28" y="268" font-family="Arial Black,sans-serif" font-size="68" font-weight="900" fill="url(#aw)" letter-spacing="-1">ESSENTIALS</text>
+  <rect x="28" y="294" width="84" height="26" rx="7" fill="rgba(255,153,0,0.1)" stroke="rgba(255,153,0,0.3)" stroke-width="1"/>
+  <text x="70" y="311" font-family="Arial,sans-serif" font-size="10" font-weight="700" fill="#FF9900" text-anchor="middle">Telugu</text>
+  <line x1="322" y1="10" x2="322" y2="385" stroke="rgba(255,255,255,0.05)" stroke-width="1"/>
+  <rect x="334" y="48" width="250" height="32" rx="8" fill="rgba(255,153,0,0.12)" stroke="rgba(255,153,0,0.3)" stroke-width="1"/>
+  <text x="374" y="68" font-family="Arial,sans-serif" font-size="12" font-weight="700" fill="#ffb13b">EC2 &#38; VPC</text>
+  <rect x="334" y="86" width="250" height="32" rx="8" fill="rgba(255,153,0,0.12)" stroke="rgba(255,153,0,0.3)" stroke-width="1"/>
+  <text x="374" y="106" font-family="Arial,sans-serif" font-size="12" font-weight="700" fill="#ffb13b">S3 &#38; CloudFront</text>
+  <rect x="334" y="124" width="250" height="32" rx="8" fill="rgba(255,153,0,0.12)" stroke="rgba(255,153,0,0.3)" stroke-width="1"/>
+  <text x="374" y="144" font-family="Arial,sans-serif" font-size="12" font-weight="700" fill="#ffb13b">IAM &#38; Security</text>
+  <rect x="334" y="162" width="250" height="32" rx="8" fill="rgba(255,153,0,0.12)" stroke="rgba(255,153,0,0.3)" stroke-width="1"/>
+  <text x="374" y="182" font-family="Arial,sans-serif" font-size="12" font-weight="700" fill="#ffb13b">RDS &#38; DynamoDB</text>
+  <rect x="334" y="200" width="250" height="32" rx="8" fill="rgba(255,153,0,0.12)" stroke="rgba(255,153,0,0.3)" stroke-width="1"/>
+  <text x="374" y="220" font-family="Arial,sans-serif" font-size="12" font-weight="700" fill="#ffb13b">EKS &#38; Lambda</text>
+  <rect x="334" y="238" width="250" height="32" rx="8" fill="rgba(255,153,0,0.12)" stroke="rgba(255,153,0,0.3)" stroke-width="1"/>
+  <text x="374" y="258" font-family="Arial,sans-serif" font-size="12" font-weight="700" fill="#ffb13b">CloudWatch &#38; SNS</text>
+  <rect x="334" y="276" width="250" height="32" rx="8" fill="rgba(255,153,0,0.12)" stroke="rgba(255,153,0,0.3)" stroke-width="1"/>
+  <text x="374" y="296" font-family="Arial,sans-serif" font-size="12" font-weight="700" fill="#ffb13b">Route 53 &#38; ELB</text>
+  <rect x="334" y="314" width="250" height="38" rx="10" fill="rgba(157,207,64,0.1)" stroke="rgba(157,207,64,0.35)" stroke-width="1"/>
+  <text x="459" y="333" font-family="Arial Black,sans-serif" font-size="12" font-weight="900" fill="#9dcf40" text-anchor="middle">SAA-C03 Prep</text>
+  <text x="459" y="348" font-family="Arial,sans-serif" font-size="9" fill="#64748b" text-anchor="middle">AWS Solutions Architect</text>
+  <rect x="28" y="324" width="82" height="22" rx="6" fill="rgba(255,153,0,0.1)" stroke="rgba(255,153,0,0.3)" stroke-width="1"/>
+  <text x="69" y="339" font-family="Arial,sans-serif" font-size="9" font-weight="700" fill="#FF9900" text-anchor="middle">Hands-On</text>
+  <text x="300" y="392" font-family="Arial,sans-serif" font-size="9" fill="rgba(255,255,255,0.12)" text-anchor="middle">trietreeinfo.graphy.com &#183; Tech IT Factory</text>
+</svg>

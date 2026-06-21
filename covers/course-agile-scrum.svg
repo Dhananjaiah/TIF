@@ -1,0 +1,44 @@
+<svg width="600" height="400" viewBox="0 0 600 400" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="#060616"/><stop offset="100%" stop-color="#080820"/></linearGradient>
+    <linearGradient id="pu" x1="0%" y1="0%" x2="100%" y2="0%"><stop offset="0%" stop-color="#7c3aed"/><stop offset="100%" stop-color="#8b5cf6"/></linearGradient>
+    <linearGradient id="og" x1="0%" y1="0%" x2="100%" y2="0%"><stop offset="0%" stop-color="#e84118"/><stop offset="100%" stop-color="#ff6b35"/></linearGradient>
+    <radialGradient id="gl" cx="30%" cy="48%" r="60%"><stop offset="0%" stop-color="rgba(124,58,237,0.22)"/><stop offset="100%" stop-color="rgba(124,58,237,0)"/></radialGradient>
+  </defs>
+  <rect width="600" height="400" fill="url(#bg)"/>
+  <rect width="600" height="400" fill="url(#gl)"/>
+  <pattern id="dt" width="22" height="22" patternUnits="userSpaceOnUse"><circle cx="11" cy="11" r="0.7" fill="rgba(255,255,255,0.04)"/></pattern>
+  <rect width="600" height="400" fill="url(#dt)"/>
+  <rect x="0" y="0" width="600" height="4" fill="url(#pu)"/>
+  <rect x="16" y="12" width="40" height="18" rx="4" fill="rgba(232,65,24,0.18)" stroke="rgba(232,65,24,0.45)" stroke-width="0.8"/>
+  <text x="36" y="25" font-family="Arial Black,sans-serif" font-size="9" font-weight="900" fill="#e84118" text-anchor="middle">TIF</text>
+  <rect x="356" y="10" width="228" height="22" rx="11" fill="rgba(124,58,237,0.12)" stroke="rgba(124,58,237,0.4)" stroke-width="1"/>
+  <text x="470" y="25" font-family="Arial,sans-serif" font-size="9" font-weight="700" fill="#8b5cf6" text-anchor="middle">DEVOPS PREREQUISITE</text>
+  <!-- Sprint cycle circles right -->
+  <circle cx="492" cy="196" r="145" fill="none" stroke="rgba(124,58,237,0.08)" stroke-width="1.5"/>
+  <circle cx="492" cy="196" r="105" fill="none" stroke="rgba(124,58,237,0.12)" stroke-width="1.5"/>
+  <circle cx="492" cy="196" r="65" fill="none" stroke="rgba(124,58,237,0.18)" stroke-width="1.5"/>
+  <circle cx="492" cy="196" r="28" fill="rgba(124,58,237,0.2)" stroke="rgba(124,58,237,0.55)" stroke-width="2"/>
+  <text x="492" y="204" font-family="Arial Black,sans-serif" font-size="14" fill="#8b5cf6" text-anchor="middle">SPRINT</text>
+  <!-- Scrum arrows on circle -->
+  <path d="M492 51 A 145 145 0 0 1 637 196" fill="none" stroke="rgba(124,58,237,0.3)" stroke-width="2" marker-end="url(#arr)"/>
+  <path d="M492 341 A 145 145 0 0 1 347 196" fill="none" stroke="rgba(124,58,237,0.2)" stroke-width="2"/>
+  <!-- Labels on cycle -->
+  <text x="574" y="126" font-family="Arial,sans-serif" font-size="9" fill="#7c3aed" text-anchor="middle">Plan</text>
+  <text x="608" y="204" font-family="Arial,sans-serif" font-size="9" fill="#7c3aed" text-anchor="middle">Build</text>
+  <text x="574" y="280" font-family="Arial,sans-serif" font-size="9" fill="#7c3aed" text-anchor="middle">Review</text>
+  <text x="492" y="356" font-family="Arial,sans-serif" font-size="9" fill="#7c3aed" text-anchor="middle">Retrospect</text>
+  <text x="28" y="94" font-family="Arial,sans-serif" font-size="13" font-weight="700" fill="#7c3aed" letter-spacing="5">MASTER</text>
+  <text x="28" y="180" font-family="Arial Black,sans-serif" font-size="100" font-weight="900" fill="#ffffff" letter-spacing="-3">Agile</text>
+  <text x="28" y="252" font-family="Arial Black,sans-serif" font-size="72" font-weight="900" fill="url(#pu)" letter-spacing="-1">SCRUM</text>
+  <text x="28" y="300" font-family="Arial Black,sans-serif" font-size="38" font-weight="900" fill="#334155" letter-spacing="3">OFFLINE</text>
+  <rect x="28" y="322" width="84" height="28" rx="7" fill="rgba(124,58,237,0.1)" stroke="rgba(124,58,237,0.32)" stroke-width="1"/>
+  <text x="70" y="340" font-family="Arial,sans-serif" font-size="10" font-weight="700" fill="#8b5cf6" text-anchor="middle">Sprints</text>
+  <rect x="120" y="322" width="84" height="28" rx="7" fill="rgba(124,58,237,0.1)" stroke="rgba(124,58,237,0.32)" stroke-width="1"/>
+  <text x="162" y="340" font-family="Arial,sans-serif" font-size="10" font-weight="700" fill="#8b5cf6" text-anchor="middle">Backlog</text>
+  <rect x="212" y="322" width="84" height="28" rx="7" fill="rgba(124,58,237,0.1)" stroke="rgba(124,58,237,0.32)" stroke-width="1"/>
+  <text x="254" y="340" font-family="Arial,sans-serif" font-size="10" font-weight="700" fill="#8b5cf6" text-anchor="middle">Kanban</text>
+  <rect x="28" y="358" width="100" height="22" rx="11" fill="rgba(157,207,64,0.1)" stroke="rgba(157,207,64,0.38)" stroke-width="1"/>
+  <text x="78" y="373" font-family="Arial,sans-serif" font-size="9" font-weight="700" fill="#9dcf40" text-anchor="middle">IN TELUGU</text>
+  <text x="300" y="392" font-family="Arial,sans-serif" font-size="9" fill="rgba(255,255,255,0.12)" text-anchor="middle">trietreeinfo.graphy.com &#183; Tech IT Factory</text>
+</svg>

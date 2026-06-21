@@ -1,0 +1,53 @@
+<svg width="600" height="400" viewBox="0 0 600 400" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="#030d18"/><stop offset="100%" stop-color="#020810"/></linearGradient>
+    <linearGradient id="bl" x1="0%" y1="0%" x2="100%" y2="0%"><stop offset="0%" stop-color="#0ea5e9"/><stop offset="100%" stop-color="#38bdf8"/></linearGradient>
+    <linearGradient id="og" x1="0%" y1="0%" x2="100%" y2="0%"><stop offset="0%" stop-color="#e84118"/><stop offset="100%" stop-color="#ff6b35"/></linearGradient>
+    <radialGradient id="gl" cx="40%" cy="50%" r="65%"><stop offset="0%" stop-color="rgba(14,165,233,0.24)"/><stop offset="100%" stop-color="rgba(14,165,233,0)"/></radialGradient>
+  </defs>
+  <rect width="600" height="400" fill="url(#bg)"/>
+  <rect width="600" height="400" fill="url(#gl)"/>
+  <pattern id="dt" width="22" height="22" patternUnits="userSpaceOnUse"><circle cx="11" cy="11" r="0.7" fill="rgba(255,255,255,0.045)"/></pattern>
+  <rect width="600" height="400" fill="url(#dt)"/>
+  <rect x="0" y="0" width="600" height="4" fill="url(#bl)"/>
+  <rect x="16" y="12" width="40" height="18" rx="4" fill="rgba(232,65,24,0.18)" stroke="rgba(232,65,24,0.45)" stroke-width="0.8"/>
+  <text x="36" y="25" font-family="Arial Black,sans-serif" font-size="9" font-weight="900" fill="#e84118" text-anchor="middle">TIF</text>
+  <rect x="400" y="10" width="184" height="22" rx="11" fill="rgba(157,207,64,0.1)" stroke="rgba(157,207,64,0.35)" stroke-width="1"/>
+  <text x="492" y="25" font-family="Arial,sans-serif" font-size="9" font-weight="700" fill="#9dcf40" text-anchor="middle">JOB READY</text>
+  <text x="28" y="96" font-family="Arial,sans-serif" font-size="13" font-weight="700" fill="#0ea5e9" letter-spacing="5">PRODUCTION GRADE</text>
+  <text x="28" y="202" font-family="Arial Black,sans-serif" font-size="112" font-weight="900" fill="#ffffff" letter-spacing="-3">DevOps</text>
+  <text x="28" y="276" font-family="Arial Black,sans-serif" font-size="74" font-weight="900" fill="url(#bl)" letter-spacing="-1">Project</text>
+  <rect x="28" y="298" width="56" height="54" rx="8" fill="rgba(14,165,233,0.14)" stroke="rgba(14,165,233,0.4)" stroke-width="1"/>
+  <text x="56" y="319" font-family="Arial,sans-serif" font-size="9" font-weight="700" fill="#38bdf8" text-anchor="middle">GIT</text>
+  <text x="56" y="336" font-family="Arial,sans-serif" font-size="8" fill="#475569" text-anchor="middle">Source</text>
+  <text x="88" y="326" font-family="Arial,sans-serif" font-size="16" fill="#0ea5e9">&#8594;</text>
+  <rect x="100" y="298" width="56" height="54" rx="8" fill="rgba(14,165,233,0.14)" stroke="rgba(14,165,233,0.4)" stroke-width="1"/>
+  <text x="128" y="319" font-family="Arial,sans-serif" font-size="9" font-weight="700" fill="#38bdf8" text-anchor="middle">CI/CD</text>
+  <text x="128" y="336" font-family="Arial,sans-serif" font-size="8" fill="#475569" text-anchor="middle">Build</text>
+  <text x="160" y="326" font-family="Arial,sans-serif" font-size="16" fill="#0ea5e9">&#8594;</text>
+  <rect x="172" y="298" width="56" height="54" rx="8" fill="rgba(14,165,233,0.14)" stroke="rgba(14,165,233,0.4)" stroke-width="1"/>
+  <text x="200" y="319" font-family="Arial,sans-serif" font-size="9" font-weight="700" fill="#38bdf8" text-anchor="middle">TEST</text>
+  <text x="200" y="336" font-family="Arial,sans-serif" font-size="8" fill="#475569" text-anchor="middle">QA</text>
+  <text x="232" y="326" font-family="Arial,sans-serif" font-size="16" fill="#9dcf40">&#8594;</text>
+  <rect x="244" y="298" width="56" height="54" rx="8" fill="rgba(157,207,64,0.12)" stroke="rgba(157,207,64,0.4)" stroke-width="1"/>
+  <text x="272" y="319" font-family="Arial,sans-serif" font-size="9" font-weight="700" fill="#9dcf40" text-anchor="middle">DEPLOY</text>
+  <text x="272" y="336" font-family="Arial,sans-serif" font-size="8" fill="#475569" text-anchor="middle">K8s</text>
+  <line x1="312" y1="10" x2="312" y2="385" stroke="rgba(255,255,255,0.05)" stroke-width="1"/>
+  <text x="322" y="70" font-family="Arial,sans-serif" font-size="11" font-weight="700" fill="#0ea5e9">TOOLS</text>
+  <rect x="322" y="78" width="262" height="30" rx="7" fill="rgba(14,165,233,0.1)" stroke="rgba(14,165,233,0.28)" stroke-width="1"/>
+  <text x="342" y="97" font-family="Arial,sans-serif" font-size="11" fill="#94a3b8">Docker &#183; Kubernetes</text>
+  <rect x="322" y="114" width="262" height="30" rx="7" fill="rgba(14,165,233,0.1)" stroke="rgba(14,165,233,0.28)" stroke-width="1"/>
+  <text x="342" y="133" font-family="Arial,sans-serif" font-size="11" fill="#94a3b8">AWS &#183; GitOps</text>
+  <rect x="322" y="150" width="262" height="30" rx="7" fill="rgba(14,165,233,0.1)" stroke="rgba(14,165,233,0.28)" stroke-width="1"/>
+  <text x="342" y="169" font-family="Arial,sans-serif" font-size="11" fill="#94a3b8">Jenkins &#183; Helm</text>
+  <rect x="322" y="186" width="262" height="30" rx="7" fill="rgba(14,165,233,0.1)" stroke="rgba(14,165,233,0.28)" stroke-width="1"/>
+  <text x="342" y="205" font-family="Arial,sans-serif" font-size="11" fill="#94a3b8">Terraform &#183; Ansible</text>
+  <rect x="322" y="222" width="262" height="30" rx="7" fill="rgba(14,165,233,0.1)" stroke="rgba(14,165,233,0.28)" stroke-width="1"/>
+  <text x="342" y="241" font-family="Arial,sans-serif" font-size="11" fill="#94a3b8">GitHub Actions &#183; ArgoCD</text>
+  <rect x="322" y="258" width="262" height="30" rx="7" fill="rgba(14,165,233,0.1)" stroke="rgba(14,165,233,0.28)" stroke-width="1"/>
+  <text x="342" y="277" font-family="Arial,sans-serif" font-size="11" fill="#94a3b8">Monitoring &#183; Logging</text>
+  <rect x="322" y="298" width="262" height="54" rx="10" fill="rgba(14,165,233,0.12)" stroke="rgba(14,165,233,0.35)" stroke-width="1"/>
+  <text x="453" y="320" font-family="Arial Black,sans-serif" font-size="13" font-weight="900" fill="#0ea5e9" text-anchor="middle">REAL PROJECT</text>
+  <text x="453" y="340" font-family="Arial,sans-serif" font-size="10" fill="#64748b" text-anchor="middle">Production-grade &#183; Job Ready</text>
+  <text x="300" y="392" font-family="Arial,sans-serif" font-size="9" fill="rgba(255,255,255,0.12)" text-anchor="middle">trietreeinfo.graphy.com &#183; Tech IT Factory</text>
+</svg>

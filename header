@@ -1,0 +1,263 @@
+
+==============================================================
+  PASTE THIS INTO THE → CSS PANEL (left blank panel)
+==============================================================
+
+.tif-header {
+	background: rgba(7, 7, 17, 0.97);
+	border-bottom: 1px solid rgba(232, 65, 24, 0.18);
+	backdrop-filter: blur(16px);
+	-webkit-backdrop-filter: blur(16px);
+	width: 100%;
+	font-family: 'Poppins', sans-serif;
+	box-shadow: 0 2px 32px rgba(0,0,0,0.5);
+}
+.tif-header-inner {
+	max-width: 1200px;
+	margin: 0 auto;
+	padding: 0 28px;
+	display: flex;
+	align-items: center;
+	justify-content: space-between;
+	height: 68px;
+}
+.tif-logo {
+	display: flex;
+	align-items: center;
+	gap: 11px;
+	text-decoration: none;
+	flex-shrink: 0;
+}
+.tif-logo img {
+	height: 36px;
+	width: auto;
+	border-radius: 7px;
+	box-shadow: 0 2px 10px rgba(232,65,24,0.3);
+}
+.tif-logo-text {
+	display: flex;
+	flex-direction: column;
+	line-height: 1.15;
+}
+.tif-logo-name {
+	font-size: 15px;
+	font-weight: 800;
+	color: #ffffff;
+	letter-spacing: -0.3px;
+}
+.tif-logo-sub {
+	font-size: 9px;
+	font-weight: 600;
+	color: #e84118;
+	text-transform: uppercase;
+	letter-spacing: 2px;
+}
+.tif-nav {
+	display: flex;
+	align-items: center;
+	gap: 2px;
+	list-style: none;
+	margin: 0;
+	padding: 0;
+}
+.tif-nav li a {
+	font-family: 'Poppins', sans-serif;
+	font-size: 13px;
+	font-weight: 500;
+	color: #94a3b8;
+	text-decoration: none;
+	padding: 7px 13px;
+	border-radius: 7px;
+	display: block;
+	transition: color 0.2s ease, background 0.2s ease;
+	white-space: nowrap;
+}
+.tif-nav li a:hover {
+	color: #ffffff;
+	background: rgba(255,255,255,0.06);
+}
+.tif-nav li a.tif-active {
+	color: #e84118;
+	background: rgba(232,65,24,0.08);
+}
+.tif-nav-dot {
+	width: 4px;
+	height: 4px;
+	border-radius: 50%;
+	background: rgba(255,255,255,0.12);
+	margin: 0 4px;
+	flex-shrink: 0;
+}
+.tif-actions {
+	display: flex;
+	align-items: center;
+	gap: 10px;
+	flex-shrink: 0;
+}
+.tif-yt-btn {
+	display: inline-flex;
+	align-items: center;
+	gap: 6px;
+	text-decoration: none;
+	background: rgba(255,255,255,0.05);
+	border: 1px solid rgba(255,255,255,0.1);
+	color: #94a3b8;
+	border-radius: 8px;
+	padding: 8px 14px;
+	font-family: 'Poppins', sans-serif;
+	font-size: 11px;
+	font-weight: 600;
+	letter-spacing: 0.5px;
+	transition: all 0.2s ease;
+}
+.tif-yt-btn:hover {
+	border-color: rgba(255,0,0,0.4);
+	color: #ff4444;
+	background: rgba(255,0,0,0.06);
+}
+.tif-cta-btn {
+	display: inline-flex;
+	align-items: center;
+	gap: 6px;
+	text-decoration: none;
+	background: linear-gradient(135deg, #e84118, #ff6b35);
+	color: #ffffff;
+	border-radius: 8px;
+	padding: 10px 22px;
+	font-family: 'Poppins', sans-serif;
+	font-size: 12px;
+	font-weight: 700;
+	letter-spacing: 1px;
+	text-transform: uppercase;
+	box-shadow: 0 4px 18px rgba(232,65,24,0.4);
+	transition: transform 0.2s ease, box-shadow 0.2s ease;
+	white-space: nowrap;
+}
+.tif-cta-btn:hover {
+	transform: translateY(-2px);
+	box-shadow: 0 8px 28px rgba(232,65,24,0.58);
+}
+.tif-hamburger {
+	display: none;
+	flex-direction: column;
+	gap: 5px;
+	cursor: pointer;
+	padding: 6px;
+	background: none;
+	border: none;
+}
+.tif-hamburger span {
+	display: block;
+	width: 22px;
+	height: 2px;
+	background: #94a3b8;
+	border-radius: 2px;
+	transition: all 0.3s ease;
+}
+.tif-mobile-menu {
+	display: none;
+	flex-direction: column;
+	background: #0a0a0f;
+	border-top: 1px solid rgba(232,65,24,0.15);
+	padding: 16px 24px 20px;
+}
+.tif-mobile-menu a {
+	font-family: 'Poppins', sans-serif;
+	font-size: 14px;
+	font-weight: 500;
+	color: #94a3b8;
+	text-decoration: none;
+	padding: 12px 0;
+	border-bottom: 1px solid rgba(255,255,255,0.05);
+	display: block;
+	transition: color 0.2s ease;
+}
+.tif-mobile-menu a:last-child { border-bottom: none; }
+.tif-mobile-menu a:hover { color: #e84118; }
+.tif-mobile-cta {
+	margin-top: 16px;
+	display: block;
+	text-align: center;
+	text-decoration: none;
+	background: linear-gradient(135deg, #e84118, #ff6b35);
+	color: #ffffff;
+	border-radius: 8px;
+	padding: 13px 20px;
+	font-family: 'Poppins', sans-serif;
+	font-size: 13px;
+	font-weight: 700;
+	letter-spacing: 1px;
+	text-transform: uppercase;
+}
+@media (max-width: 900px) {
+	.tif-nav { display: none; }
+	.tif-yt-btn { display: none; }
+	.tif-hamburger { display: flex; }
+}
+@media (max-width: 480px) {
+	.tif-logo-text { display: none; }
+	.tif-header-inner { padding: 0 16px; }
+}
+
+
+==============================================================
+  PASTE THIS INTO THE → HTML PANEL (replace everything there)
+==============================================================
+
+<link href="//fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+<header class="tif-header">
+	<div class="tif-header-inner">
+
+		<!-- Logo -->
+		<a href="/" class="tif-logo">
+			<img src="/s/pages/assets/images/7Syadtiflogoresized01.jpg" alt="Tech IT Factory">
+			<div class="tif-logo-text">
+				<span class="tif-logo-name">Tech IT Factory</span>
+				<span class="tif-logo-sub">#1 IT Platform in Telugu</span>
+			</div>
+		</a>
+
+		<!-- Desktop Nav -->
+		<nav>
+			<ul class="tif-nav">
+				<li><a href="/" class="tif-active">Home</a></li>
+				<span class="tif-nav-dot"></span>
+				<li><a href="/s/store">Courses</a></li>
+				<span class="tif-nav-dot"></span>
+				<li><a href="/#membership">Membership</a></li>
+				<span class="tif-nav-dot"></span>
+				<li><a href="/#mentor">About Jai</a></li>
+				<span class="tif-nav-dot"></span>
+				<li><a href="https://www.youtube.com/@TechITFactory" target="_blank">YouTube ↗</a></li>
+			</ul>
+		</nav>
+
+		<!-- Right Actions -->
+		<div class="tif-actions">
+			<a href="https://www.youtube.com/@TechITFactory" target="_blank" class="tif-yt-btn">
+				<svg width="14" height="14" viewBox="0 0 24 24" fill="#ff4444"><path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/></svg>
+				1 Lakh+ Subscribers
+			</a>
+			<button class="tif-hamburger" onclick="document.getElementById('tifMobileMenu').style.display = document.getElementById('tifMobileMenu').style.display === 'flex' ? 'none' : 'flex';" aria-label="Menu">
+				<span></span>
+				<span></span>
+				<span></span>
+			</button>
+			<a href="https://trietreeinfo.graphy.com/s/store" class="tif-cta-btn">
+				Join Now &rarr;
+			</a>
+		</div>
+
+	</div>
+
+	<!-- Mobile Dropdown -->
+	<div id="tifMobileMenu" class="tif-mobile-menu">
+		<a href="/">Home</a>
+		<a href="/s/store">Courses</a>
+		<a href="/#membership">Membership</a>
+		<a href="/#mentor">About Jai</a>
+		<a href="https://www.youtube.com/@TechITFactory" target="_blank">YouTube ↗</a>
+		<a href="https://trietreeinfo.graphy.com/s/store" class="tif-mobile-cta">Join Now &rarr;</a>
+	</div>
+</header>

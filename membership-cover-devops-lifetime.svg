@@ -1,0 +1,176 @@
+<svg width="1600" height="1200" viewBox="0 0 1600 1200" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#05050f"/>
+      <stop offset="50%" stop-color="#080814"/>
+      <stop offset="100%" stop-color="#0a0a18"/>
+    </linearGradient>
+    <linearGradient id="orange" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#e84118"/>
+      <stop offset="100%" stop-color="#ff6b35"/>
+    </linearGradient>
+    <linearGradient id="greenGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#9dcf40"/>
+      <stop offset="100%" stop-color="#7eb32e"/>
+    </linearGradient>
+    <linearGradient id="goldGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#fbbf24"/>
+      <stop offset="50%" stop-color="#f59e0b"/>
+      <stop offset="100%" stop-color="#d97706"/>
+    </linearGradient>
+    <radialGradient id="centerGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="rgba(232,65,24,0.22)"/>
+      <stop offset="100%" stop-color="rgba(232,65,24,0)"/>
+    </radialGradient>
+    <radialGradient id="topGlow" cx="50%" cy="0%" r="60%">
+      <stop offset="0%" stop-color="rgba(251,191,36,0.12)"/>
+      <stop offset="100%" stop-color="rgba(251,191,36,0)"/>
+    </radialGradient>
+    <filter id="shadow">
+      <feDropShadow dx="0" dy="10" stdDeviation="24" flood-color="rgba(0,0,0,0.7)"/>
+    </filter>
+    <filter id="goldGlow">
+      <feGaussianBlur stdDeviation="6" result="blur"/>
+      <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <pattern id="dots" width="48" height="48" patternUnits="userSpaceOnUse">
+      <circle cx="24" cy="24" r="1" fill="rgba(255,255,255,0.035)"/>
+    </pattern>
+    <pattern id="grid" width="80" height="80" patternUnits="userSpaceOnUse">
+      <path d="M 80 0 L 0 0 0 80" fill="none" stroke="rgba(255,255,255,0.025)" stroke-width="0.5"/>
+    </pattern>
+  </defs>
+
+  <!-- Background -->
+  <rect width="1600" height="1200" fill="url(#bg)"/>
+  <rect width="1600" height="1200" fill="url(#grid)"/>
+  <rect width="1600" height="1200" fill="url(#dots)"/>
+
+  <!-- Ambient glows -->
+  <ellipse cx="800" cy="480" rx="700" ry="480" fill="url(#centerGlow)" opacity="0.7"/>
+  <ellipse cx="800" cy="0" rx="600" ry="400" fill="url(#topGlow)" opacity="0.8"/>
+
+  <!-- Top border -->
+  <rect x="0" y="0" width="1600" height="5" fill="url(#orange)"/>
+
+  <!-- TIF brand -->
+  <circle cx="72" cy="68" r="28" fill="rgba(232,65,24,0.15)" stroke="#e84118" stroke-width="1.5"/>
+  <text x="72" y="74" font-family="Arial Black, sans-serif" font-size="16" font-weight="900" fill="#e84118" text-anchor="middle">TIF</text>
+  <text x="112" y="60" font-family="Arial Black, sans-serif" font-size="20" font-weight="900" fill="#ffffff" letter-spacing="0.5">Tech IT Factory</text>
+  <text x="112" y="82" font-family="Arial, sans-serif" font-size="12" fill="#e84118" letter-spacing="2">#1 IT PLATFORM IN TELUGU</text>
+
+  <!-- EXCLUSIVE badge -->
+  <rect x="1320" y="30" width="250" height="36" rx="18" fill="rgba(251,191,36,0.12)" stroke="rgba(251,191,36,0.4)" stroke-width="1.5"/>
+  <text x="1445" y="53" font-family="Arial, sans-serif" font-size="12" font-weight="700" fill="#fbbf24" text-anchor="middle" letter-spacing="1.5">★ EXCLUSIVE ACCESS</text>
+
+  <!-- Infinity icon -->
+  <circle cx="800" cy="225" r="82" fill="rgba(232,65,24,0.08)" stroke="rgba(232,65,24,0.2)" stroke-width="1.5" filter="url(#shadow)"/>
+  <circle cx="800" cy="225" r="62" fill="rgba(232,65,24,0.1)" stroke="rgba(232,65,24,0.35)" stroke-width="2"/>
+  <path d="M 745 225 C 745 205 760 195 775 195 C 790 195 800 210 800 225 C 800 210 810 195 825 195 C 840 195 855 205 855 225 C 855 245 840 255 825 255 C 810 255 800 240 800 225 C 800 240 790 255 775 255 C 760 255 745 245 745 225 Z" fill="none" stroke="#e84118" stroke-width="6" stroke-linecap="round"/>
+  <text x="690" y="200" font-family="Arial, sans-serif" font-size="18" fill="rgba(251,191,36,0.5)">★</text>
+  <text x="893" y="200" font-family="Arial, sans-serif" font-size="18" fill="rgba(251,191,36,0.5)">★</text>
+
+  <!-- ── HERO TITLES ── -->
+  <!-- "DEVOPS" — baseline y=360, font-size=108 -->
+  <text x="800" y="360" font-family="Arial Black, sans-serif" font-size="108" font-weight="900" fill="#ffffff" text-anchor="middle" letter-spacing="-2" filter="url(#shadow)">DEVOPS</text>
+
+  <!-- "LIFETIME" — baseline y=462, font-size=92, 102px below DEVOPS baseline -->
+  <text x="800" y="462" font-family="Arial Black, sans-serif" font-size="92" font-weight="900" fill="url(#goldGrad)" text-anchor="middle" letter-spacing="4" filter="url(#goldGlow)">LIFETIME</text>
+
+  <!-- Orange underline — 16px below LIFETIME baseline -->
+  <rect x="280" y="478" width="1040" height="5" rx="3" fill="url(#orange)"/>
+
+  <!-- "VALIDITY" — 24px font, 46px below line -->
+  <text x="800" y="528" font-family="Arial, sans-serif" font-size="24" font-weight="700" fill="#94a3b8" text-anchor="middle" letter-spacing="8">VALIDITY</text>
+
+  <!-- Tagline -->
+  <text x="800" y="572" font-family="Arial, sans-serif" font-size="19" fill="#64748b" text-anchor="middle">One-time payment · Access every DevOps course · No renewals</text>
+
+  <!-- LIFETIME ACCESS badge -->
+  <rect x="564" y="592" width="472" height="54" rx="27" fill="url(#orange)" filter="url(#shadow)"/>
+  <text x="800" y="626" font-family="Arial Black, sans-serif" font-size="22" font-weight="900" fill="#ffffff" text-anchor="middle" letter-spacing="3">♾  LIFETIME ACCESS</text>
+
+  <!-- Divider -->
+  <line x1="80" y1="670" x2="1520" y2="670" stroke="rgba(255,255,255,0.06)" stroke-width="1"/>
+
+  <!-- COURSES INCLUDED label -->
+  <text x="800" y="706" font-family="Arial, sans-serif" font-size="15" font-weight="700" fill="#e84118" text-anchor="middle" letter-spacing="4">COURSES INCLUDED</text>
+
+  <!-- ── TOOL CARDS ROW 1 ── card height=90 -->
+  <rect x="80" y="722" width="330" height="90" rx="14" fill="#0f1422" stroke="rgba(255,255,255,0.08)" stroke-width="1"/>
+  <rect x="80" y="722" width="6" height="90" rx="3" fill="#2496ED"/>
+  <text x="110" y="756" font-family="Arial Black, sans-serif" font-size="22" font-weight="900" fill="#ffffff">Docker</text>
+  <text x="110" y="780" font-family="Arial, sans-serif" font-size="14" fill="#64748b">Containers &amp; Images</text>
+
+  <rect x="430" y="722" width="330" height="90" rx="14" fill="#0f1422" stroke="rgba(255,255,255,0.08)" stroke-width="1"/>
+  <rect x="430" y="722" width="6" height="90" rx="3" fill="#326CE5"/>
+  <text x="460" y="756" font-family="Arial Black, sans-serif" font-size="22" font-weight="900" fill="#ffffff">Kubernetes</text>
+  <text x="460" y="780" font-family="Arial, sans-serif" font-size="14" fill="#64748b">Container Orchestration</text>
+
+  <rect x="780" y="722" width="330" height="90" rx="14" fill="#0f1422" stroke="rgba(255,255,255,0.08)" stroke-width="1"/>
+  <rect x="780" y="722" width="6" height="90" rx="3" fill="#FF9900"/>
+  <text x="810" y="756" font-family="Arial Black, sans-serif" font-size="22" font-weight="900" fill="#ffffff">AWS Cloud</text>
+  <text x="810" y="780" font-family="Arial, sans-serif" font-size="14" fill="#64748b">Amazon Web Services</text>
+
+  <rect x="1130" y="722" width="390" height="90" rx="14" fill="#0f1422" stroke="rgba(255,255,255,0.08)" stroke-width="1"/>
+  <rect x="1130" y="722" width="6" height="90" rx="3" fill="#0078D4"/>
+  <text x="1160" y="756" font-family="Arial Black, sans-serif" font-size="22" font-weight="900" fill="#ffffff">Azure Cloud</text>
+  <text x="1160" y="780" font-family="Arial, sans-serif" font-size="14" fill="#64748b">Microsoft Azure</text>
+
+  <!-- ── TOOL CARDS ROW 2 ── -->
+  <rect x="80" y="824" width="330" height="90" rx="14" fill="#0f1422" stroke="rgba(255,255,255,0.08)" stroke-width="1"/>
+  <rect x="80" y="824" width="6" height="90" rx="3" fill="#7B42BC"/>
+  <text x="110" y="858" font-family="Arial Black, sans-serif" font-size="22" font-weight="900" fill="#ffffff">Terraform</text>
+  <text x="110" y="882" font-family="Arial, sans-serif" font-size="14" fill="#64748b">Infrastructure as Code</text>
+
+  <rect x="430" y="824" width="330" height="90" rx="14" fill="#0f1422" stroke="rgba(255,255,255,0.08)" stroke-width="1"/>
+  <rect x="430" y="824" width="6" height="90" rx="3" fill="#EE0000"/>
+  <text x="460" y="858" font-family="Arial Black, sans-serif" font-size="22" font-weight="900" fill="#ffffff">Ansible</text>
+  <text x="460" y="882" font-family="Arial, sans-serif" font-size="14" fill="#64748b">Configuration Management</text>
+
+  <rect x="780" y="824" width="330" height="90" rx="14" fill="#0f1422" stroke="rgba(255,255,255,0.08)" stroke-width="1"/>
+  <rect x="780" y="824" width="6" height="90" rx="3" fill="#D33833"/>
+  <text x="810" y="858" font-family="Arial Black, sans-serif" font-size="22" font-weight="900" fill="#ffffff">Jenkins</text>
+  <text x="810" y="882" font-family="Arial, sans-serif" font-size="14" fill="#64748b">CI/CD Automation</text>
+
+  <rect x="1130" y="824" width="390" height="90" rx="14" fill="#0f1422" stroke="rgba(255,255,255,0.08)" stroke-width="1"/>
+  <rect x="1130" y="824" width="6" height="90" rx="3" fill="#4285F4"/>
+  <text x="1160" y="858" font-family="Arial Black, sans-serif" font-size="22" font-weight="900" fill="#ffffff">GCP</text>
+  <text x="1160" y="882" font-family="Arial, sans-serif" font-size="14" fill="#64748b">Google Cloud Platform</text>
+
+  <!-- ── TOOL CARDS ROW 3 ── -->
+  <rect x="80" y="926" width="330" height="90" rx="14" fill="#0f1422" stroke="rgba(255,255,255,0.08)" stroke-width="1"/>
+  <rect x="80" y="926" width="6" height="90" rx="3" fill="#FCC624"/>
+  <text x="110" y="960" font-family="Arial Black, sans-serif" font-size="22" font-weight="900" fill="#ffffff">Linux Admin</text>
+  <text x="110" y="984" font-family="Arial, sans-serif" font-size="14" fill="#64748b">Server Administration</text>
+
+  <rect x="430" y="926" width="330" height="90" rx="14" fill="#0f1422" stroke="rgba(255,255,255,0.08)" stroke-width="1"/>
+  <rect x="430" y="926" width="6" height="90" rx="3" fill="#FC6D26"/>
+  <text x="460" y="960" font-family="Arial Black, sans-serif" font-size="22" font-weight="900" fill="#ffffff">GitLab CI/CD</text>
+  <text x="460" y="984" font-family="Arial, sans-serif" font-size="14" fill="#64748b">DevSecOps Pipelines</text>
+
+  <rect x="780" y="926" width="330" height="90" rx="14" fill="#0f1422" stroke="rgba(255,255,255,0.08)" stroke-width="1"/>
+  <rect x="780" y="926" width="6" height="90" rx="3" fill="#EE0000"/>
+  <text x="810" y="960" font-family="Arial Black, sans-serif" font-size="22" font-weight="900" fill="#ffffff">OpenShift</text>
+  <text x="810" y="984" font-family="Arial, sans-serif" font-size="14" fill="#64748b">Enterprise Kubernetes</text>
+
+  <rect x="1130" y="926" width="390" height="90" rx="14" fill="#0f1422" stroke="rgba(255,255,255,0.08)" stroke-width="1"/>
+  <rect x="1130" y="926" width="6" height="90" rx="3" fill="#94a3b8"/>
+  <text x="1160" y="960" font-family="Arial Black, sans-serif" font-size="22" font-weight="900" fill="#ffffff">Bash · Networking</text>
+  <text x="1160" y="984" font-family="Arial, sans-serif" font-size="14" fill="#64748b">Scripting &amp; Fundamentals</text>
+
+  <!-- ── BOTTOM VALUE STRIP ── -->
+  <rect x="80" y="1038" width="1440" height="104" rx="16" fill="rgba(232,65,24,0.06)" stroke="rgba(232,65,24,0.2)" stroke-width="1"/>
+  <text x="280" y="1080" font-family="Arial Black, sans-serif" font-size="28" font-weight="900" fill="#fbbf24" text-anchor="middle" filter="url(#goldGlow)">₹8,999</text>
+  <text x="280" y="1110" font-family="Arial, sans-serif" font-size="15" fill="#94a3b8" text-anchor="middle">one-time payment</text>
+  <line x1="560" y1="1048" x2="560" y2="1132" stroke="rgba(255,255,255,0.07)" stroke-width="1"/>
+  <text x="800" y="1080" font-family="Arial Black, sans-serif" font-size="28" font-weight="900" fill="#9dcf40" text-anchor="middle">ALL COURSES</text>
+  <text x="800" y="1110" font-family="Arial, sans-serif" font-size="15" fill="#94a3b8" text-anchor="middle">Access to every DevOps course</text>
+  <line x1="1040" y1="1048" x2="1040" y2="1132" stroke="rgba(255,255,255,0.07)" stroke-width="1"/>
+  <text x="1300" y="1080" font-family="Arial Black, sans-serif" font-size="28" font-weight="900" fill="#e84118" text-anchor="middle">NO RENEWAL</text>
+  <text x="1300" y="1110" font-family="Arial, sans-serif" font-size="15" fill="#94a3b8" text-anchor="middle">Pay once, no recurring fees</text>
+
+  <!-- Footer -->
+  <line x1="80" y1="1162" x2="1520" y2="1162" stroke="rgba(255,255,255,0.05)" stroke-width="1"/>
+  <text x="800" y="1185" font-family="Arial, sans-serif" font-size="13" fill="rgba(255,255,255,0.18)" text-anchor="middle" letter-spacing="0.5">trietreeinfo.graphy.com  ·  Tech IT Factory  ·  Hyderabad, Telangana  ·  © 2026</text>
+</svg>

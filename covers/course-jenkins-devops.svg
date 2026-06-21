@@ -1,0 +1,44 @@
+<svg width="600" height="400" viewBox="0 0 600 400" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="#080508"/><stop offset="100%" stop-color="#0a0605"/></linearGradient>
+    <linearGradient id="jn" x1="0%" y1="0%" x2="100%" y2="0%"><stop offset="0%" stop-color="#d33833"/><stop offset="100%" stop-color="#e84444"/></linearGradient>
+    <linearGradient id="og" x1="0%" y1="0%" x2="100%" y2="0%"><stop offset="0%" stop-color="#e84118"/><stop offset="100%" stop-color="#ff6b35"/></linearGradient>
+    <radialGradient id="gl" cx="28%" cy="50%" r="60%"><stop offset="0%" stop-color="rgba(211,56,51,0.22)"/><stop offset="100%" stop-color="rgba(211,56,51,0)"/></radialGradient>
+  </defs>
+  <rect width="600" height="400" fill="url(#bg)"/><rect width="600" height="400" fill="url(#gl)"/>
+  <pattern id="dt" width="22" height="22" patternUnits="userSpaceOnUse"><circle cx="11" cy="11" r="0.7" fill="rgba(255,255,255,0.04)"/></pattern>
+  <rect width="600" height="400" fill="url(#dt)"/>
+  <rect x="0" y="0" width="600" height="4" fill="url(#jn)"/>
+  <rect x="16" y="12" width="40" height="18" rx="4" fill="rgba(232,65,24,0.18)" stroke="rgba(232,65,24,0.45)" stroke-width="0.8"/>
+  <text x="36" y="25" font-family="Arial Black,sans-serif" font-size="9" font-weight="900" fill="#e84118" text-anchor="middle">TIF</text>
+  <rect x="346" y="10" width="238" height="22" rx="11" fill="rgba(211,56,51,0.1)" stroke="rgba(211,56,51,0.4)" stroke-width="1"/>
+  <text x="465" y="25" font-family="Arial,sans-serif" font-size="9" font-weight="700" fill="#d33833" text-anchor="middle">CI/CD &#183; IN TELUGU</text>
+  <text x="28" y="88" font-family="Arial,sans-serif" font-size="12" font-weight="700" fill="#d33833" letter-spacing="4">DEVOPS</text>
+  <text x="28" y="190" font-family="Arial Black,sans-serif" font-size="118" font-weight="900" fill="#ffffff" letter-spacing="-3">Jenkins</text>
+  <text x="28" y="256" font-family="Arial Black,sans-serif" font-size="54" font-weight="900" fill="url(#jn)" letter-spacing="2">FOR DEVOPS</text>
+  <text x="28" y="300" font-family="Arial Black,sans-serif" font-size="34" font-weight="900" fill="#334155" letter-spacing="3">IN TELUGU</text>
+  <rect x="28" y="320" width="80" height="28" rx="7" fill="rgba(211,56,51,0.1)" stroke="rgba(211,56,51,0.32)" stroke-width="1"/>
+  <text x="68" y="338" font-family="Arial,sans-serif" font-size="10" font-weight="700" fill="#e84444" text-anchor="middle">Pipelines</text>
+  <rect x="116" y="320" width="80" height="28" rx="7" fill="rgba(211,56,51,0.1)" stroke="rgba(211,56,51,0.32)" stroke-width="1"/>
+  <text x="156" y="338" font-family="Arial,sans-serif" font-size="10" font-weight="700" fill="#e84444" text-anchor="middle">Plugins</text>
+  <rect x="204" y="320" width="80" height="28" rx="7" fill="rgba(211,56,51,0.1)" stroke="rgba(211,56,51,0.32)" stroke-width="1"/>
+  <text x="244" y="338" font-family="Arial,sans-serif" font-size="10" font-weight="700" fill="#e84444" text-anchor="middle">Groovy</text>
+  <line x1="320" y1="10" x2="320" y2="385" stroke="rgba(255,255,255,0.05)" stroke-width="1"/>
+  <text x="332" y="70" font-family="Arial,sans-serif" font-size="10" font-weight="700" fill="#d33833">PIPELINE STAGES</text>
+  <rect x="332" y="78" width="252" height="30" rx="7" fill="rgba(211,56,51,0.1)" stroke="rgba(211,56,51,0.28)" stroke-width="1"/>
+  <text x="352" y="97" font-family="Arial,sans-serif" font-size="11" fill="#94a3b8">&#x25B6; Checkout SCM</text>
+  <rect x="332" y="114" width="252" height="30" rx="7" fill="rgba(211,56,51,0.1)" stroke="rgba(211,56,51,0.28)" stroke-width="1"/>
+  <text x="352" y="133" font-family="Arial,sans-serif" font-size="11" fill="#94a3b8">&#x25B6; Build with Maven</text>
+  <rect x="332" y="150" width="252" height="30" rx="7" fill="rgba(211,56,51,0.1)" stroke="rgba(211,56,51,0.28)" stroke-width="1"/>
+  <text x="352" y="169" font-family="Arial,sans-serif" font-size="11" fill="#94a3b8">&#x25B6; Unit Tests</text>
+  <rect x="332" y="186" width="252" height="30" rx="7" fill="rgba(211,56,51,0.1)" stroke="rgba(211,56,51,0.28)" stroke-width="1"/>
+  <text x="352" y="205" font-family="Arial,sans-serif" font-size="11" fill="#94a3b8">&#x25B6; Docker Build &#38; Push</text>
+  <rect x="332" y="222" width="252" height="30" rx="7" fill="rgba(211,56,51,0.1)" stroke="rgba(211,56,51,0.28)" stroke-width="1"/>
+  <text x="352" y="241" font-family="Arial,sans-serif" font-size="11" fill="#94a3b8">&#x25B6; Deploy to K8s</text>
+  <rect x="332" y="258" width="252" height="30" rx="7" fill="rgba(211,56,51,0.1)" stroke="rgba(211,56,51,0.28)" stroke-width="1"/>
+  <text x="352" y="277" font-family="Arial,sans-serif" font-size="11" fill="#94a3b8">&#x25B6; Notifications</text>
+  <rect x="332" y="298" width="252" height="54" rx="10" fill="rgba(157,207,64,0.08)" stroke="rgba(157,207,64,0.3)" stroke-width="1"/>
+  <text x="458" y="320" font-family="Arial Black,sans-serif" font-size="13" font-weight="900" fill="#9dcf40" text-anchor="middle">REAL PIPELINE</text>
+  <text x="458" y="338" font-family="Arial,sans-serif" font-size="9" fill="#64748b" text-anchor="middle">Declarative &#183; Scripted &#183; Shared Libs</text>
+  <text x="300" y="392" font-family="Arial,sans-serif" font-size="9" fill="rgba(255,255,255,0.12)" text-anchor="middle">trietreeinfo.graphy.com &#183; Tech IT Factory</text>
+</svg>

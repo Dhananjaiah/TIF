@@ -1,0 +1,56 @@
+<svg width="600" height="400" viewBox="0 0 600 400" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="#030608"/><stop offset="100%" stop-color="#040809"/></linearGradient>
+    <linearGradient id="yg" x1="0%" y1="0%" x2="100%" y2="0%"><stop offset="0%" stop-color="#84cc16"/><stop offset="100%" stop-color="#a3e635"/></linearGradient>
+    <linearGradient id="og" x1="0%" y1="0%" x2="100%" y2="0%"><stop offset="0%" stop-color="#e84118"/><stop offset="100%" stop-color="#ff6b35"/></linearGradient>
+    <radialGradient id="gl" cx="25%" cy="55%" r="60%"><stop offset="0%" stop-color="rgba(132,204,22,0.18)"/><stop offset="100%" stop-color="rgba(132,204,22,0)"/></radialGradient>
+  </defs>
+  <rect width="600" height="400" fill="url(#bg)"/>
+  <rect width="600" height="400" fill="url(#gl)"/>
+  <pattern id="dt" width="22" height="22" patternUnits="userSpaceOnUse"><circle cx="11" cy="11" r="0.7" fill="rgba(255,255,255,0.04)"/></pattern>
+  <rect width="600" height="400" fill="url(#dt)"/>
+  <text x="-40" y="360" font-family="Arial Black,sans-serif" font-size="320" font-weight="900" fill="rgba(132,204,22,0.04)">$_</text>
+  <rect x="0" y="0" width="600" height="4" fill="url(#yg)"/>
+  <rect x="16" y="12" width="40" height="18" rx="4" fill="rgba(232,65,24,0.18)" stroke="rgba(232,65,24,0.45)" stroke-width="0.8"/>
+  <text x="36" y="25" font-family="Arial Black,sans-serif" font-size="9" font-weight="900" fill="#e84118" text-anchor="middle">TIF</text>
+  <rect x="362" y="10" width="222" height="22" rx="11" fill="rgba(132,204,22,0.1)" stroke="rgba(132,204,22,0.4)" stroke-width="1"/>
+  <text x="473" y="25" font-family="Arial,sans-serif" font-size="9" font-weight="700" fill="#84cc16" text-anchor="middle">END-TO-END GUIDE</text>
+  <text x="28" y="94" font-family="Arial,sans-serif" font-size="13" font-weight="700" fill="#84cc16" letter-spacing="5">LINUX SHELL</text>
+  <text x="28" y="188" font-family="Arial Black,sans-serif" font-size="130" font-weight="900" fill="#ffffff" letter-spacing="-5">BASH</text>
+  <text x="28" y="258" font-family="Arial Black,sans-serif" font-size="54" font-weight="900" fill="url(#yg)" letter-spacing="2">SCRIPTING</text>
+  <text x="28" y="302" font-family="Arial Black,sans-serif" font-size="40" font-weight="900" fill="#84cc16" letter-spacing="2">FOR DEVOPS</text>
+  <rect x="28" y="324" width="82" height="28" rx="7" fill="rgba(132,204,22,0.1)" stroke="rgba(132,204,22,0.32)" stroke-width="1"/>
+  <text x="69" y="342" font-family="Arial,sans-serif" font-size="10" font-weight="700" fill="#84cc16" text-anchor="middle">Variables</text>
+  <rect x="118" y="324" width="82" height="28" rx="7" fill="rgba(132,204,22,0.1)" stroke="rgba(132,204,22,0.32)" stroke-width="1"/>
+  <text x="159" y="342" font-family="Arial,sans-serif" font-size="10" font-weight="700" fill="#84cc16" text-anchor="middle">Loops</text>
+  <rect x="208" y="324" width="82" height="28" rx="7" fill="rgba(132,204,22,0.1)" stroke="rgba(132,204,22,0.32)" stroke-width="1"/>
+  <text x="249" y="342" font-family="Arial,sans-serif" font-size="10" font-weight="700" fill="#84cc16" text-anchor="middle">Functions</text>
+  <rect x="28" y="360" width="82" height="22" rx="6" fill="rgba(132,204,22,0.1)" stroke="rgba(132,204,22,0.32)" stroke-width="1"/>
+  <text x="69" y="375" font-family="Arial,sans-serif" font-size="9" font-weight="700" fill="#84cc16" text-anchor="middle">Cron Jobs</text>
+  <rect x="118" y="360" width="82" height="22" rx="6" fill="rgba(132,204,22,0.1)" stroke="rgba(132,204,22,0.32)" stroke-width="1"/>
+  <text x="159" y="375" font-family="Arial,sans-serif" font-size="9" font-weight="700" fill="#84cc16" text-anchor="middle">Regex</text>
+  <!-- Right: terminal mockup fills right half -->
+  <line x1="322" y1="10" x2="322" y2="385" stroke="rgba(255,255,255,0.05)" stroke-width="1"/>
+  <rect x="332" y="46" width="252" height="306" rx="10" fill="rgba(0,0,0,0.55)" stroke="rgba(132,204,22,0.2)" stroke-width="1"/>
+  <rect x="332" y="46" width="252" height="24" rx="8" fill="rgba(132,204,22,0.08)"/>
+  <circle cx="350" cy="58" r="4" fill="rgba(232,65,24,0.6)"/>
+  <circle cx="365" cy="58" r="4" fill="rgba(234,179,8,0.6)"/>
+  <circle cx="380" cy="58" r="4" fill="rgba(132,204,22,0.6)"/>
+  <text x="458" y="62" font-family="Courier New,monospace" font-size="8" fill="#475569" text-anchor="middle">script.sh</text>
+  <text x="342" y="90" font-family="Courier New,monospace" font-size="10" fill="#84cc16">#!/bin/bash</text>
+  <text x="342" y="108" font-family="Courier New,monospace" font-size="9" fill="#94a3b8">NAME="DevOps"</text>
+  <text x="342" y="126" font-family="Courier New,monospace" font-size="9" fill="#64748b">echo "Hello $NAME"</text>
+  <text x="342" y="148" font-family="Courier New,monospace" font-size="10" fill="#84cc16">for i in {1..10}; do</text>
+  <text x="342" y="166" font-family="Courier New,monospace" font-size="9" fill="#64748b">  echo "Loop $i"</text>
+  <text x="342" y="184" font-family="Courier New,monospace" font-size="9" fill="#64748b">done</text>
+  <text x="342" y="206" font-family="Courier New,monospace" font-size="10" fill="#84cc16">function backup() {</text>
+  <text x="342" y="224" font-family="Courier New,monospace" font-size="9" fill="#64748b">  tar -czf bk.tar.gz /opt</text>
+  <text x="342" y="242" font-family="Courier New,monospace" font-size="9" fill="#64748b">  echo "Backup done"</text>
+  <text x="342" y="260" font-family="Courier New,monospace" font-size="9" fill="#84cc16">}</text>
+  <text x="342" y="282" font-family="Courier New,monospace" font-size="10" fill="#84cc16">if [ $? -eq 0 ]; then</text>
+  <text x="342" y="300" font-family="Courier New,monospace" font-size="9" fill="#64748b">  echo "Success"</text>
+  <text x="342" y="318" font-family="Courier New,monospace" font-size="9" fill="#84cc16">fi</text>
+  <text x="342" y="338" font-family="Courier New,monospace" font-size="9" fill="#94a3b8">&#35; Real Project Scripts</text>
+  <text x="342" y="346" font-family="Courier New,monospace" font-size="10" fill="#84cc16">$ _</text>
+  <text x="300" y="392" font-family="Arial,sans-serif" font-size="9" fill="rgba(255,255,255,0.12)" text-anchor="middle">trietreeinfo.graphy.com &#183; Tech IT Factory</text>
+</svg>

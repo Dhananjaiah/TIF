@@ -1,0 +1,177 @@
+<div data-cat="52" class="is-section is-box is-section-20" style="background-color: #0a0a0f;" id="1699427715125">
+   <div class="is-boxes">
+      <div class="is-box-centered">
+         <div class="is-container container is-content-800">
+            <div class="row clearfix">
+               <div class="column full center">
+                  <img id="courseImage" src="/resources/images/cc1.jpg" alt="">
+                  <h3 style="font-size: 50px; font-weight: 900; line-height: 1.1; letter-spacing: 0.16px; color: #ffffff;">{{TITLE}}</h3>
+                  <div style="color: #94a3b8; font-size: 18px; font-weight: 400; line-height: 1.5; width: 100%; margin-bottom: 32px;">{{TAGLINE}}</div>
+                  <div>{{PRICING}}</div>
+                  <p style="font-size: 14px; font-weight: 600; color: #e84118; line-height: 1.5; margin-top: 36px;"><span style="margin-right: 12px;" id="instructorBlock">Instructor: {{INSTRUCTOR}}</span><span style="margin-left: 12px;" id="languageBlock">Language: {{LANGUAGE}}</span></p>
+               </div>
+            </div>
+         </div>
+      </div>
+   </div>
+</div>
+
+<div data-cat="118" class="is-section is-box is-section-20" id="courseDescriptionBlock" style="background-color: #0d0d1a;">
+	<div class="is-boxes">
+		<div class="is-box-centered">
+			<div class="is-container container" style="max-width: 980px;">
+				  <div class="row clearfix">
+            <div class="column full">
+              <h1 style="font-size: 28px; font-weight: 900; line-height: 1.1; text-align: center; color: #e84118;">About the course</h1>
+						  <div style="font-size: 18px; font-weight: 400; text-align: center; line-height: 1.6; background-color: #111827; padding: 40px 108px; color: #cbd5e1; border-radius: 16px; margin-top: 24px;" class="margin-left-1024-reset margin-right-1024-reset">{{DESCRIPTION}}</div>
+            </div>
+          </div>
+			</div>
+		</div>
+	</div>
+</div>
+
+<div data-cat="204" class="is-section is-section-20 is-box" id="courseCurriculumBlock" style="background-color: #0a0a0f;">
+	<div class="is-boxes">
+		<div class="is-box-centered">
+			<div class="is-container container" style="max-width: 1400px;">
+				<div class="row clearfix">
+					<div class="column full">
+						<h1 style="text-align: center; font-size: 28px; font-weight: 900; line-height: 1.1; color: #e84118;" id="curriculumTitle">Syllabus</h1>
+					</div>
+				</div>
+				<div class="row clearfix">
+					<div class="column full">
+						<div class="spacer height-20"></div>
+					</div>
+				</div>
+				<div class="is-overlay-content spectre sp-content spCourseCurriculum" data-type="coursecurr-3" data-module-desc="Course Curriculum" data-dialog-width="1200px" data-dialog-height="600px" data-html="LYx5hoq" data-settings="%5B%7B%20%22id%22%3A%20%22%22%7D%5D">RhCMbLv</div>
+			</div>
+		</div>
+	</div>
+</div>
+
+<div data-cat="52" class="is-section is-box is-section-20" id="1699427715126" style="background-color: #0d0d1a;">
+	<div class="is-boxes">
+		<div class="is-box-centered">
+			<div class="is-container container" style="max-width: 1100px;">
+				<div class="row clearfix">
+					<div class="column full center" style="position: relative;">
+						<img style="border-radius: 20px;" src="/s/pages/assets/images/qBM5Ddalle2023110808.46.08createanimagewiththenametechitfactoryprominentlydisplayedinthecenter.thetextshouldbestyledinamodernindustrialfontandcolore.png" alt="" data-filename="DALL·E 2023-11-08 08.46.08 - Create an image with the name 'Tech IT Factory' prominently displayed in the center. The text should be styled in a modern, industrial font and colore.png">
+						<div class="janedoe_block" style="position: absolute; padding: 20px; bottom: 60px; left: 60px; max-width: 470px; width: 100%; min-height: 230px; border-radius: 20px; overflow: hidden; background-color: rgba(7, 7, 17, 0.85); border: 1px solid rgba(232,65,24,0.25);">
+							<h1 style="font-size: 1.5rem; font-weight: 900; line-height: 1.1; text-align: left; color: #ffffff;">Meet Tech IT Factory</h1>
+							<p style="text-align: left; margin-bottom: 0px; font-size: 18px; font-weight: 400; line-height: 1.5; color: #94a3b8; margin-top: 16px;">Join an exclusive members-only community, get high-quality structured courses, memberships, and much more.</p>
+						</div>
+					</div>
+					<style>
+						@media (max-width: 640px) {
+							.janedoe_block {
+								position: relative !important;
+						    	top: unset;
+								left: unset !important;
+								bottom: unset !important;
+								width: 100% !important;
+								background-color: #111827 !important;
+								max-width: 100% !important;
+								overflow: visible;
+							}
+						}
+					</style>
+				</div>
+			</div>
+		</div>
+	</div>
+</div>
+
+<div data-cat="112" class="is-section is-box is-section-20" id="1699427715127" style="background-color: #0a0a0f;">
+    <div class="is-boxes">
+        <div class="is-box-centered">
+            <div class="is-container container" style="max-width: 580px;">
+                <div class="row clearfix">
+                    <div class="column full"><h1 style="font-size: 28px; font-weight: 900; line-height: 1.1; text-align: center; margin-bottom: 40px; color: #e84118;">What do we offer</h1></div>
+                </div>
+                <div class="row clearfix" style="display: flex; flex-direction: column;">
+                    <div class="column third" style="margin-bottom: 28px; width: 100%;">
+						<div style="background-color: #1a0a05; border: 1px solid rgba(216,67,21,0.4); padding: 30px 60px 30px 30px; border-radius: 20px; display: flex;">
+							<i class="icon ion-videocamera" style="font-size: 25px; color: #e84118;"></i>
+							<div style="margin-left: 36px;">
+							 <h3 style="font-size: 18px; font-weight: 800; line-height: 21px; margin-top: 0px; margin-bottom: 0px; color: #ffffff;">Live learning</h3>
+							 <p style="font-size: 14px; font-weight: 400; line-height: 24px; margin-top: 8px; margin-bottom: 0px; color: #94a3b8;">Learn live with top educators, chat with teachers and other attendees, and get your doubts cleared.</p>
+							</div>
+						</div>
+                    </div>
+
+                    <div class="column third" style="margin-bottom: 28px; width: 100%;">
+                        <div style="background-color: #1a1005; border: 1px solid rgba(239,108,0,0.4); padding: 30px 60px 30px 30px; border-radius: 20px; display: flex;">
+							<i class="icon ion-ios-bookmarks" style="font-size: 25px; color: #ef6c00;"></i>
+							<div style="margin-left: 36px;">
+							 <h3 style="font-size: 18px; font-weight: 800; line-height: 21px; margin-top: 0px; margin-bottom: 0px; color: #ffffff;">Structured learning</h3>
+							 <p style="font-size: 14px; font-weight: 400; line-height: 24px; margin-top: 8px; margin-bottom: 0px; color: #94a3b8;">Our curriculum is designed by experts to make sure you get the best learning experience.</p>
+							</div>
+						</div>
+                    </div>
+
+                    <div class="column third" style="margin-bottom: 28px; width: 100%;">
+                        <div style="background-color: #1a0505; border: 1px solid rgba(198,40,40,0.4); padding: 30px 60px 30px 30px; border-radius: 20px; display: flex;">
+							<i class="icon ion-ios-people" style="font-size: 25px; color: #c62828;"></i>
+							<div style="margin-left: 36px;">
+							 <h3 style="font-size: 18px; font-weight: 800; line-height: 21px; margin-top: 0px; margin-bottom: 0px; color: #ffffff;">Community &amp; Networking</h3>
+							 <p style="font-size: 14px; font-weight: 400; line-height: 24px; margin-top: 8px; margin-bottom: 0px; color: #94a3b8;">Interact and network with like-minded folks from various backgrounds in exclusive chat groups.</p>
+							</div>
+						</div>
+                    </div>
+
+                    <div class="column third" style="margin-bottom: 28px; width: 100%;">
+                        <div style="background-color: #1a1005; border: 1px solid rgba(239,108,0,0.4); padding: 30px 60px 30px 30px; border-radius: 20px; display: flex;">
+							<i class="icon ion-chatboxes" style="font-size: 25px; color: #ef6c00;"></i>
+							<div style="margin-left: 36px;">
+							 <h3 style="font-size: 18px; font-weight: 800; line-height: 21px; margin-top: 0px; margin-bottom: 0px; color: #ffffff;">Learn with the best</h3>
+							 <p style="font-size: 14px; font-weight: 400; line-height: 24px; margin-top: 8px; margin-bottom: 0px; color: #94a3b8;">Stuck on something? Discuss it with your peers and the instructors in the inbuilt chat groups.</p>
+							</div>
+						</div>
+                    </div>
+
+                    <div class="column third" style="margin-bottom: 28px; width: 100%;">
+                        <div style="background-color: #1a0a05; border: 1px solid rgba(216,67,21,0.4); padding: 30px 60px 30px 30px; border-radius: 20px; display: flex;">
+							<i class="icon ion-ios-list" style="font-size: 25px; color: #e84118;"></i>
+							<div style="margin-left: 36px;">
+							 <h3 style="font-size: 18px; font-weight: 800; line-height: 21px; margin-top: 0px; margin-bottom: 0px; color: #ffffff;">Practice tests</h3>
+							 <p style="font-size: 14px; font-weight: 400; line-height: 24px; margin-top: 8px; margin-bottom: 0px; color: #94a3b8;">With the quizzes and live tests practice what you learned, and track your class performance.</p>
+							</div>
+						</div>
+                    </div>
+
+                    <div class="column third" style="margin-bottom: 28px; width: 100%;">
+                        <div style="background-color: #1a0505; border: 1px solid rgba(198,40,40,0.4); padding: 30px 60px 30px 30px; border-radius: 20px; display: flex;">
+							<i class="icon ion-ribbon-a" style="font-size: 25px; color: #c62828;"></i>
+							<div style="margin-left: 36px;">
+							 <h3 style="font-size: 18px; font-weight: 800; line-height: 21px; margin-top: 0px; margin-bottom: 0px; color: #ffffff;">Get certified</h3>
+							 <p style="font-size: 14px; font-weight: 400; line-height: 24px; margin-top: 8px; margin-bottom: 0px; color: #94a3b8;">Flaunt your skills with course certificates. You can showcase the certificates on LinkedIn with a click.</p>
+							</div>
+						</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<div data-cat="205" class="is-section is-section-60 is-box" id="1699427715128" style="background-color: #0d0d1a;">
+	<div class="is-boxes">
+		<div class="is-box-centered">
+			<div class="is-container container" style="max-width: 1100px;">
+				<div class="row clearfix" id="ratingHeading">
+					<div class="column full">
+						<h1 style="text-align: center; font-size: 28px; line-height: 1.1; font-weight: 900; letter-spacing: 0px; color: #e84118; margin-bottom: 44px;">Reviews and Testimonials</h1>
+					</div>
+				</div>
+				<div class="row clearfix">
+					<div class="column full">
+						<div class="spacer height-20"></div>
+					</div>
+				</div>
+				<div class="is-overlay-content sp-content spCustomWidget" data-type="feedback-2" data-module-desc="Custom Widget" data-dialog-width="1200px" data-dialog-height="600px" data-html="hDPY7uM" data-settings="%5B%7B%20%22id%22%3A%20%22%22%7D%5D">fqTT9rJ</div>
+			</div>
+		</div>
+	</div>
+</div>

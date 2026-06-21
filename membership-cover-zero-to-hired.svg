@@ -1,0 +1,163 @@
+<svg width="1600" height="1200" viewBox="0 0 1600 1200" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#070711"/>
+      <stop offset="60%" stop-color="#0d0d1a"/>
+      <stop offset="100%" stop-color="#0a0a16"/>
+    </linearGradient>
+    <linearGradient id="orange" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#e84118"/>
+      <stop offset="100%" stop-color="#ff6b35"/>
+    </linearGradient>
+    <linearGradient id="greenGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#9dcf40"/>
+      <stop offset="100%" stop-color="#7eb32e"/>
+    </linearGradient>
+    <linearGradient id="cardYear" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#0f1e0a"/>
+      <stop offset="100%" stop-color="#0d1a0a"/>
+    </linearGradient>
+    <radialGradient id="glowOrange" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="rgba(232,65,24,0.18)"/>
+      <stop offset="100%" stop-color="rgba(232,65,24,0)"/>
+    </radialGradient>
+    <radialGradient id="glowGreen" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="rgba(157,207,64,0.14)"/>
+      <stop offset="100%" stop-color="rgba(157,207,64,0)"/>
+    </radialGradient>
+    <filter id="shadow" x="-10%" y="-10%" width="120%" height="120%">
+      <feDropShadow dx="0" dy="8" stdDeviation="20" flood-color="rgba(0,0,0,0.6)"/>
+    </filter>
+    <pattern id="dots" width="40" height="40" patternUnits="userSpaceOnUse">
+      <circle cx="20" cy="20" r="1" fill="rgba(255,255,255,0.04)"/>
+    </pattern>
+  </defs>
+
+  <!-- Background -->
+  <rect width="1600" height="1200" fill="url(#bg)"/>
+  <rect width="1600" height="1200" fill="url(#dots)"/>
+  <ellipse cx="300" cy="250" rx="400" ry="300" fill="url(#glowOrange)" opacity="0.5"/>
+  <ellipse cx="1350" cy="980" rx="350" ry="280" fill="url(#glowGreen)" opacity="0.4"/>
+
+  <!-- Top bar -->
+  <rect x="0" y="0" width="1600" height="5" fill="url(#orange)"/>
+
+  <!-- TIF brand -->
+  <circle cx="72" cy="68" r="28" fill="rgba(232,65,24,0.15)" stroke="#e84118" stroke-width="1.5"/>
+  <text x="72" y="75" font-family="Arial Black, sans-serif" font-size="16" font-weight="900" fill="#e84118" text-anchor="middle">TIF</text>
+  <text x="112" y="60" font-family="Arial Black, sans-serif" font-size="20" font-weight="900" fill="#ffffff">Tech IT Factory</text>
+  <text x="112" y="83" font-family="Arial, sans-serif" font-size="12" fill="#e84118" letter-spacing="2">#1 IT PLATFORM IN TELUGU</text>
+  <rect x="1360" y="30" width="200" height="36" rx="18" fill="rgba(157,207,64,0.12)" stroke="rgba(157,207,64,0.35)" stroke-width="1"/>
+  <text x="1460" y="53" font-family="Arial, sans-serif" font-size="12" font-weight="700" fill="#9dcf40" text-anchor="middle" letter-spacing="1">MEMBERSHIP PROGRAM</text>
+
+  <!-- ── HERO TITLE ── -->
+  <!-- "THE" label — baseline y=128, well above "ZERO TO HIRED" which starts at y=158 -->
+  <text x="800" y="128" font-family="Arial, sans-serif" font-size="18" font-weight="700" fill="#e84118" text-anchor="middle" letter-spacing="6">THE</text>
+
+  <!-- "ZERO TO HIRED" — baseline y=275, top at y=275-104=171, 43px gap below "THE" -->
+  <text x="800" y="275" font-family="Arial Black, sans-serif" font-size="104" font-weight="900" fill="#ffffff" text-anchor="middle" letter-spacing="-2" filter="url(#shadow)">ZERO TO HIRED</text>
+
+  <!-- Orange underline — y=290, 15px below baseline -->
+  <rect x="260" y="290" width="1080" height="6" rx="3" fill="url(#orange)"/>
+
+  <!-- "MASTERKEY" — baseline y=370, 80px below underline -->
+  <text x="800" y="370" font-family="Arial Black, sans-serif" font-size="54" font-weight="900" fill="transparent" text-anchor="middle" letter-spacing="14" stroke="url(#orange)" stroke-width="1.5">MASTERKEY</text>
+
+  <!-- Tagline — y=432, 62px below MASTERKEY baseline -->
+  <text x="800" y="432" font-family="Arial, sans-serif" font-size="18" fill="#64748b" text-anchor="middle">Access all DevOps courses under one plan — no per-course fees</text>
+
+  <!-- Feature pills — y=460 -->
+  <rect x="382" y="455" width="240" height="36" rx="18" fill="rgba(157,207,64,0.1)" stroke="rgba(157,207,64,0.3)" stroke-width="1"/>
+  <text x="502" y="478" font-family="Arial, sans-serif" font-size="14" font-weight="700" fill="#9dcf40" text-anchor="middle">✓  ALL COURSES</text>
+
+  <rect x="640" y="455" width="240" height="36" rx="18" fill="rgba(157,207,64,0.1)" stroke="rgba(157,207,64,0.3)" stroke-width="1"/>
+  <text x="760" y="478" font-family="Arial, sans-serif" font-size="14" font-weight="700" fill="#9dcf40" text-anchor="middle">✓  LIVE SESSIONS</text>
+
+  <rect x="898" y="455" width="240" height="36" rx="18" fill="rgba(157,207,64,0.1)" stroke="rgba(157,207,64,0.3)" stroke-width="1"/>
+  <text x="1018" y="478" font-family="Arial, sans-serif" font-size="14" font-weight="700" fill="#9dcf40" text-anchor="middle">✓  COMMUNITY</text>
+
+  <!-- Divider -->
+  <line x1="80" y1="512" x2="1520" y2="512" stroke="rgba(255,255,255,0.07)" stroke-width="1"/>
+
+  <!-- ═══════════════════ PLAN CARD 1 — MONTHLY ═══════════════════ -->
+  <rect x="80" y="530" width="440" height="630" rx="20" fill="#0f1422" stroke="rgba(255,255,255,0.1)" stroke-width="1" filter="url(#shadow)"/>
+  <rect x="80" y="530" width="440" height="6" rx="3" fill="#475569"/>
+  <!-- Plan label -->
+  <text x="300" y="608" font-family="Arial, sans-serif" font-size="15" font-weight="700" fill="#64748b" text-anchor="middle" letter-spacing="3">MONTHLY</text>
+  <!-- Price -->
+  <text x="260" y="700" font-family="Arial Black, sans-serif" font-size="76" font-weight="900" fill="#ffffff" text-anchor="middle">₹499</text>
+  <text x="300" y="736" font-family="Arial, sans-serif" font-size="15" fill="#475569" text-anchor="middle">per month · billed monthly</text>
+  <!-- Divider -->
+  <line x1="120" y1="762" x2="480" y2="762" stroke="rgba(255,255,255,0.06)" stroke-width="1"/>
+  <!-- Features -->
+  <text x="130" y="800" font-family="Arial, sans-serif" font-size="15" fill="#94a3b8">●  All DevOps Courses</text>
+  <text x="130" y="834" font-family="Arial, sans-serif" font-size="15" fill="#94a3b8">●  Live &amp; Recorded Sessions</text>
+  <text x="130" y="868" font-family="Arial, sans-serif" font-size="15" fill="#94a3b8">●  Community Access</text>
+  <text x="130" y="902" font-family="Arial, sans-serif" font-size="15" fill="#94a3b8">●  PDF Study Notes</text>
+  <text x="130" y="936" font-family="Arial, sans-serif" font-size="15" fill="#94a3b8">●  GitHub Code Access</text>
+  <!-- CTA -->
+  <rect x="120" y="1100" width="360" height="48" rx="10" fill="rgba(255,255,255,0.05)" stroke="rgba(255,255,255,0.15)" stroke-width="1"/>
+  <text x="300" y="1130" font-family="Arial, sans-serif" font-size="15" font-weight="700" fill="#94a3b8" text-anchor="middle" letter-spacing="1">GET STARTED →</text>
+
+  <!-- ═══════════════════ PLAN CARD 2 — 3 MONTHS ═══════════════════ -->
+  <!-- MOST POPULAR badge (above card) -->
+  <rect x="700" y="502" width="200" height="36" rx="18" fill="url(#orange)"/>
+  <text x="800" y="525" font-family="Arial, sans-serif" font-size="12" font-weight="700" fill="#ffffff" text-anchor="middle" letter-spacing="1.5">★ MOST POPULAR</text>
+  <!-- Card (starts 12px above others) -->
+  <rect x="580" y="518" width="440" height="642" rx="20" fill="#130e0a" stroke="rgba(232,65,24,0.45)" stroke-width="2" filter="url(#shadow)"/>
+  <rect x="580" y="518" width="440" height="6" rx="3" fill="url(#orange)"/>
+  <!-- Plan label -->
+  <text x="800" y="596" font-family="Arial, sans-serif" font-size="15" font-weight="700" fill="#e84118" text-anchor="middle" letter-spacing="3">3 MONTHS</text>
+  <!-- MRP strikethrough -->
+  <text x="800" y="650" font-family="Arial, sans-serif" font-size="22" fill="#374151" text-anchor="middle" text-decoration="line-through">₹3,747</text>
+  <!-- Price -->
+  <text x="800" y="736" font-family="Arial Black, sans-serif" font-size="76" font-weight="900" fill="#ffffff" text-anchor="middle">₹1,499</text>
+  <text x="800" y="772" font-family="Arial, sans-serif" font-size="15" fill="#64748b" text-anchor="middle">for 3 months</text>
+  <!-- Discount badge -->
+  <rect x="672" y="786" width="256" height="30" rx="6" fill="rgba(232,65,24,0.15)" stroke="rgba(232,65,24,0.35)" stroke-width="1"/>
+  <text x="800" y="806" font-family="Arial, sans-serif" font-size="13" font-weight="700" fill="#e84118" text-anchor="middle">60% OFF ORIGINAL PRICE</text>
+  <!-- Divider -->
+  <line x1="620" y1="832" x2="980" y2="832" stroke="rgba(232,65,24,0.12)" stroke-width="1"/>
+  <!-- Features -->
+  <text x="630" y="870" font-family="Arial, sans-serif" font-size="15" fill="#e2e8f0">●  All DevOps Courses</text>
+  <text x="630" y="904" font-family="Arial, sans-serif" font-size="15" fill="#e2e8f0">●  Live &amp; Recorded Sessions</text>
+  <text x="630" y="938" font-family="Arial, sans-serif" font-size="15" fill="#e2e8f0">●  Community Access</text>
+  <text x="630" y="972" font-family="Arial, sans-serif" font-size="15" fill="#e2e8f0">●  PDF Study Notes</text>
+  <text x="630" y="1006" font-family="Arial, sans-serif" font-size="15" fill="#e2e8f0">●  GitHub Code Access</text>
+  <!-- CTA -->
+  <rect x="620" y="1100" width="360" height="56" rx="12" fill="url(#orange)"/>
+  <text x="800" y="1134" font-family="Arial, sans-serif" font-size="16" font-weight="700" fill="#ffffff" text-anchor="middle" letter-spacing="1">GET ACCESS NOW →</text>
+
+  <!-- ═══════════════════ PLAN CARD 3 — 1 YEAR ═══════════════════ -->
+  <!-- BEST VALUE badge -->
+  <rect x="1176" y="520" width="248" height="28" rx="14" fill="rgba(157,207,64,0.15)" stroke="rgba(157,207,64,0.4)" stroke-width="1"/>
+  <text x="1300" y="539" font-family="Arial, sans-serif" font-size="12" font-weight="700" fill="#9dcf40" text-anchor="middle" letter-spacing="1">BEST VALUE</text>
+  <!-- Card -->
+  <rect x="1080" y="530" width="440" height="630" rx="20" fill="url(#cardYear)" stroke="rgba(157,207,64,0.3)" stroke-width="1.5" filter="url(#shadow)"/>
+  <rect x="1080" y="530" width="440" height="6" rx="3" fill="url(#greenGrad)"/>
+  <!-- Plan label -->
+  <text x="1300" y="608" font-family="Arial, sans-serif" font-size="15" font-weight="700" fill="#9dcf40" text-anchor="middle" letter-spacing="3">1 YEAR</text>
+  <!-- MRP strikethrough -->
+  <text x="1300" y="662" font-family="Arial, sans-serif" font-size="22" fill="#374151" text-anchor="middle" text-decoration="line-through">₹15,000</text>
+  <!-- Price -->
+  <text x="1300" y="748" font-family="Arial Black, sans-serif" font-size="76" font-weight="900" fill="#ffffff" text-anchor="middle">₹5,000</text>
+  <text x="1300" y="784" font-family="Arial, sans-serif" font-size="15" fill="#64748b" text-anchor="middle">₹416/month · billed yearly</text>
+  <!-- Discount badge -->
+  <rect x="1128" y="798" width="344" height="30" rx="6" fill="rgba(157,207,64,0.1)" stroke="rgba(157,207,64,0.35)" stroke-width="1"/>
+  <text x="1300" y="818" font-family="Arial, sans-serif" font-size="13" font-weight="700" fill="#9dcf40" text-anchor="middle">67% OFF · SAVE ₹10,000</text>
+  <!-- Divider -->
+  <line x1="1120" y1="844" x2="1480" y2="844" stroke="rgba(157,207,64,0.1)" stroke-width="1"/>
+  <!-- Features -->
+  <text x="1130" y="882" font-family="Arial, sans-serif" font-size="15" fill="#e2e8f0">●  All DevOps Courses</text>
+  <text x="1130" y="916" font-family="Arial, sans-serif" font-size="15" fill="#e2e8f0">●  Live &amp; Recorded Sessions</text>
+  <text x="1130" y="950" font-family="Arial, sans-serif" font-size="15" fill="#e2e8f0">●  Community Access</text>
+  <text x="1130" y="984" font-family="Arial, sans-serif" font-size="15" fill="#e2e8f0">●  PDF Study Notes</text>
+  <text x="1130" y="1018" font-family="Arial, sans-serif" font-size="15" fill="#e2e8f0">●  GitHub Code Access</text>
+  <!-- CTA -->
+  <rect x="1120" y="1100" width="360" height="48" rx="10" fill="rgba(157,207,64,0.1)" stroke="rgba(157,207,64,0.45)" stroke-width="1.5"/>
+  <text x="1300" y="1130" font-family="Arial, sans-serif" font-size="15" font-weight="700" fill="#9dcf40" text-anchor="middle" letter-spacing="1">GET YEARLY ACCESS →</text>
+
+  <!-- Footer -->
+  <line x1="80" y1="1172" x2="1520" y2="1172" stroke="rgba(255,255,255,0.05)" stroke-width="1"/>
+  <text x="800" y="1192" font-family="Arial, sans-serif" font-size="13" fill="rgba(255,255,255,0.18)" text-anchor="middle">trietreeinfo.graphy.com  ·  Tech IT Factory  ·  Hyderabad, Telangana  ·  © 2026</text>
+</svg>

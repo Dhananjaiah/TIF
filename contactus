@@ -1,0 +1,75 @@
+<div data-cat="1" class="is-section is-section-100 is-box" style="background-color: #070711; padding: 60px 0;" id="1714281609091">
+  <div class="is-boxes">
+    <div class="is-box-centered">
+      <div class="is-container container" style="max-width: 900px;">
+
+        <!-- Heading -->
+        <div class="row clearfix" style="margin-bottom: 48px;">
+          <div class="column full" style="text-align: center;">
+            <h1 style="font-size: 36px; font-weight: 900; line-height: 1.1; color: #ffffff; letter-spacing: 0.16px; margin-bottom: 10px;">Contact <span style="color: #e84118;">Us</span></h1>
+            <p style="font-size: 16px; font-weight: 400; color: #64748b; margin: 0;">Fill the form below or reach us directly</p>
+          </div>
+        </div>
+
+        <!-- Two columns -->
+        <div class="row clearfix" style="display: flex; gap: 24px; align-items: flex-start; flex-wrap: wrap;">
+
+          <!-- Address card -->
+          <div class="column half" style="background-color: #111827; border: 1px solid rgba(255,255,255,0.08); border-radius: 16px; padding: 32px; min-width: 260px; flex: 1;">
+            <h3 style="font-size: 18px; font-weight: 800; color: #ffffff; margin-bottom: 20px; border-bottom: 1px solid rgba(232,65,24,0.2); padding-bottom: 14px;">Tech IT Factory</h3>
+
+            <div style="margin-bottom: 20px;">
+              <p style="font-size: 11px; font-weight: 700; color: #e84118; text-transform: uppercase; letter-spacing: 1.5px; margin-bottom: 6px;">Address</p>
+              <p style="font-size: 14px; color: #94a3b8; line-height: 1.7; margin: 0;">9-133 Third floor, Above BeFit Mens Wear,<br>Near Saibaba Temple lane,<br>Lalitha Nagar Dilshuknagar,<br>Hyderabad, Telangana 500060</p>
+            </div>
+
+            <div>
+              <p style="font-size: 11px; font-weight: 700; color: #e84118; text-transform: uppercase; letter-spacing: 1.5px; margin-bottom: 6px;">Phone</p>
+              <p style="font-size: 14px; color: #94a3b8; line-height: 1.9; margin: 0;">
+                +91 6305598849<br>
+                +91 8125098849<br>
+                +91 8639123675
+              </p>
+            </div>
+          </div>
+
+          <!-- Contact form -->
+          <div class="column half" style="background-color: #111827; border: 1px solid rgba(255,255,255,0.08); border-radius: 16px; padding: 32px; flex: 1; min-width: 260px;">
+            <div class="spectre" style="padding-top: 0px;">
+              <form class="bg-transparent spContactForm" action="/enquiry" method="POST" style="padding: 0px;">
+
+                <div class="form-group" style="margin-bottom: 20px;">
+                  <label class="form-label" style="font-size: 13px; font-weight: 700; color: #94a3b8; display: block; margin-bottom: 6px;">Name</label>
+                  <input class="form-input" name="name" type="text" placeholder="Your name" required="" style="background: #0a0a0f; border: 1px solid rgba(255,255,255,0.12); color: #ffffff; border-radius: 8px; padding: 12px 16px; min-height: 48px; width: 100%; font-size: 14px;">
+                </div>
+
+                <div class="form-group" style="margin-bottom: 20px;">
+                  <label class="form-label" style="font-size: 13px; font-weight: 700; color: #94a3b8; display: block; margin-bottom: 6px;">Email</label>
+                  <input class="form-input" name="email" type="email" placeholder="your@email.com" required="" style="background: #0a0a0f; border: 1px solid rgba(255,255,255,0.12); color: #ffffff; border-radius: 8px; padding: 12px 16px; min-height: 48px; width: 100%; font-size: 14px;">
+                </div>
+
+                <div class="form-group" style="margin-bottom: 20px;">
+                  <label class="form-label" style="font-size: 13px; font-weight: 700; color: #94a3b8; display: block; margin-bottom: 6px;">Mobile</label>
+                  <input class="form-input" name="phone" type="text" placeholder="+91 XXXXX XXXXX" required="" style="background: #0a0a0f; border: 1px solid rgba(255,255,255,0.12); color: #ffffff; border-radius: 8px; padding: 12px 16px; min-height: 48px; width: 100%; font-size: 14px;">
+                </div>
+
+                <div class="form-group" style="margin-bottom: 28px;">
+                  <label class="form-label" style="font-size: 13px; font-weight: 700; color: #94a3b8; display: block; margin-bottom: 6px;">Message</label>
+                  <textarea class="form-input" name="query" placeholder="How can we help you?" rows="4" required="" style="background: #0a0a0f; border: 1px solid rgba(255,255,255,0.12); color: #ffffff; border-radius: 8px; padding: 12px 16px; min-height: 100px; width: 100%; font-size: 14px; resize: vertical;"></textarea>
+                </div>
+
+                <div style="text-align: center;">
+                  <button type="button" class="submitBtn" style="display: inline-flex; align-items: center; gap: 8px; background: linear-gradient(135deg, #e84118, #ff6b35); color: #ffffff; border: none; border-radius: 8px; padding: 13px 40px; font-family: 'Poppins', sans-serif; font-size: 14px; font-weight: 700; letter-spacing: 1px; text-transform: uppercase; cursor: pointer; box-shadow: 0 4px 18px rgba(232,65,24,0.4); width: 100%;">
+                    Send Message →
+                  </button>
+                </div>
+
+              </form>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </div>
+  </div>
+</div>

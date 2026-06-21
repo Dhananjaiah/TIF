@@ -1,0 +1,43 @@
+<svg width="600" height="400" viewBox="0 0 600 400" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="#040806"/><stop offset="100%" stop-color="#060a08"/></linearGradient>
+    <linearGradient id="ng" x1="0%" y1="0%" x2="100%" y2="0%"><stop offset="0%" stop-color="#00ff88"/><stop offset="100%" stop-color="#00e67a"/></linearGradient>
+    <linearGradient id="og" x1="0%" y1="0%" x2="100%" y2="0%"><stop offset="0%" stop-color="#e84118"/><stop offset="100%" stop-color="#ff6b35"/></linearGradient>
+    <radialGradient id="gl" cx="30%" cy="50%" r="60%"><stop offset="0%" stop-color="rgba(0,255,136,0.16)"/><stop offset="100%" stop-color="rgba(0,255,136,0)"/></radialGradient>
+  </defs>
+  <rect width="600" height="400" fill="url(#bg)"/><rect width="600" height="400" fill="url(#gl)"/>
+  <pattern id="dt" width="22" height="22" patternUnits="userSpaceOnUse"><circle cx="11" cy="11" r="0.7" fill="rgba(0,255,136,0.06)"/></pattern>
+  <rect width="600" height="400" fill="url(#dt)"/>
+  <rect x="0" y="0" width="600" height="4" fill="url(#ng)"/>
+  <rect x="16" y="12" width="40" height="18" rx="4" fill="rgba(232,65,24,0.18)" stroke="rgba(232,65,24,0.45)" stroke-width="0.8"/>
+  <text x="36" y="25" font-family="Arial Black,sans-serif" font-size="9" font-weight="900" fill="#e84118" text-anchor="middle">TIF</text>
+  <rect x="348" y="10" width="236" height="22" rx="11" fill="rgba(0,255,136,0.08)" stroke="rgba(0,255,136,0.3)" stroke-width="1"/>
+  <text x="466" y="25" font-family="Arial,sans-serif" font-size="9" font-weight="700" fill="#00ff88" text-anchor="middle">AI-POWERED &#183; TELUGU</text>
+  <text x="28" y="92" font-family="Arial,sans-serif" font-size="13" font-weight="700" fill="#00ff88" letter-spacing="5">AI-DRIVEN</text>
+  <text x="28" y="188" font-family="Arial Black,sans-serif" font-size="86" font-weight="900" fill="#ffffff" letter-spacing="-2">Interviews</text>
+  <text x="28" y="252" font-family="Arial Black,sans-serif" font-size="66" font-weight="900" fill="url(#ng)" letter-spacing="-1">BY AI</text>
+  <text x="28" y="298" font-family="Arial Black,sans-serif" font-size="36" font-weight="900" fill="#334155" letter-spacing="2">DOCUMENTS</text>
+  <rect x="28" y="320" width="82" height="28" rx="7" fill="rgba(0,255,136,0.08)" stroke="rgba(0,255,136,0.28)" stroke-width="1"/>
+  <text x="69" y="338" font-family="Arial,sans-serif" font-size="10" font-weight="700" fill="#00ff88" text-anchor="middle">Q&#38;A Prep</text>
+  <rect x="118" y="320" width="82" height="28" rx="7" fill="rgba(0,255,136,0.08)" stroke="rgba(0,255,136,0.28)" stroke-width="1"/>
+  <text x="159" y="338" font-family="Arial,sans-serif" font-size="10" font-weight="700" fill="#00ff88" text-anchor="middle">Resume AI</text>
+  <rect x="208" y="320" width="82" height="28" rx="7" fill="rgba(0,255,136,0.08)" stroke="rgba(0,255,136,0.28)" stroke-width="1"/>
+  <text x="249" y="338" font-family="Arial,sans-serif" font-size="10" font-weight="700" fill="#00ff88" text-anchor="middle">Mock Tests</text>
+  <line x1="320" y1="10" x2="320" y2="385" stroke="rgba(0,255,136,0.08)" stroke-width="1"/>
+  <rect x="334" y="48" width="250" height="306" rx="12" fill="rgba(0,0,0,0.5)" stroke="rgba(0,255,136,0.14)" stroke-width="1"/>
+  <text x="459" y="75" font-family="Arial,sans-serif" font-size="11" font-weight="700" fill="#00ff88" text-anchor="middle">AI DOCUMENT TYPES</text>
+  <line x1="346" y1="83" x2="572" y2="83" stroke="rgba(0,255,136,0.15)" stroke-width="1"/>
+  <text x="352" y="106" font-family="Arial,sans-serif" font-size="11" fill="#00ff88">&#x25BA;  Interview Q&#38;A Docs</text>
+  <text x="352" y="128" font-family="Arial,sans-serif" font-size="11" fill="#00ff88">&#x25BA;  Resume Templates</text>
+  <text x="352" y="150" font-family="Arial,sans-serif" font-size="11" fill="#00ff88">&#x25BA;  Cover Letters</text>
+  <text x="352" y="172" font-family="Arial,sans-serif" font-size="11" fill="#00ff88">&#x25BA;  LinkedIn Profiles</text>
+  <text x="352" y="194" font-family="Arial,sans-serif" font-size="11" fill="#00ff88">&#x25BA;  Project Explanations</text>
+  <text x="352" y="216" font-family="Arial,sans-serif" font-size="11" fill="#00ff88">&#x25BA;  Salary Negotiation</text>
+  <text x="352" y="238" font-family="Arial,sans-serif" font-size="11" fill="#00ff88">&#x25BA;  Technical Summaries</text>
+  <text x="352" y="260" font-family="Arial,sans-serif" font-size="11" fill="#00ff88">&#x25BA;  Mock Interview Scripts</text>
+  <text x="352" y="282" font-family="Arial,sans-serif" font-size="11" fill="#00ff88">&#x25BA;  Behavioral STAR Answers</text>
+  <text x="352" y="304" font-family="Arial,sans-serif" font-size="11" fill="#00ff88">&#x25BA;  Job Description Match</text>
+  <rect x="346" y="318" width="226" height="24" rx="7" fill="rgba(0,255,136,0.08)" stroke="rgba(0,255,136,0.25)" stroke-width="1"/>
+  <text x="459" y="334" font-family="Arial,sans-serif" font-size="9" font-weight="700" fill="#00ff88" text-anchor="middle">Telugu Medium</text>
+  <text x="300" y="392" font-family="Arial,sans-serif" font-size="9" fill="rgba(255,255,255,0.12)" text-anchor="middle">trietreeinfo.graphy.com &#183; Tech IT Factory</text>
+</svg>

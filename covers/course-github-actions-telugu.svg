@@ -1,0 +1,48 @@
+<svg width="600" height="400" viewBox="0 0 600 400" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="#080608"/><stop offset="100%" stop-color="#0a0808"/></linearGradient>
+    <linearGradient id="or" x1="0%" y1="0%" x2="100%" y2="0%"><stop offset="0%" stop-color="#f97316"/><stop offset="100%" stop-color="#fb923c"/></linearGradient>
+    <linearGradient id="og" x1="0%" y1="0%" x2="100%" y2="0%"><stop offset="0%" stop-color="#e84118"/><stop offset="100%" stop-color="#ff6b35"/></linearGradient>
+    <radialGradient id="gl" cx="35%" cy="50%" r="60%"><stop offset="0%" stop-color="rgba(249,115,22,0.22)"/><stop offset="100%" stop-color="rgba(249,115,22,0)"/></radialGradient>
+  </defs>
+  <rect width="600" height="400" fill="url(#bg)"/>
+  <rect width="600" height="400" fill="url(#gl)"/>
+  <pattern id="dt" width="22" height="22" patternUnits="userSpaceOnUse"><circle cx="11" cy="11" r="0.7" fill="rgba(255,255,255,0.04)"/></pattern>
+  <rect width="600" height="400" fill="url(#dt)"/>
+  <text x="-60" y="350" font-family="Arial Black,sans-serif" font-size="340" font-weight="900" fill="rgba(249,115,22,0.04)">GH</text>
+  <rect x="0" y="0" width="600" height="4" fill="url(#or)"/>
+  <rect x="16" y="12" width="40" height="18" rx="4" fill="rgba(232,65,24,0.18)" stroke="rgba(232,65,24,0.45)" stroke-width="0.8"/>
+  <text x="36" y="25" font-family="Arial Black,sans-serif" font-size="9" font-weight="900" fill="#e84118" text-anchor="middle">TIF</text>
+  <rect x="340" y="10" width="244" height="22" rx="11" fill="rgba(157,207,64,0.1)" stroke="rgba(157,207,64,0.38)" stroke-width="1"/>
+  <text x="462" y="25" font-family="Arial,sans-serif" font-size="9" font-weight="700" fill="#9dcf40" text-anchor="middle">&#x2713; MEMBERSHIP ONLY</text>
+  <text x="28" y="94" font-family="Arial,sans-serif" font-size="13" font-weight="700" fill="#f97316" letter-spacing="5">CI/CD AUTOMATION</text>
+  <text x="28" y="188" font-family="Arial Black,sans-serif" font-size="96" font-weight="900" fill="#ffffff" letter-spacing="-2">GitHub</text>
+  <text x="28" y="268" font-family="Arial Black,sans-serif" font-size="76" font-weight="900" fill="url(#or)" letter-spacing="-1">Actions</text>
+  <text x="28" y="316" font-family="Arial Black,sans-serif" font-size="40" font-weight="900" fill="#334155" letter-spacing="4">IN TELUGU</text>
+  <rect x="28" y="338" width="84" height="28" rx="7" fill="rgba(249,115,22,0.1)" stroke="rgba(249,115,22,0.32)" stroke-width="1"/>
+  <text x="70" y="356" font-family="Arial,sans-serif" font-size="10" font-weight="700" fill="#f97316" text-anchor="middle">Workflows</text>
+  <rect x="120" y="338" width="84" height="28" rx="7" fill="rgba(249,115,22,0.1)" stroke="rgba(249,115,22,0.32)" stroke-width="1"/>
+  <text x="162" y="356" font-family="Arial,sans-serif" font-size="10" font-weight="700" fill="#f97316" text-anchor="middle">Runners</text>
+  <rect x="212" y="338" width="84" height="28" rx="7" fill="rgba(249,115,22,0.1)" stroke="rgba(249,115,22,0.32)" stroke-width="1"/>
+  <text x="254" y="356" font-family="Arial,sans-serif" font-size="10" font-weight="700" fill="#f97316" text-anchor="middle">Secrets</text>
+  <line x1="418" y1="10" x2="418" y2="385" stroke="rgba(255,255,255,0.05)" stroke-width="1"/>
+  <text x="430" y="70" font-family="Arial,sans-serif" font-size="10" font-weight="700" fill="#f97316">WORKFLOW TOPICS</text>
+  <rect x="430" y="78" width="154" height="28" rx="7" fill="rgba(249,115,22,0.1)" stroke="rgba(249,115,22,0.28)" stroke-width="1"/>
+  <text x="507" y="96" font-family="Arial,sans-serif" font-size="10" fill="#94a3b8" text-anchor="middle">Push / PR Triggers</text>
+  <rect x="430" y="112" width="154" height="28" rx="7" fill="rgba(249,115,22,0.1)" stroke="rgba(249,115,22,0.28)" stroke-width="1"/>
+  <text x="507" y="130" font-family="Arial,sans-serif" font-size="10" fill="#94a3b8" text-anchor="middle">Build &#38; Test</text>
+  <rect x="430" y="146" width="154" height="28" rx="7" fill="rgba(249,115,22,0.1)" stroke="rgba(249,115,22,0.28)" stroke-width="1"/>
+  <text x="507" y="164" font-family="Arial,sans-serif" font-size="10" fill="#94a3b8" text-anchor="middle">Docker Publish</text>
+  <rect x="430" y="180" width="154" height="28" rx="7" fill="rgba(249,115,22,0.1)" stroke="rgba(249,115,22,0.28)" stroke-width="1"/>
+  <text x="507" y="198" font-family="Arial,sans-serif" font-size="10" fill="#94a3b8" text-anchor="middle">Deploy to K8s</text>
+  <rect x="430" y="214" width="154" height="28" rx="7" fill="rgba(249,115,22,0.1)" stroke="rgba(249,115,22,0.28)" stroke-width="1"/>
+  <text x="507" y="232" font-family="Arial,sans-serif" font-size="10" fill="#94a3b8" text-anchor="middle">Matrix Builds</text>
+  <rect x="430" y="248" width="154" height="28" rx="7" fill="rgba(249,115,22,0.1)" stroke="rgba(249,115,22,0.28)" stroke-width="1"/>
+  <text x="507" y="266" font-family="Arial,sans-serif" font-size="10" fill="#94a3b8" text-anchor="middle">Environments</text>
+  <rect x="430" y="282" width="154" height="28" rx="7" fill="rgba(249,115,22,0.1)" stroke="rgba(249,115,22,0.28)" stroke-width="1"/>
+  <text x="507" y="300" font-family="Arial,sans-serif" font-size="10" fill="#94a3b8" text-anchor="middle">Custom Actions</text>
+  <rect x="430" y="316" width="154" height="36" rx="10" fill="rgba(157,207,64,0.1)" stroke="rgba(157,207,64,0.32)" stroke-width="1"/>
+  <text x="507" y="334" font-family="Arial Black,sans-serif" font-size="11" font-weight="900" fill="#9dcf40" text-anchor="middle">SIMPLIFIED</text>
+  <text x="507" y="348" font-family="Arial,sans-serif" font-size="9" fill="#64748b" text-anchor="middle">Telugu Medium</text>
+  <text x="300" y="392" font-family="Arial,sans-serif" font-size="9" fill="rgba(255,255,255,0.12)" text-anchor="middle">trietreeinfo.graphy.com &#183; Tech IT Factory</text>
+</svg>
