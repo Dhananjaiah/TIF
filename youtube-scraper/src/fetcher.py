@@ -90,10 +90,20 @@ class YouTubeFetcher:
         if ptype == "id":
             resp = self.youtube.channels().list(part="snippet,contentDetails", id=value).execute()
         elif ptype == "handle":
-            try:
-                resp = self.youtube.channels().list(part="snippet,contentDetails", forHandle=value).execute()
-            except HttpError:
-                resp = self.youtube.channels().list(part="snippet,contentDetails", forUsername=value).execute()
+            # forHandle is not available in all client versions — try forUsername first,
+            # then fall back to search to resolve the channel ID
+            resp = self.youtube.channels().list(part="snippet,contentDetails", forUsername=value).execute()
+            if not resp.get("items"):
+                search_resp = self.youtube.search().list(
+                    part="snippet", q=value, type="channel", maxResults=1
+                ).execute()
+                search_items = search_resp.get("items", [])
+                if not search_items:
+                    raise RuntimeError(f"Channel not found for handle: @{value}")
+                channel_id = search_items[0]["snippet"]["channelId"]
+                resp = self.youtube.channels().list(
+                    part="snippet,contentDetails", id=channel_id
+                ).execute()
         elif ptype in ("username", "custom"):
             resp = self.youtube.channels().list(part="snippet,contentDetails", forUsername=value).execute()
         else:
