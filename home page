@@ -579,7 +579,7 @@
     @keyframes tif-live-pulse { 0%,100%{opacity:1;transform:scale(1)} 50%{opacity:0.4;transform:scale(0.85)} }
     @keyframes tif-marquee { 0%{transform:translateX(0)} 100%{transform:translateX(-50%)} }
     .tif-live-dot { width:9px;height:9px;border-radius:50%;background:#9dcf40;animation:tif-live-pulse 1.4s ease-in-out infinite;box-shadow:0 0 8px rgba(157,207,64,0.8); }
-    .tif-track { display:flex;width:max-content;animation:tif-marquee 50s linear infinite; }
+    .tif-track { display:flex;width:max-content;animation:tif-marquee 100s linear infinite; }
     .tif-track:hover { animation-play-state:paused; }
   </style>
 
@@ -591,8 +591,8 @@
         <div class="tif-live-dot"></div>
         <span style="font-family:Poppins,sans-serif;font-size:10px;font-weight:900;color:#070711;letter-spacing:2.5px;text-transform:uppercase;">LIVE</span>
       </div>
-      <div style="font-family:Poppins,sans-serif;font-size:13px;font-weight:900;color:#070711;text-align:center;line-height:1.2;">1000+<br>HIRED</div>
-      <div style="font-family:Poppins,sans-serif;font-size:9px;font-weight:700;color:rgba(7,7,17,0.65);letter-spacing:1px;text-transform:uppercase;">Our Students</div>
+      <div style="font-family:Poppins,sans-serif;font-size:13px;font-weight:900;color:#070711;text-align:center;line-height:1.25;">Student<br>Placements</div>
+      <div style="font-family:Poppins,sans-serif;font-size:9px;font-weight:700;color:rgba(7,7,17,0.65);letter-spacing:1px;text-transform:uppercase;">Real Stories ✓</div>
     </div>
 
     <!-- SCROLLING TRACK -->
@@ -603,110 +603,99 @@
         <div style="display:flex;align-items:center;">
 
           <div style="display:inline-flex;align-items:center;gap:10px;padding:13px 22px;border-right:1px solid rgba(255,255,255,0.05);white-space:nowrap;">
-            <div style="width:30px;height:30px;border-radius:50%;background:linear-gradient(135deg,#e84118,#c0392b);display:flex;align-items:center;justify-content:center;font-family:Poppins,sans-serif;font-size:12px;font-weight:900;color:#fff;flex-shrink:0;box-shadow:0 0 8px rgba(232,65,24,0.5);">R</div>
-            <span style="font-family:Poppins,sans-serif;font-size:13px;color:#e2e8f0;font-weight:700;">Ravi Kumar</span>
-            <span style="font-family:Poppins,sans-serif;font-size:11px;color:#475569;">got hired at</span>
-            <span style="background:linear-gradient(135deg,rgba(157,207,64,0.15),rgba(157,207,64,0.05));border:1px solid rgba(157,207,64,0.4);color:#9dcf40;font-family:Poppins,sans-serif;font-size:11px;font-weight:800;padding:3px 12px;border-radius:20px;box-shadow:0 0 10px rgba(157,207,64,0.15);">Capgemini</span>
-            <span style="font-family:Poppins,sans-serif;font-size:11px;color:#64748b;">· DevOps Engineer</span>
+            <div style="width:30px;height:30px;border-radius:50%;background:linear-gradient(135deg,#9dcf40,#7ab828);display:flex;align-items:center;justify-content:center;font-family:Poppins,sans-serif;font-size:12px;font-weight:900;color:#0a0a0f;flex-shrink:0;box-shadow:0 0 8px rgba(157,207,64,0.4);">S</div>
+            <span style="font-family:Poppins,sans-serif;font-size:13px;color:#e2e8f0;font-weight:700;">@SanviHanvi-q8q</span>
+            <span style="font-family:Poppins,sans-serif;font-size:11px;color:#475569;">Got Placed at</span>
+            <span style="background:linear-gradient(135deg,rgba(157,207,64,0.15),rgba(157,207,64,0.05));border:1px solid rgba(157,207,64,0.4);color:#9dcf40;font-family:Poppins,sans-serif;font-size:11px;font-weight:800;padding:3px 12px;border-radius:20px;box-shadow:0 0 10px rgba(157,207,64,0.15);">Infosys</span>
+            <span style="font-family:Poppins,sans-serif;font-size:11px;color:#64748b;">· Senior Assoc. Consultant</span>
             <span style="font-size:15px;margin-left:4px;">🎉</span>
           </div>
-
           <div style="display:inline-flex;align-items:center;gap:10px;padding:13px 22px;border-right:1px solid rgba(255,255,255,0.05);white-space:nowrap;">
-            <div style="width:30px;height:30px;border-radius:50%;background:linear-gradient(135deg,#9dcf40,#7ab828);display:flex;align-items:center;justify-content:center;font-family:Poppins,sans-serif;font-size:12px;font-weight:900;color:#0a0a0f;flex-shrink:0;box-shadow:0 0 8px rgba(157,207,64,0.4);">S</div>
-            <span style="font-family:Poppins,sans-serif;font-size:13px;color:#e2e8f0;font-weight:700;">Suresh Mohan</span>
-            <span style="font-family:Poppins,sans-serif;font-size:11px;color:#475569;">got hired at</span>
-            <span style="background:linear-gradient(135deg,rgba(232,65,24,0.15),rgba(232,65,24,0.05));border:1px solid rgba(232,65,24,0.4);color:#e84118;font-family:Poppins,sans-serif;font-size:11px;font-weight:800;padding:3px 12px;border-radius:20px;box-shadow:0 0 10px rgba(232,65,24,0.15);">Amazon</span>
-            <span style="font-family:Poppins,sans-serif;font-size:11px;color:#64748b;">· Cloud Engineer</span>
+            <div style="width:30px;height:30px;border-radius:50%;background:linear-gradient(135deg,#326CE5,#4d87f5);display:flex;align-items:center;justify-content:center;font-family:Poppins,sans-serif;font-size:12px;font-weight:900;color:#fff;flex-shrink:0;box-shadow:0 0 8px rgba(50,108,229,0.5);">J</div>
+            <span style="font-family:Poppins,sans-serif;font-size:13px;color:#e2e8f0;font-weight:700;">@jacobtrr</span>
+            <span style="font-family:Poppins,sans-serif;font-size:11px;color:#475569;">Got Placed at</span>
+            <span style="background:linear-gradient(135deg,rgba(232,65,24,0.15),rgba(232,65,24,0.05));border:1px solid rgba(232,65,24,0.4);color:#e84118;font-family:Poppins,sans-serif;font-size:11px;font-weight:800;padding:3px 12px;border-radius:20px;box-shadow:0 0 10px rgba(232,65,24,0.15);">TCS & HCL</span>
+            <span style="font-family:Poppins,sans-serif;font-size:11px;color:#64748b;">· Kubernetes Admin</span>
             <span style="font-size:15px;margin-left:4px;">🚀</span>
           </div>
-
+          <div style="display:inline-flex;align-items:center;gap:10px;padding:13px 22px;border-right:1px solid rgba(255,255,255,0.05);white-space:nowrap;">
+            <div style="width:30px;height:30px;border-radius:50%;background:linear-gradient(135deg,#e84118,#c0392b);display:flex;align-items:center;justify-content:center;font-family:Poppins,sans-serif;font-size:12px;font-weight:900;color:#fff;flex-shrink:0;box-shadow:0 0 8px rgba(232,65,24,0.5);">T</div>
+            <span style="font-family:Poppins,sans-serif;font-size:13px;color:#e2e8f0;font-weight:700;">@the.steadyprogress</span>
+            <span style="font-family:Poppins,sans-serif;font-size:11px;color:#475569;">Got Job as</span>
+            <span style="background:linear-gradient(135deg,rgba(157,207,64,0.15),rgba(157,207,64,0.05));border:1px solid rgba(157,207,64,0.4);color:#9dcf40;font-family:Poppins,sans-serif;font-size:11px;font-weight:800;padding:3px 12px;border-radius:20px;box-shadow:0 0 10px rgba(157,207,64,0.15);">DevOps Engineer</span>
+            <span style="font-family:Poppins,sans-serif;font-size:11px;color:#64748b;">· your videos really helped!</span>
+            <span style="font-size:15px;margin-left:4px;">🎉</span>
+          </div>
+          <div style="display:inline-flex;align-items:center;gap:10px;padding:13px 22px;border-right:1px solid rgba(255,255,255,0.05);white-space:nowrap;">
+            <div style="width:30px;height:30px;border-radius:50%;background:linear-gradient(135deg,#9dcf40,#7ab828);display:flex;align-items:center;justify-content:center;font-family:Poppins,sans-serif;font-size:12px;font-weight:900;color:#0a0a0f;flex-shrink:0;box-shadow:0 0 8px rgba(157,207,64,0.4);">R</div>
+            <span style="font-family:Poppins,sans-serif;font-size:13px;color:#e2e8f0;font-weight:700;">@rajeevsubhash6587</span>
+            <span style="font-family:Poppins,sans-serif;font-size:11px;color:#475569;">Joined as</span>
+            <span style="background:linear-gradient(135deg,rgba(232,65,24,0.15),rgba(232,65,24,0.05));border:1px solid rgba(232,65,24,0.4);color:#e84118;font-family:Poppins,sans-serif;font-size:11px;font-weight:800;padding:3px 12px;border-radius:20px;box-shadow:0 0 10px rgba(232,65,24,0.15);">AI Engineer</span>
+            <span style="font-family:Poppins,sans-serif;font-size:11px;color:#64748b;">· keep learning!</span>
+            <span style="font-size:15px;margin-left:4px;">🚀</span>
+          </div>
           <div style="display:inline-flex;align-items:center;gap:10px;padding:13px 22px;border-right:1px solid rgba(255,255,255,0.05);white-space:nowrap;">
             <div style="width:30px;height:30px;border-radius:50%;background:linear-gradient(135deg,#fbbf24,#d97706);display:flex;align-items:center;justify-content:center;font-family:Poppins,sans-serif;font-size:12px;font-weight:900;color:#0a0a0f;flex-shrink:0;box-shadow:0 0 8px rgba(251,191,36,0.4);">V</div>
-            <span style="font-family:Poppins,sans-serif;font-size:13px;color:#e2e8f0;font-weight:700;">Venkat Sharma</span>
-            <span style="font-family:Poppins,sans-serif;font-size:11px;color:#475569;">salary</span>
-            <span style="background:linear-gradient(135deg,rgba(251,191,36,0.18),rgba(251,191,36,0.05));border:1px solid rgba(251,191,36,0.5);color:#fbbf24;font-family:Poppins,sans-serif;font-size:11px;font-weight:800;padding:3px 12px;border-radius:20px;box-shadow:0 0 10px rgba(251,191,36,0.2);">3x HIKE ↑</span>
-            <span style="font-family:Poppins,sans-serif;font-size:11px;color:#64748b;">· after DevOps switch</span>
-            <span style="font-size:15px;margin-left:4px;">💰</span>
-          </div>
-
-          <div style="display:inline-flex;align-items:center;gap:10px;padding:13px 22px;border-right:1px solid rgba(255,255,255,0.05);white-space:nowrap;">
-            <div style="width:30px;height:30px;border-radius:50%;background:linear-gradient(135deg,#326CE5,#4d87f5);display:flex;align-items:center;justify-content:center;font-family:Poppins,sans-serif;font-size:12px;font-weight:900;color:#fff;flex-shrink:0;box-shadow:0 0 8px rgba(50,108,229,0.5);">K</div>
-            <span style="font-family:Poppins,sans-serif;font-size:13px;color:#e2e8f0;font-weight:700;">Kiran Reddy</span>
-            <span style="font-family:Poppins,sans-serif;font-size:11px;color:#475569;">got hired at</span>
-            <span style="background:linear-gradient(135deg,rgba(157,207,64,0.15),rgba(157,207,64,0.05));border:1px solid rgba(157,207,64,0.4);color:#9dcf40;font-family:Poppins,sans-serif;font-size:11px;font-weight:800;padding:3px 12px;border-radius:20px;box-shadow:0 0 10px rgba(157,207,64,0.15);">Cognizant</span>
-            <span style="font-family:Poppins,sans-serif;font-size:11px;color:#64748b;">· K8s Admin</span>
+            <span style="font-family:Poppins,sans-serif;font-size:13px;color:#e2e8f0;font-weight:700;">@vinodhakumaral6690</span>
+            <span style="font-family:Poppins,sans-serif;font-size:11px;color:#475569;">Got Placed in</span>
+            <span style="background:linear-gradient(135deg,rgba(157,207,64,0.15),rgba(157,207,64,0.05));border:1px solid rgba(157,207,64,0.4);color:#9dcf40;font-family:Poppins,sans-serif;font-size:11px;font-weight:800;padding:3px 12px;border-radius:20px;box-shadow:0 0 10px rgba(157,207,64,0.15);">DevOps</span>
+            <span style="font-family:Poppins,sans-serif;font-size:11px;color:#64748b;">· thanks anna!</span>
             <span style="font-size:15px;margin-left:4px;">🎉</span>
           </div>
-
           <div style="display:inline-flex;align-items:center;gap:10px;padding:13px 22px;border-right:1px solid rgba(255,255,255,0.05);white-space:nowrap;">
             <div style="width:30px;height:30px;border-radius:50%;background:linear-gradient(135deg,#e84118,#c0392b);display:flex;align-items:center;justify-content:center;font-family:Poppins,sans-serif;font-size:12px;font-weight:900;color:#fff;flex-shrink:0;box-shadow:0 0 8px rgba(232,65,24,0.5);">P</div>
-            <span style="font-family:Poppins,sans-serif;font-size:13px;color:#e2e8f0;font-weight:700;">Priya Devi</span>
-            <span style="font-family:Poppins,sans-serif;font-size:11px;color:#475569;">got hired at</span>
-            <span style="background:linear-gradient(135deg,rgba(232,65,24,0.15),rgba(232,65,24,0.05));border:1px solid rgba(232,65,24,0.4);color:#e84118;font-family:Poppins,sans-serif;font-size:11px;font-weight:800;padding:3px 12px;border-radius:20px;box-shadow:0 0 10px rgba(232,65,24,0.15);">IBM</span>
-            <span style="font-family:Poppins,sans-serif;font-size:11px;color:#64748b;">· AWS DevOps Engineer</span>
+            <span style="font-family:Poppins,sans-serif;font-size:13px;color:#e2e8f0;font-weight:700;">@prasaddotcom</span>
+            <span style="font-family:Poppins,sans-serif;font-size:11px;color:#475569;">Got Job as</span>
+            <span style="background:linear-gradient(135deg,rgba(232,65,24,0.15),rgba(232,65,24,0.05));border:1px solid rgba(232,65,24,0.4);color:#e84118;font-family:Poppins,sans-serif;font-size:11px;font-weight:800;padding:3px 12px;border-radius:20px;box-shadow:0 0 10px rgba(232,65,24,0.15);">SRE Manager</span>
+            <span style="font-family:Poppins,sans-serif;font-size:11px;color:#64748b;">· learnt DevOps at TIF</span>
             <span style="font-size:15px;margin-left:4px;">🚀</span>
           </div>
-
           <div style="display:inline-flex;align-items:center;gap:10px;padding:13px 22px;border-right:1px solid rgba(255,255,255,0.05);white-space:nowrap;">
             <div style="width:30px;height:30px;border-radius:50%;background:linear-gradient(135deg,#9dcf40,#7ab828);display:flex;align-items:center;justify-content:center;font-family:Poppins,sans-serif;font-size:12px;font-weight:900;color:#0a0a0f;flex-shrink:0;box-shadow:0 0 8px rgba(157,207,64,0.4);">A</div>
-            <span style="font-family:Poppins,sans-serif;font-size:13px;color:#e2e8f0;font-weight:700;">Anil Babu</span>
-            <span style="font-family:Poppins,sans-serif;font-size:11px;color:#475569;">got hired at</span>
-            <span style="background:linear-gradient(135deg,rgba(157,207,64,0.15),rgba(157,207,64,0.05));border:1px solid rgba(157,207,64,0.4);color:#9dcf40;font-family:Poppins,sans-serif;font-size:11px;font-weight:800;padding:3px 12px;border-radius:20px;box-shadow:0 0 10px rgba(157,207,64,0.15);">Infosys</span>
-            <span style="font-family:Poppins,sans-serif;font-size:11px;color:#64748b;">· Terraform Engineer</span>
+            <span style="font-family:Poppins,sans-serif;font-size:13px;color:#e2e8f0;font-weight:700;">@afrozbasha4047</span>
+            <span style="font-family:Poppins,sans-serif;font-size:11px;color:#475569;">Got Placed in</span>
+            <span style="background:linear-gradient(135deg,rgba(157,207,64,0.15),rgba(157,207,64,0.05));border:1px solid rgba(157,207,64,0.4);color:#9dcf40;font-family:Poppins,sans-serif;font-size:11px;font-weight:800;padding:3px 12px;border-radius:20px;box-shadow:0 0 10px rgba(157,207,64,0.15);">DevOps</span>
+            <span style="font-family:Poppins,sans-serif;font-size:11px;color:#64748b;">· as a Fresher!</span>
             <span style="font-size:15px;margin-left:4px;">🎉</span>
           </div>
-
           <div style="display:inline-flex;align-items:center;gap:10px;padding:13px 22px;border-right:1px solid rgba(255,255,255,0.05);white-space:nowrap;">
-            <div style="width:30px;height:30px;border-radius:50%;background:linear-gradient(135deg,#fbbf24,#d97706);display:flex;align-items:center;justify-content:center;font-family:Poppins,sans-serif;font-size:12px;font-weight:900;color:#0a0a0f;flex-shrink:0;box-shadow:0 0 8px rgba(251,191,36,0.4);">B</div>
-            <span style="font-family:Poppins,sans-serif;font-size:13px;color:#e2e8f0;font-weight:700;">Balaji Rao</span>
-            <span style="font-family:Poppins,sans-serif;font-size:11px;color:#475569;">salary</span>
-            <span style="background:linear-gradient(135deg,rgba(251,191,36,0.18),rgba(251,191,36,0.05));border:1px solid rgba(251,191,36,0.5);color:#fbbf24;font-family:Poppins,sans-serif;font-size:11px;font-weight:800;padding:3px 12px;border-radius:20px;box-shadow:0 0 10px rgba(251,191,36,0.2);">2x HIKE ↑</span>
-            <span style="font-family:Poppins,sans-serif;font-size:11px;color:#64748b;">· at HCL Tech</span>
-            <span style="font-size:15px;margin-left:4px;">💰</span>
-          </div>
-
-          <div style="display:inline-flex;align-items:center;gap:10px;padding:13px 22px;border-right:1px solid rgba(255,255,255,0.05);white-space:nowrap;">
-            <div style="width:30px;height:30px;border-radius:50%;background:linear-gradient(135deg,#9dcf40,#7ab828);display:flex;align-items:center;justify-content:center;font-family:Poppins,sans-serif;font-size:12px;font-weight:900;color:#0a0a0f;flex-shrink:0;box-shadow:0 0 8px rgba(157,207,64,0.4);">M</div>
-            <span style="font-family:Poppins,sans-serif;font-size:13px;color:#e2e8f0;font-weight:700;">Mahesh Varma</span>
-            <span style="font-family:Poppins,sans-serif;font-size:11px;color:#475569;">got hired at</span>
-            <span style="background:linear-gradient(135deg,rgba(157,207,64,0.15),rgba(157,207,64,0.05));border:1px solid rgba(157,207,64,0.4);color:#9dcf40;font-family:Poppins,sans-serif;font-size:11px;font-weight:800;padding:3px 12px;border-radius:20px;box-shadow:0 0 10px rgba(157,207,64,0.15);">Dell Technologies</span>
-            <span style="font-family:Poppins,sans-serif;font-size:11px;color:#64748b;">· Linux Admin</span>
-            <span style="font-size:15px;margin-left:4px;">🎉</span>
-          </div>
-
-          <div style="display:inline-flex;align-items:center;gap:10px;padding:13px 22px;border-right:1px solid rgba(255,255,255,0.05);white-space:nowrap;">
-            <div style="width:30px;height:30px;border-radius:50%;background:linear-gradient(135deg,#e84118,#c0392b);display:flex;align-items:center;justify-content:center;font-family:Poppins,sans-serif;font-size:12px;font-weight:900;color:#fff;flex-shrink:0;box-shadow:0 0 8px rgba(232,65,24,0.5);">N</div>
-            <span style="font-family:Poppins,sans-serif;font-size:13px;color:#e2e8f0;font-weight:700;">Naveen Goud</span>
-            <span style="font-family:Poppins,sans-serif;font-size:11px;color:#475569;">got hired at</span>
-            <span style="background:linear-gradient(135deg,rgba(232,65,24,0.15),rgba(232,65,24,0.05));border:1px solid rgba(232,65,24,0.4);color:#e84118;font-family:Poppins,sans-serif;font-size:11px;font-weight:800;padding:3px 12px;border-radius:20px;box-shadow:0 0 10px rgba(232,65,24,0.15);">Kyndryl</span>
-            <span style="font-family:Poppins,sans-serif;font-size:11px;color:#64748b;">· CI/CD Specialist</span>
+            <div style="width:30px;height:30px;border-radius:50%;background:linear-gradient(135deg,#326CE5,#4d87f5);display:flex;align-items:center;justify-content:center;font-family:Poppins,sans-serif;font-size:12px;font-weight:900;color:#fff;flex-shrink:0;box-shadow:0 0 8px rgba(50,108,229,0.5);">Y</div>
+            <span style="font-family:Poppins,sans-serif;font-size:13px;color:#e2e8f0;font-weight:700;">@yerrasanthosh764</span>
+            <span style="font-family:Poppins,sans-serif;font-size:11px;color:#475569;">Got Placed at</span>
+            <span style="background:linear-gradient(135deg,rgba(232,65,24,0.15),rgba(232,65,24,0.05));border:1px solid rgba(232,65,24,0.4);color:#e84118;font-family:Poppins,sans-serif;font-size:11px;font-weight:800;padding:3px 12px;border-radius:20px;box-shadow:0 0 10px rgba(232,65,24,0.15);">LTI Mindtree</span>
+            <span style="font-family:Poppins,sans-serif;font-size:11px;color:#64748b;">· DevOps Engineer</span>
             <span style="font-size:15px;margin-left:4px;">🚀</span>
           </div>
-
           <div style="display:inline-flex;align-items:center;gap:10px;padding:13px 22px;border-right:1px solid rgba(255,255,255,0.05);white-space:nowrap;">
-            <div style="width:30px;height:30px;border-radius:50%;background:linear-gradient(135deg,#9dcf40,#7ab828);display:flex;align-items:center;justify-content:center;font-family:Poppins,sans-serif;font-size:12px;font-weight:900;color:#0a0a0f;flex-shrink:0;box-shadow:0 0 8px rgba(157,207,64,0.4);">D</div>
-            <span style="font-family:Poppins,sans-serif;font-size:13px;color:#e2e8f0;font-weight:700;">Divya Lakshmi</span>
-            <span style="font-family:Poppins,sans-serif;font-size:11px;color:#475569;">got hired at</span>
-            <span style="background:linear-gradient(135deg,rgba(157,207,64,0.15),rgba(157,207,64,0.05));border:1px solid rgba(157,207,64,0.4);color:#9dcf40;font-family:Poppins,sans-serif;font-size:11px;font-weight:800;padding:3px 12px;border-radius:20px;box-shadow:0 0 10px rgba(157,207,64,0.15);">TCS</span>
-            <span style="font-family:Poppins,sans-serif;font-size:11px;color:#64748b;">· Azure Cloud Admin</span>
+            <div style="width:30px;height:30px;border-radius:50%;background:linear-gradient(135deg,#e84118,#c0392b);display:flex;align-items:center;justify-content:center;font-family:Poppins,sans-serif;font-size:12px;font-weight:900;color:#fff;flex-shrink:0;box-shadow:0 0 8px rgba(232,65,24,0.5);">S</div>
+            <span style="font-family:Poppins,sans-serif;font-size:13px;color:#e2e8f0;font-weight:700;">@sudeeptech1393</span>
+            <span style="font-family:Poppins,sans-serif;font-size:11px;color:#475569;">Got Job with</span>
+            <span style="background:linear-gradient(135deg,rgba(157,207,64,0.15),rgba(157,207,64,0.05));border:1px solid rgba(157,207,64,0.4);color:#9dcf40;font-family:Poppins,sans-serif;font-size:11px;font-weight:800;padding:3px 12px;border-radius:20px;box-shadow:0 0 10px rgba(157,207,64,0.15);">Linux & Azure</span>
+            <span style="font-family:Poppins,sans-serif;font-size:11px;color:#64748b;">· Admin role</span>
             <span style="font-size:15px;margin-left:4px;">🎉</span>
           </div>
-
           <div style="display:inline-flex;align-items:center;gap:10px;padding:13px 22px;border-right:1px solid rgba(255,255,255,0.05);white-space:nowrap;">
-            <div style="width:30px;height:30px;border-radius:50%;background:linear-gradient(135deg,#9dcf40,#7ab828);display:flex;align-items:center;justify-content:center;font-family:Poppins,sans-serif;font-size:12px;font-weight:900;color:#0a0a0f;flex-shrink:0;box-shadow:0 0 8px rgba(157,207,64,0.4);">T</div>
-            <span style="font-family:Poppins,sans-serif;font-size:13px;color:#e2e8f0;font-weight:700;">Tejasri Patel</span>
-            <span style="font-family:Poppins,sans-serif;font-size:11px;color:#475569;">got hired at</span>
-            <span style="background:linear-gradient(135deg,rgba(157,207,64,0.15),rgba(157,207,64,0.05));border:1px solid rgba(157,207,64,0.4);color:#9dcf40;font-family:Poppins,sans-serif;font-size:11px;font-weight:800;padding:3px 12px;border-radius:20px;box-shadow:0 0 10px rgba(157,207,64,0.15);">Wipro</span>
-            <span style="font-family:Poppins,sans-serif;font-size:11px;color:#64748b;">· Cloud Engineer</span>
+            <div style="width:30px;height:30px;border-radius:50%;background:linear-gradient(135deg,#fbbf24,#d97706);display:flex;align-items:center;justify-content:center;font-family:Poppins,sans-serif;font-size:12px;font-weight:900;color:#0a0a0f;flex-shrink:0;box-shadow:0 0 8px rgba(251,191,36,0.4);">S</div>
+            <span style="font-family:Poppins,sans-serif;font-size:13px;color:#e2e8f0;font-weight:700;">@SURESHRAJUVETUKURI</span>
+            <span style="font-family:Poppins,sans-serif;font-size:11px;color:#475569;">Job Vachindi!</span>
+            <span style="background:linear-gradient(135deg,rgba(251,191,36,0.18),rgba(251,191,36,0.05));border:1px solid rgba(251,191,36,0.5);color:#fbbf24;font-family:Poppins,sans-serif;font-size:11px;font-weight:800;padding:3px 12px;border-radius:20px;box-shadow:0 0 10px rgba(251,191,36,0.2);">Got Hired</span>
+            <span style="font-family:Poppins,sans-serif;font-size:11px;color:#64748b;">· Project + Interview</span>
+            <span style="font-size:15px;margin-left:4px;">🎊</span>
+          </div>
+          <div style="display:inline-flex;align-items:center;gap:10px;padding:13px 22px;border-right:1px solid rgba(255,255,255,0.05);white-space:nowrap;">
+            <div style="width:30px;height:30px;border-radius:50%;background:linear-gradient(135deg,#e84118,#c0392b);display:flex;align-items:center;justify-content:center;font-family:Poppins,sans-serif;font-size:12px;font-weight:900;color:#fff;flex-shrink:0;box-shadow:0 0 8px rgba(232,65,24,0.5);">V</div>
+            <span style="font-family:Poppins,sans-serif;font-size:13px;color:#e2e8f0;font-weight:700;">@vamsi8569</span>
+            <span style="font-family:Poppins,sans-serif;font-size:11px;color:#475569;">Joined as</span>
+            <span style="background:linear-gradient(135deg,rgba(232,65,24,0.15),rgba(232,65,24,0.05));border:1px solid rgba(232,65,24,0.4);color:#e84118;font-family:Poppins,sans-serif;font-size:11px;font-weight:800;padding:3px 12px;border-radius:20px;box-shadow:0 0 10px rgba(232,65,24,0.15);">DevOps Intern</span>
+            <span style="font-family:Poppins,sans-serif;font-size:11px;color:#64748b;">· 6 months + full-time</span>
             <span style="font-size:15px;margin-left:4px;">🚀</span>
           </div>
-
           <div style="display:inline-flex;align-items:center;gap:10px;padding:13px 22px;border-right:1px solid rgba(255,255,255,0.05);white-space:nowrap;">
-            <div style="width:30px;height:30px;border-radius:50%;background:linear-gradient(135deg,#e84118,#c0392b);display:flex;align-items:center;justify-content:center;font-family:Poppins,sans-serif;font-size:12px;font-weight:900;color:#fff;flex-shrink:0;box-shadow:0 0 8px rgba(232,65,24,0.5);">G</div>
-            <span style="font-family:Poppins,sans-serif;font-size:13px;color:#e2e8f0;font-weight:700;">Ganesh Kumar</span>
-            <span style="font-family:Poppins,sans-serif;font-size:11px;color:#475569;">got hired at</span>
-            <span style="background:linear-gradient(135deg,rgba(232,65,24,0.15),rgba(232,65,24,0.05));border:1px solid rgba(232,65,24,0.4);color:#e84118;font-family:Poppins,sans-serif;font-size:11px;font-weight:800;padding:3px 12px;border-radius:20px;box-shadow:0 0 10px rgba(232,65,24,0.15);">Accenture</span>
-            <span style="font-family:Poppins,sans-serif;font-size:11px;color:#64748b;">· Ansible Engineer</span>
+            <div style="width:30px;height:30px;border-radius:50%;background:linear-gradient(135deg,#9dcf40,#7ab828);display:flex;align-items:center;justify-content:center;font-family:Poppins,sans-serif;font-size:12px;font-weight:900;color:#0a0a0f;flex-shrink:0;box-shadow:0 0 8px rgba(157,207,64,0.4);">R</div>
+            <span style="font-family:Poppins,sans-serif;font-size:13px;color:#e2e8f0;font-weight:700;">@rudramurthygowrabathuni</span>
+            <span style="font-family:Poppins,sans-serif;font-size:11px;color:#475569;">Got Placed as</span>
+            <span style="background:linear-gradient(135deg,rgba(157,207,64,0.15),rgba(157,207,64,0.05));border:1px solid rgba(157,207,64,0.4);color:#9dcf40;font-family:Poppins,sans-serif;font-size:11px;font-weight:800;padding:3px 12px;border-radius:20px;box-shadow:0 0 10px rgba(157,207,64,0.15);">Linux Admin</span>
+            <span style="font-family:Poppins,sans-serif;font-size:11px;color:#64748b;">· Data Center · Defence</span>
             <span style="font-size:15px;margin-left:4px;">🎉</span>
           </div>
 
@@ -715,99 +704,99 @@
         <div style="display:flex;align-items:center;">
 
           <div style="display:inline-flex;align-items:center;gap:10px;padding:13px 22px;border-right:1px solid rgba(255,255,255,0.05);white-space:nowrap;">
-            <div style="width:30px;height:30px;border-radius:50%;background:linear-gradient(135deg,#e84118,#c0392b);display:flex;align-items:center;justify-content:center;font-family:Poppins,sans-serif;font-size:12px;font-weight:900;color:#fff;flex-shrink:0;box-shadow:0 0 8px rgba(232,65,24,0.5);">R</div>
-            <span style="font-family:Poppins,sans-serif;font-size:13px;color:#e2e8f0;font-weight:700;">Ravi Kumar</span>
-            <span style="font-family:Poppins,sans-serif;font-size:11px;color:#475569;">got hired at</span>
-            <span style="background:linear-gradient(135deg,rgba(157,207,64,0.15),rgba(157,207,64,0.05));border:1px solid rgba(157,207,64,0.4);color:#9dcf40;font-family:Poppins,sans-serif;font-size:11px;font-weight:800;padding:3px 12px;border-radius:20px;box-shadow:0 0 10px rgba(157,207,64,0.15);">Capgemini</span>
-            <span style="font-family:Poppins,sans-serif;font-size:11px;color:#64748b;">· DevOps Engineer</span>
+            <div style="width:30px;height:30px;border-radius:50%;background:linear-gradient(135deg,#9dcf40,#7ab828);display:flex;align-items:center;justify-content:center;font-family:Poppins,sans-serif;font-size:12px;font-weight:900;color:#0a0a0f;flex-shrink:0;box-shadow:0 0 8px rgba(157,207,64,0.4);">S</div>
+            <span style="font-family:Poppins,sans-serif;font-size:13px;color:#e2e8f0;font-weight:700;">@SanviHanvi-q8q</span>
+            <span style="font-family:Poppins,sans-serif;font-size:11px;color:#475569;">Got Placed at</span>
+            <span style="background:linear-gradient(135deg,rgba(157,207,64,0.15),rgba(157,207,64,0.05));border:1px solid rgba(157,207,64,0.4);color:#9dcf40;font-family:Poppins,sans-serif;font-size:11px;font-weight:800;padding:3px 12px;border-radius:20px;box-shadow:0 0 10px rgba(157,207,64,0.15);">Infosys</span>
+            <span style="font-family:Poppins,sans-serif;font-size:11px;color:#64748b;">· Senior Assoc. Consultant</span>
             <span style="font-size:15px;margin-left:4px;">🎉</span>
           </div>
           <div style="display:inline-flex;align-items:center;gap:10px;padding:13px 22px;border-right:1px solid rgba(255,255,255,0.05);white-space:nowrap;">
-            <div style="width:30px;height:30px;border-radius:50%;background:linear-gradient(135deg,#9dcf40,#7ab828);display:flex;align-items:center;justify-content:center;font-family:Poppins,sans-serif;font-size:12px;font-weight:900;color:#0a0a0f;flex-shrink:0;box-shadow:0 0 8px rgba(157,207,64,0.4);">S</div>
-            <span style="font-family:Poppins,sans-serif;font-size:13px;color:#e2e8f0;font-weight:700;">Suresh Mohan</span>
-            <span style="font-family:Poppins,sans-serif;font-size:11px;color:#475569;">got hired at</span>
-            <span style="background:linear-gradient(135deg,rgba(232,65,24,0.15),rgba(232,65,24,0.05));border:1px solid rgba(232,65,24,0.4);color:#e84118;font-family:Poppins,sans-serif;font-size:11px;font-weight:800;padding:3px 12px;border-radius:20px;box-shadow:0 0 10px rgba(232,65,24,0.15);">Amazon</span>
-            <span style="font-family:Poppins,sans-serif;font-size:11px;color:#64748b;">· Cloud Engineer</span>
+            <div style="width:30px;height:30px;border-radius:50%;background:linear-gradient(135deg,#326CE5,#4d87f5);display:flex;align-items:center;justify-content:center;font-family:Poppins,sans-serif;font-size:12px;font-weight:900;color:#fff;flex-shrink:0;box-shadow:0 0 8px rgba(50,108,229,0.5);">J</div>
+            <span style="font-family:Poppins,sans-serif;font-size:13px;color:#e2e8f0;font-weight:700;">@jacobtrr</span>
+            <span style="font-family:Poppins,sans-serif;font-size:11px;color:#475569;">Got Placed at</span>
+            <span style="background:linear-gradient(135deg,rgba(232,65,24,0.15),rgba(232,65,24,0.05));border:1px solid rgba(232,65,24,0.4);color:#e84118;font-family:Poppins,sans-serif;font-size:11px;font-weight:800;padding:3px 12px;border-radius:20px;box-shadow:0 0 10px rgba(232,65,24,0.15);">TCS & HCL</span>
+            <span style="font-family:Poppins,sans-serif;font-size:11px;color:#64748b;">· Kubernetes Admin</span>
+            <span style="font-size:15px;margin-left:4px;">🚀</span>
+          </div>
+          <div style="display:inline-flex;align-items:center;gap:10px;padding:13px 22px;border-right:1px solid rgba(255,255,255,0.05);white-space:nowrap;">
+            <div style="width:30px;height:30px;border-radius:50%;background:linear-gradient(135deg,#e84118,#c0392b);display:flex;align-items:center;justify-content:center;font-family:Poppins,sans-serif;font-size:12px;font-weight:900;color:#fff;flex-shrink:0;box-shadow:0 0 8px rgba(232,65,24,0.5);">T</div>
+            <span style="font-family:Poppins,sans-serif;font-size:13px;color:#e2e8f0;font-weight:700;">@the.steadyprogress</span>
+            <span style="font-family:Poppins,sans-serif;font-size:11px;color:#475569;">Got Job as</span>
+            <span style="background:linear-gradient(135deg,rgba(157,207,64,0.15),rgba(157,207,64,0.05));border:1px solid rgba(157,207,64,0.4);color:#9dcf40;font-family:Poppins,sans-serif;font-size:11px;font-weight:800;padding:3px 12px;border-radius:20px;box-shadow:0 0 10px rgba(157,207,64,0.15);">DevOps Engineer</span>
+            <span style="font-family:Poppins,sans-serif;font-size:11px;color:#64748b;">· your videos really helped!</span>
+            <span style="font-size:15px;margin-left:4px;">🎉</span>
+          </div>
+          <div style="display:inline-flex;align-items:center;gap:10px;padding:13px 22px;border-right:1px solid rgba(255,255,255,0.05);white-space:nowrap;">
+            <div style="width:30px;height:30px;border-radius:50%;background:linear-gradient(135deg,#9dcf40,#7ab828);display:flex;align-items:center;justify-content:center;font-family:Poppins,sans-serif;font-size:12px;font-weight:900;color:#0a0a0f;flex-shrink:0;box-shadow:0 0 8px rgba(157,207,64,0.4);">R</div>
+            <span style="font-family:Poppins,sans-serif;font-size:13px;color:#e2e8f0;font-weight:700;">@rajeevsubhash6587</span>
+            <span style="font-family:Poppins,sans-serif;font-size:11px;color:#475569;">Joined as</span>
+            <span style="background:linear-gradient(135deg,rgba(232,65,24,0.15),rgba(232,65,24,0.05));border:1px solid rgba(232,65,24,0.4);color:#e84118;font-family:Poppins,sans-serif;font-size:11px;font-weight:800;padding:3px 12px;border-radius:20px;box-shadow:0 0 10px rgba(232,65,24,0.15);">AI Engineer</span>
+            <span style="font-family:Poppins,sans-serif;font-size:11px;color:#64748b;">· keep learning!</span>
             <span style="font-size:15px;margin-left:4px;">🚀</span>
           </div>
           <div style="display:inline-flex;align-items:center;gap:10px;padding:13px 22px;border-right:1px solid rgba(255,255,255,0.05);white-space:nowrap;">
             <div style="width:30px;height:30px;border-radius:50%;background:linear-gradient(135deg,#fbbf24,#d97706);display:flex;align-items:center;justify-content:center;font-family:Poppins,sans-serif;font-size:12px;font-weight:900;color:#0a0a0f;flex-shrink:0;box-shadow:0 0 8px rgba(251,191,36,0.4);">V</div>
-            <span style="font-family:Poppins,sans-serif;font-size:13px;color:#e2e8f0;font-weight:700;">Venkat Sharma</span>
-            <span style="font-family:Poppins,sans-serif;font-size:11px;color:#475569;">salary</span>
-            <span style="background:linear-gradient(135deg,rgba(251,191,36,0.18),rgba(251,191,36,0.05));border:1px solid rgba(251,191,36,0.5);color:#fbbf24;font-family:Poppins,sans-serif;font-size:11px;font-weight:800;padding:3px 12px;border-radius:20px;box-shadow:0 0 10px rgba(251,191,36,0.2);">3x HIKE ↑</span>
-            <span style="font-family:Poppins,sans-serif;font-size:11px;color:#64748b;">· after DevOps switch</span>
-            <span style="font-size:15px;margin-left:4px;">💰</span>
-          </div>
-          <div style="display:inline-flex;align-items:center;gap:10px;padding:13px 22px;border-right:1px solid rgba(255,255,255,0.05);white-space:nowrap;">
-            <div style="width:30px;height:30px;border-radius:50%;background:linear-gradient(135deg,#326CE5,#4d87f5);display:flex;align-items:center;justify-content:center;font-family:Poppins,sans-serif;font-size:12px;font-weight:900;color:#fff;flex-shrink:0;box-shadow:0 0 8px rgba(50,108,229,0.5);">K</div>
-            <span style="font-family:Poppins,sans-serif;font-size:13px;color:#e2e8f0;font-weight:700;">Kiran Reddy</span>
-            <span style="font-family:Poppins,sans-serif;font-size:11px;color:#475569;">got hired at</span>
-            <span style="background:linear-gradient(135deg,rgba(157,207,64,0.15),rgba(157,207,64,0.05));border:1px solid rgba(157,207,64,0.4);color:#9dcf40;font-family:Poppins,sans-serif;font-size:11px;font-weight:800;padding:3px 12px;border-radius:20px;box-shadow:0 0 10px rgba(157,207,64,0.15);">Cognizant</span>
-            <span style="font-family:Poppins,sans-serif;font-size:11px;color:#64748b;">· K8s Admin</span>
+            <span style="font-family:Poppins,sans-serif;font-size:13px;color:#e2e8f0;font-weight:700;">@vinodhakumaral6690</span>
+            <span style="font-family:Poppins,sans-serif;font-size:11px;color:#475569;">Got Placed in</span>
+            <span style="background:linear-gradient(135deg,rgba(157,207,64,0.15),rgba(157,207,64,0.05));border:1px solid rgba(157,207,64,0.4);color:#9dcf40;font-family:Poppins,sans-serif;font-size:11px;font-weight:800;padding:3px 12px;border-radius:20px;box-shadow:0 0 10px rgba(157,207,64,0.15);">DevOps</span>
+            <span style="font-family:Poppins,sans-serif;font-size:11px;color:#64748b;">· thanks anna!</span>
             <span style="font-size:15px;margin-left:4px;">🎉</span>
           </div>
           <div style="display:inline-flex;align-items:center;gap:10px;padding:13px 22px;border-right:1px solid rgba(255,255,255,0.05);white-space:nowrap;">
             <div style="width:30px;height:30px;border-radius:50%;background:linear-gradient(135deg,#e84118,#c0392b);display:flex;align-items:center;justify-content:center;font-family:Poppins,sans-serif;font-size:12px;font-weight:900;color:#fff;flex-shrink:0;box-shadow:0 0 8px rgba(232,65,24,0.5);">P</div>
-            <span style="font-family:Poppins,sans-serif;font-size:13px;color:#e2e8f0;font-weight:700;">Priya Devi</span>
-            <span style="font-family:Poppins,sans-serif;font-size:11px;color:#475569;">got hired at</span>
-            <span style="background:linear-gradient(135deg,rgba(232,65,24,0.15),rgba(232,65,24,0.05));border:1px solid rgba(232,65,24,0.4);color:#e84118;font-family:Poppins,sans-serif;font-size:11px;font-weight:800;padding:3px 12px;border-radius:20px;box-shadow:0 0 10px rgba(232,65,24,0.15);">IBM</span>
-            <span style="font-family:Poppins,sans-serif;font-size:11px;color:#64748b;">· AWS DevOps Engineer</span>
+            <span style="font-family:Poppins,sans-serif;font-size:13px;color:#e2e8f0;font-weight:700;">@prasaddotcom</span>
+            <span style="font-family:Poppins,sans-serif;font-size:11px;color:#475569;">Got Job as</span>
+            <span style="background:linear-gradient(135deg,rgba(232,65,24,0.15),rgba(232,65,24,0.05));border:1px solid rgba(232,65,24,0.4);color:#e84118;font-family:Poppins,sans-serif;font-size:11px;font-weight:800;padding:3px 12px;border-radius:20px;box-shadow:0 0 10px rgba(232,65,24,0.15);">SRE Manager</span>
+            <span style="font-family:Poppins,sans-serif;font-size:11px;color:#64748b;">· learnt DevOps at TIF</span>
             <span style="font-size:15px;margin-left:4px;">🚀</span>
           </div>
           <div style="display:inline-flex;align-items:center;gap:10px;padding:13px 22px;border-right:1px solid rgba(255,255,255,0.05);white-space:nowrap;">
             <div style="width:30px;height:30px;border-radius:50%;background:linear-gradient(135deg,#9dcf40,#7ab828);display:flex;align-items:center;justify-content:center;font-family:Poppins,sans-serif;font-size:12px;font-weight:900;color:#0a0a0f;flex-shrink:0;box-shadow:0 0 8px rgba(157,207,64,0.4);">A</div>
-            <span style="font-family:Poppins,sans-serif;font-size:13px;color:#e2e8f0;font-weight:700;">Anil Babu</span>
-            <span style="font-family:Poppins,sans-serif;font-size:11px;color:#475569;">got hired at</span>
-            <span style="background:linear-gradient(135deg,rgba(157,207,64,0.15),rgba(157,207,64,0.05));border:1px solid rgba(157,207,64,0.4);color:#9dcf40;font-family:Poppins,sans-serif;font-size:11px;font-weight:800;padding:3px 12px;border-radius:20px;box-shadow:0 0 10px rgba(157,207,64,0.15);">Infosys</span>
-            <span style="font-family:Poppins,sans-serif;font-size:11px;color:#64748b;">· Terraform Engineer</span>
+            <span style="font-family:Poppins,sans-serif;font-size:13px;color:#e2e8f0;font-weight:700;">@afrozbasha4047</span>
+            <span style="font-family:Poppins,sans-serif;font-size:11px;color:#475569;">Got Placed in</span>
+            <span style="background:linear-gradient(135deg,rgba(157,207,64,0.15),rgba(157,207,64,0.05));border:1px solid rgba(157,207,64,0.4);color:#9dcf40;font-family:Poppins,sans-serif;font-size:11px;font-weight:800;padding:3px 12px;border-radius:20px;box-shadow:0 0 10px rgba(157,207,64,0.15);">DevOps</span>
+            <span style="font-family:Poppins,sans-serif;font-size:11px;color:#64748b;">· as a Fresher!</span>
             <span style="font-size:15px;margin-left:4px;">🎉</span>
           </div>
           <div style="display:inline-flex;align-items:center;gap:10px;padding:13px 22px;border-right:1px solid rgba(255,255,255,0.05);white-space:nowrap;">
-            <div style="width:30px;height:30px;border-radius:50%;background:linear-gradient(135deg,#fbbf24,#d97706);display:flex;align-items:center;justify-content:center;font-family:Poppins,sans-serif;font-size:12px;font-weight:900;color:#0a0a0f;flex-shrink:0;box-shadow:0 0 8px rgba(251,191,36,0.4);">B</div>
-            <span style="font-family:Poppins,sans-serif;font-size:13px;color:#e2e8f0;font-weight:700;">Balaji Rao</span>
-            <span style="font-family:Poppins,sans-serif;font-size:11px;color:#475569;">salary</span>
-            <span style="background:linear-gradient(135deg,rgba(251,191,36,0.18),rgba(251,191,36,0.05));border:1px solid rgba(251,191,36,0.5);color:#fbbf24;font-family:Poppins,sans-serif;font-size:11px;font-weight:800;padding:3px 12px;border-radius:20px;box-shadow:0 0 10px rgba(251,191,36,0.2);">2x HIKE ↑</span>
-            <span style="font-family:Poppins,sans-serif;font-size:11px;color:#64748b;">· at HCL Tech</span>
-            <span style="font-size:15px;margin-left:4px;">💰</span>
-          </div>
-          <div style="display:inline-flex;align-items:center;gap:10px;padding:13px 22px;border-right:1px solid rgba(255,255,255,0.05);white-space:nowrap;">
-            <div style="width:30px;height:30px;border-radius:50%;background:linear-gradient(135deg,#9dcf40,#7ab828);display:flex;align-items:center;justify-content:center;font-family:Poppins,sans-serif;font-size:12px;font-weight:900;color:#0a0a0f;flex-shrink:0;box-shadow:0 0 8px rgba(157,207,64,0.4);">M</div>
-            <span style="font-family:Poppins,sans-serif;font-size:13px;color:#e2e8f0;font-weight:700;">Mahesh Varma</span>
-            <span style="font-family:Poppins,sans-serif;font-size:11px;color:#475569;">got hired at</span>
-            <span style="background:linear-gradient(135deg,rgba(157,207,64,0.15),rgba(157,207,64,0.05));border:1px solid rgba(157,207,64,0.4);color:#9dcf40;font-family:Poppins,sans-serif;font-size:11px;font-weight:800;padding:3px 12px;border-radius:20px;box-shadow:0 0 10px rgba(157,207,64,0.15);">Dell Technologies</span>
-            <span style="font-family:Poppins,sans-serif;font-size:11px;color:#64748b;">· Linux Admin</span>
-            <span style="font-size:15px;margin-left:4px;">🎉</span>
-          </div>
-          <div style="display:inline-flex;align-items:center;gap:10px;padding:13px 22px;border-right:1px solid rgba(255,255,255,0.05);white-space:nowrap;">
-            <div style="width:30px;height:30px;border-radius:50%;background:linear-gradient(135deg,#e84118,#c0392b);display:flex;align-items:center;justify-content:center;font-family:Poppins,sans-serif;font-size:12px;font-weight:900;color:#fff;flex-shrink:0;box-shadow:0 0 8px rgba(232,65,24,0.5);">N</div>
-            <span style="font-family:Poppins,sans-serif;font-size:13px;color:#e2e8f0;font-weight:700;">Naveen Goud</span>
-            <span style="font-family:Poppins,sans-serif;font-size:11px;color:#475569;">got hired at</span>
-            <span style="background:linear-gradient(135deg,rgba(232,65,24,0.15),rgba(232,65,24,0.05));border:1px solid rgba(232,65,24,0.4);color:#e84118;font-family:Poppins,sans-serif;font-size:11px;font-weight:800;padding:3px 12px;border-radius:20px;box-shadow:0 0 10px rgba(232,65,24,0.15);">Kyndryl</span>
-            <span style="font-family:Poppins,sans-serif;font-size:11px;color:#64748b;">· CI/CD Specialist</span>
+            <div style="width:30px;height:30px;border-radius:50%;background:linear-gradient(135deg,#326CE5,#4d87f5);display:flex;align-items:center;justify-content:center;font-family:Poppins,sans-serif;font-size:12px;font-weight:900;color:#fff;flex-shrink:0;box-shadow:0 0 8px rgba(50,108,229,0.5);">Y</div>
+            <span style="font-family:Poppins,sans-serif;font-size:13px;color:#e2e8f0;font-weight:700;">@yerrasanthosh764</span>
+            <span style="font-family:Poppins,sans-serif;font-size:11px;color:#475569;">Got Placed at</span>
+            <span style="background:linear-gradient(135deg,rgba(232,65,24,0.15),rgba(232,65,24,0.05));border:1px solid rgba(232,65,24,0.4);color:#e84118;font-family:Poppins,sans-serif;font-size:11px;font-weight:800;padding:3px 12px;border-radius:20px;box-shadow:0 0 10px rgba(232,65,24,0.15);">LTI Mindtree</span>
+            <span style="font-family:Poppins,sans-serif;font-size:11px;color:#64748b;">· DevOps Engineer</span>
             <span style="font-size:15px;margin-left:4px;">🚀</span>
           </div>
           <div style="display:inline-flex;align-items:center;gap:10px;padding:13px 22px;border-right:1px solid rgba(255,255,255,0.05);white-space:nowrap;">
-            <div style="width:30px;height:30px;border-radius:50%;background:linear-gradient(135deg,#9dcf40,#7ab828);display:flex;align-items:center;justify-content:center;font-family:Poppins,sans-serif;font-size:12px;font-weight:900;color:#0a0a0f;flex-shrink:0;box-shadow:0 0 8px rgba(157,207,64,0.4);">D</div>
-            <span style="font-family:Poppins,sans-serif;font-size:13px;color:#e2e8f0;font-weight:700;">Divya Lakshmi</span>
-            <span style="font-family:Poppins,sans-serif;font-size:11px;color:#475569;">got hired at</span>
-            <span style="background:linear-gradient(135deg,rgba(157,207,64,0.15),rgba(157,207,64,0.05));border:1px solid rgba(157,207,64,0.4);color:#9dcf40;font-family:Poppins,sans-serif;font-size:11px;font-weight:800;padding:3px 12px;border-radius:20px;box-shadow:0 0 10px rgba(157,207,64,0.15);">TCS</span>
-            <span style="font-family:Poppins,sans-serif;font-size:11px;color:#64748b;">· Azure Cloud Admin</span>
+            <div style="width:30px;height:30px;border-radius:50%;background:linear-gradient(135deg,#e84118,#c0392b);display:flex;align-items:center;justify-content:center;font-family:Poppins,sans-serif;font-size:12px;font-weight:900;color:#fff;flex-shrink:0;box-shadow:0 0 8px rgba(232,65,24,0.5);">S</div>
+            <span style="font-family:Poppins,sans-serif;font-size:13px;color:#e2e8f0;font-weight:700;">@sudeeptech1393</span>
+            <span style="font-family:Poppins,sans-serif;font-size:11px;color:#475569;">Got Job with</span>
+            <span style="background:linear-gradient(135deg,rgba(157,207,64,0.15),rgba(157,207,64,0.05));border:1px solid rgba(157,207,64,0.4);color:#9dcf40;font-family:Poppins,sans-serif;font-size:11px;font-weight:800;padding:3px 12px;border-radius:20px;box-shadow:0 0 10px rgba(157,207,64,0.15);">Linux & Azure</span>
+            <span style="font-family:Poppins,sans-serif;font-size:11px;color:#64748b;">· Admin role</span>
             <span style="font-size:15px;margin-left:4px;">🎉</span>
           </div>
           <div style="display:inline-flex;align-items:center;gap:10px;padding:13px 22px;border-right:1px solid rgba(255,255,255,0.05);white-space:nowrap;">
-            <div style="width:30px;height:30px;border-radius:50%;background:linear-gradient(135deg,#9dcf40,#7ab828);display:flex;align-items:center;justify-content:center;font-family:Poppins,sans-serif;font-size:12px;font-weight:900;color:#0a0a0f;flex-shrink:0;box-shadow:0 0 8px rgba(157,207,64,0.4);">T</div>
-            <span style="font-family:Poppins,sans-serif;font-size:13px;color:#e2e8f0;font-weight:700;">Tejasri Patel</span>
-            <span style="font-family:Poppins,sans-serif;font-size:11px;color:#475569;">got hired at</span>
-            <span style="background:linear-gradient(135deg,rgba(157,207,64,0.15),rgba(157,207,64,0.05));border:1px solid rgba(157,207,64,0.4);color:#9dcf40;font-family:Poppins,sans-serif;font-size:11px;font-weight:800;padding:3px 12px;border-radius:20px;box-shadow:0 0 10px rgba(157,207,64,0.15);">Wipro</span>
-            <span style="font-family:Poppins,sans-serif;font-size:11px;color:#64748b;">· Cloud DevOps Engineer</span>
+            <div style="width:30px;height:30px;border-radius:50%;background:linear-gradient(135deg,#fbbf24,#d97706);display:flex;align-items:center;justify-content:center;font-family:Poppins,sans-serif;font-size:12px;font-weight:900;color:#0a0a0f;flex-shrink:0;box-shadow:0 0 8px rgba(251,191,36,0.4);">S</div>
+            <span style="font-family:Poppins,sans-serif;font-size:13px;color:#e2e8f0;font-weight:700;">@SURESHRAJUVETUKURI</span>
+            <span style="font-family:Poppins,sans-serif;font-size:11px;color:#475569;">Job Vachindi!</span>
+            <span style="background:linear-gradient(135deg,rgba(251,191,36,0.18),rgba(251,191,36,0.05));border:1px solid rgba(251,191,36,0.5);color:#fbbf24;font-family:Poppins,sans-serif;font-size:11px;font-weight:800;padding:3px 12px;border-radius:20px;box-shadow:0 0 10px rgba(251,191,36,0.2);">Got Hired</span>
+            <span style="font-family:Poppins,sans-serif;font-size:11px;color:#64748b;">· Project + Interview</span>
+            <span style="font-size:15px;margin-left:4px;">🎊</span>
+          </div>
+          <div style="display:inline-flex;align-items:center;gap:10px;padding:13px 22px;border-right:1px solid rgba(255,255,255,0.05);white-space:nowrap;">
+            <div style="width:30px;height:30px;border-radius:50%;background:linear-gradient(135deg,#e84118,#c0392b);display:flex;align-items:center;justify-content:center;font-family:Poppins,sans-serif;font-size:12px;font-weight:900;color:#fff;flex-shrink:0;box-shadow:0 0 8px rgba(232,65,24,0.5);">V</div>
+            <span style="font-family:Poppins,sans-serif;font-size:13px;color:#e2e8f0;font-weight:700;">@vamsi8569</span>
+            <span style="font-family:Poppins,sans-serif;font-size:11px;color:#475569;">Joined as</span>
+            <span style="background:linear-gradient(135deg,rgba(232,65,24,0.15),rgba(232,65,24,0.05));border:1px solid rgba(232,65,24,0.4);color:#e84118;font-family:Poppins,sans-serif;font-size:11px;font-weight:800;padding:3px 12px;border-radius:20px;box-shadow:0 0 10px rgba(232,65,24,0.15);">DevOps Intern</span>
+            <span style="font-family:Poppins,sans-serif;font-size:11px;color:#64748b;">· 6 months + full-time</span>
             <span style="font-size:15px;margin-left:4px;">🚀</span>
           </div>
           <div style="display:inline-flex;align-items:center;gap:10px;padding:13px 22px;border-right:1px solid rgba(255,255,255,0.05);white-space:nowrap;">
-            <div style="width:30px;height:30px;border-radius:50%;background:linear-gradient(135deg,#e84118,#c0392b);display:flex;align-items:center;justify-content:center;font-family:Poppins,sans-serif;font-size:12px;font-weight:900;color:#fff;flex-shrink:0;box-shadow:0 0 8px rgba(232,65,24,0.5);">G</div>
-            <span style="font-family:Poppins,sans-serif;font-size:13px;color:#e2e8f0;font-weight:700;">Ganesh Kumar</span>
-            <span style="font-family:Poppins,sans-serif;font-size:11px;color:#475569;">got hired at</span>
-            <span style="background:linear-gradient(135deg,rgba(232,65,24,0.15),rgba(232,65,24,0.05));border:1px solid rgba(232,65,24,0.4);color:#e84118;font-family:Poppins,sans-serif;font-size:11px;font-weight:800;padding:3px 12px;border-radius:20px;box-shadow:0 0 10px rgba(232,65,24,0.15);">Accenture</span>
-            <span style="font-family:Poppins,sans-serif;font-size:11px;color:#64748b;">· Ansible Engineer</span>
+            <div style="width:30px;height:30px;border-radius:50%;background:linear-gradient(135deg,#9dcf40,#7ab828);display:flex;align-items:center;justify-content:center;font-family:Poppins,sans-serif;font-size:12px;font-weight:900;color:#0a0a0f;flex-shrink:0;box-shadow:0 0 8px rgba(157,207,64,0.4);">R</div>
+            <span style="font-family:Poppins,sans-serif;font-size:13px;color:#e2e8f0;font-weight:700;">@rudramurthygowrabathuni</span>
+            <span style="font-family:Poppins,sans-serif;font-size:11px;color:#475569;">Got Placed as</span>
+            <span style="background:linear-gradient(135deg,rgba(157,207,64,0.15),rgba(157,207,64,0.05));border:1px solid rgba(157,207,64,0.4);color:#9dcf40;font-family:Poppins,sans-serif;font-size:11px;font-weight:800;padding:3px 12px;border-radius:20px;box-shadow:0 0 10px rgba(157,207,64,0.15);">Linux Admin</span>
+            <span style="font-family:Poppins,sans-serif;font-size:11px;color:#64748b;">· Data Center · Defence</span>
             <span style="font-size:15px;margin-left:4px;">🎉</span>
           </div>
 
@@ -872,7 +861,7 @@
           <div style="display: inline-flex; align-items: center; gap: 10px; padding: 10px 24px; border-right: 1px solid rgba(255,255,255,0.06); white-space: nowrap;">
             <div style="width: 28px; height: 28px; border-radius: 50%; background: #e84118; display: flex; align-items: center; justify-content: center; font-family: Poppins,sans-serif; font-size: 11px; font-weight: 800; color: #fff; flex-shrink: 0;">V</div>
             <span style="font-family: Poppins, sans-serif; font-size: 13px; color: #ffffff; font-weight: 600;">Venkat Sharma</span>
-            <span style="font-family: Poppins, sans-serif; font-size: 12px; color: #64748b;">salary</span>
+            <span style="font-family: Poppins, sans-serif; font-size: 12px; color: #64748b;">Got</span>
             <span style="background: rgba(251,191,36,0.12); border: 1px solid rgba(251,191,36,0.3); color: #fbbf24; font-family: Poppins, sans-serif; font-size: 11px; font-weight: 700; padding: 3px 10px; border-radius: 20px;">3x Hike ↑</span>
             <span style="font-family: Poppins, sans-serif; font-size: 11px; color: #475569;">after DevOps switch</span>
           </div>
@@ -904,7 +893,7 @@
           <div style="display: inline-flex; align-items: center; gap: 10px; padding: 10px 24px; border-right: 1px solid rgba(255,255,255,0.06); white-space: nowrap;">
             <div style="width: 28px; height: 28px; border-radius: 50%; background: #e84118; display: flex; align-items: center; justify-content: center; font-family: Poppins,sans-serif; font-size: 11px; font-weight: 800; color: #fff; flex-shrink: 0;">B</div>
             <span style="font-family: Poppins, sans-serif; font-size: 13px; color: #ffffff; font-weight: 600;">Balaji Rao</span>
-            <span style="font-family: Poppins, sans-serif; font-size: 12px; color: #64748b;">salary</span>
+            <span style="font-family: Poppins, sans-serif; font-size: 12px; color: #64748b;">Got</span>
             <span style="background: rgba(251,191,36,0.12); border: 1px solid rgba(251,191,36,0.3); color: #fbbf24; font-family: Poppins, sans-serif; font-size: 11px; font-weight: 700; padding: 3px 10px; border-radius: 20px;">2x Hike ↑</span>
             <span style="font-family: Poppins, sans-serif; font-size: 11px; color: #475569;">at HCL Tech</span>
           </div>
@@ -972,7 +961,7 @@
           <div style="display: inline-flex; align-items: center; gap: 10px; padding: 10px 24px; border-right: 1px solid rgba(255,255,255,0.06); white-space: nowrap;">
             <div style="width: 28px; height: 28px; border-radius: 50%; background: #e84118; display: flex; align-items: center; justify-content: center; font-family: Poppins,sans-serif; font-size: 11px; font-weight: 800; color: #fff; flex-shrink: 0;">V</div>
             <span style="font-family: Poppins, sans-serif; font-size: 13px; color: #ffffff; font-weight: 600;">Venkat Sharma</span>
-            <span style="font-family: Poppins, sans-serif; font-size: 12px; color: #64748b;">salary</span>
+            <span style="font-family: Poppins, sans-serif; font-size: 12px; color: #64748b;">Got</span>
             <span style="background: rgba(251,191,36,0.12); border: 1px solid rgba(251,191,36,0.3); color: #fbbf24; font-family: Poppins, sans-serif; font-size: 11px; font-weight: 700; padding: 3px 10px; border-radius: 20px;">3x Hike ↑</span>
             <span style="font-family: Poppins, sans-serif; font-size: 11px; color: #475569;">after DevOps switch</span>
           </div>
@@ -1004,7 +993,7 @@
           <div style="display: inline-flex; align-items: center; gap: 10px; padding: 10px 24px; border-right: 1px solid rgba(255,255,255,0.06); white-space: nowrap;">
             <div style="width: 28px; height: 28px; border-radius: 50%; background: #e84118; display: flex; align-items: center; justify-content: center; font-family: Poppins,sans-serif; font-size: 11px; font-weight: 800; color: #fff; flex-shrink: 0;">B</div>
             <span style="font-family: Poppins, sans-serif; font-size: 13px; color: #ffffff; font-weight: 600;">Balaji Rao</span>
-            <span style="font-family: Poppins, sans-serif; font-size: 12px; color: #64748b;">salary</span>
+            <span style="font-family: Poppins, sans-serif; font-size: 12px; color: #64748b;">Got</span>
             <span style="background: rgba(251,191,36,0.12); border: 1px solid rgba(251,191,36,0.3); color: #fbbf24; font-family: Poppins, sans-serif; font-size: 11px; font-weight: 700; padding: 3px 10px; border-radius: 20px;">2x Hike ↑</span>
             <span style="font-family: Poppins, sans-serif; font-size: 11px; color: #475569;">at HCL Tech</span>
           </div>
@@ -1162,3 +1151,12 @@
     </div>
   </div>
 </div><link href="//fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800;900&amp;display=swap" rel="stylesheet"><link href="//fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800;900" rel="stylesheet">
+<style>
+  .yogya-footer { background: #070711 !important; color: #94a3b8 !important; border-top: 1px solid rgba(255,255,255,0.07); }
+  .yogya-footer a[href*="graphy.com"] { background: rgba(232,65,24,0.12) !important; color: #e84118 !important; border: 1px solid rgba(232,65,24,0.35) !important; border-radius: 8px !important; }
+  .yogya-footer a[href*="graphy.com"] img { filter: invert(0); }
+  .yogya-footer .text-center, .yogya-footer .text-center a { color: #94a3b8 !important; }
+  .yogya-footer div[style*="column-gap: 12px"] a { color: #cbd5e1 !important; border-color: rgba(255,255,255,0.2) !important; background: rgba(255,255,255,0.06); }
+  .yogya-footer span, .yogya-footer a[href*="privacypolicy"], .yogya-footer a[href*="termsofuse"], .yogya-footer a[href*="contactus"], .yogya-footer a[href*="refundpolicy"] { color: #94a3b8 !important; }
+  .yogya-footer i.fa-solid.fa-circle { color: #475569 !important; }
+</style>
